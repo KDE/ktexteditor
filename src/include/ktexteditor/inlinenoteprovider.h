@@ -118,6 +118,9 @@ public:
      *
      * \a globalPos is the point the note was clicked at in global screen coordinates
      *
+     * Note that this is only called if isClickable() returns \c true.
+     *
+     * \sa isClickable(), setClickable()
      */
     virtual void inlineNoteActivated(const InlineNote &note, Qt::MouseButtons buttons, const QPoint &globalPos);
 
@@ -153,6 +156,25 @@ public:
      *
      */
     virtual void inlineNoteMouseMoveEvent(const InlineNote &note, const QPoint &globalPos);
+
+    /*!
+     * Returns whether clicking on notes from this provider activates them
+     * and consumes the mouse press event.
+     *
+     * Defaults to \c true. Set to \c false for passive notes (such as inline
+     * diagnostics or inlay hints) so clicks pass through to normal editor
+     * cursor placement.
+     *
+     * \since 6.34
+     */
+    bool isClickable() const;
+
+    /*!
+     * Sets whether notes from this provider intercept mouse clicks.
+     *
+     * \since 6.34
+     */
+    void setClickable(bool clickable);
 
 Q_SIGNALS:
     /*!
