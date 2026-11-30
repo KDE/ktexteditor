@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-20 01:05+0000\n"
-"PO-Revision-Date: 2026-10-19 15:19+0200\n"
+"PO-Revision-Date: 2026-11-29 11:53+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -2376,7 +2376,7 @@ msgstr "Неозаглавено"
 #: document/katedocument.cpp:4826
 #, kde-format
 msgid "Save failed"
-msgstr "Грешка при запис"
+msgstr "Грешка при запазване"
 
 #: document/katedocument.cpp:5068
 #, kde-format
@@ -2408,7 +2408,7 @@ msgstr "Затваряне на другия и запазване"
 #: document/katedocument.cpp:5086
 #, kde-format
 msgid "Save File"
-msgstr "Запис на файл"
+msgstr "Запазване на файл"
 
 #: document/katedocument.cpp:5116
 #, kde-format
@@ -6764,7 +6764,7 @@ msgstr "Екранна снимка на селекцията"
 #: view/kateview.cpp:481
 #, kde-format
 msgid "Save the current document"
-msgstr "Запис на текущия документ."
+msgstr "Запазване на текущия документ."
 
 #: view/kateview.cpp:484
 #, kde-format
@@ -7017,7 +7017,7 @@ msgstr "Анулиране на промените и презареждане �
 #: view/kateview.cpp:667
 #, kde-format
 msgid "Save the current document to disk, with a name of your choice."
-msgstr "Запис на текущия документ под друго име или тип."
+msgstr "Запазване на текущия документ под друго име или тип."
 
 #: view/kateview.cpp:669
 #, kde-format
