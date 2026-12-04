@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-20 01:05+0000\n"
-"PO-Revision-Date: 2026-11-26 19:02+0300\n"
+"PO-Revision-Date: 2026-12-03 20:54+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -770,7 +770,7 @@ msgid ""
 "set, such as highlight, indent-mode, encoding, etc.</p><p>For a full list of "
 "known variables, see the manual.</p>"
 msgstr ""
-"<p>Bu dizi, bu mime türünü kullanarak seçilmiş dosyalar için Kate’in "
+"<p>Bu dizge, bu MIME türünü kullanarak seçilmiş dosyalar için Kate’in "
 "ayarlarını yapılandırmanıza izin verir. Metin renklendirme, girintileme, "
 "kodlama vs. gibi birçok yapılandırma seçeneklerini ayarlayabilirsiniz.</"
 "p><p>Bilinen değişkenlerin tümünü listelemek için el kitabına bakın.</p>"
@@ -803,7 +803,7 @@ msgid ""
 msgstr ""
 "Joker maskesi, dosyaları adlarına göre seçmenize izin verir. Tipik bir "
 "maske, yıldız işareti ve dosya uzantısı kullanır; örneğin, <code>*.txt; *."
-"text</code>. İfade, noktalı virgül ile ayrılmış bir maske listesi "
+"text</code>. Dizge, noktalı virgül ile ayrılmış bir maske listesi "
 "şeklindedir."
 
 #. i18n: ectx: property (text), widget (QLabel, lblMimeTypes)
@@ -820,8 +820,8 @@ msgid ""
 "semicolon-separated list of mimetypes, for example <code>text/plain; text/"
 "english</code>."
 msgstr ""
-"MIME türü maskesi, dosyaları MIME türlerine göre seçmenize izin verir. İfade "
-"noktalı virgül ile ayrılmış bir maske listesi şeklindedir; örneğin, "
+"MIME türü maskesi, dosyaları MIME türlerine göre seçmenize izin verir. "
+"Dizge, noktalı virgül ile ayrılmış bir maske listesi şeklindedir; örneğin, "
 "<code>text/plain; text/english</code>."
 
 #. i18n: ectx: property (whatsThis), widget (QToolButton, btnMimeTypes)
@@ -1636,7 +1636,7 @@ msgstr "sn"
 msgid ""
 "This string is located in katedialogs.cpp in KateSaveConfigTab's constructor."
 msgstr ""
-"Bu dizi, katedialog.cpp içinde KateSaveConfigTab’ın yapıcısında bulunur."
+"Bu dizge, katedialog.cpp içinde KateSaveConfigTab’ın yapıcısında bulunur."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkEditorConfig)
 #: dialogs/opensaveconfigadvwidget.ui:209
@@ -4511,19 +4511,19 @@ msgstr "Özel Karakter"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: syntax/katethemeconfig.cpp:74
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Verbatim String"
-msgstr "Gerçek Dizi"
+msgstr "Gerçek Dizge"
 
 #: syntax/katethemeconfig.cpp:76
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Special String"
-msgstr "Özel Dizi"
+msgstr "Özel Dizge"
 
 #: syntax/katethemeconfig.cpp:78
 #, kde-format
@@ -4955,7 +4955,7 @@ msgstr "Sayılar, Türler ve Sabitler"
 #, kde-format
 msgctxt "@item:intable"
 msgid "Strings & Characters"
-msgstr "Diziler ve Karakterler"
+msgstr "Dizgeler ve Karakterler"
 
 #: syntax/katethemeconfig.cpp:589
 #, kde-format
@@ -6195,7 +6195,7 @@ msgstr "Şu anki zaman (ISO)."
 #: utils/katevariableexpansionmanager.cpp:263
 #, kde-format
 msgid "The current time (QTime formatstring)."
-msgstr "Şu anki zaman (QTime biçimlendirmesi)."
+msgstr "Şu anki zaman (QTime biçimli dizge)."
 
 #: utils/katevariableexpansionmanager.cpp:271
 #, kde-format
