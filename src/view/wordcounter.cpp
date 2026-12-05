@@ -95,7 +95,8 @@ static int countWords(const QString &text)
 void WordCounter::selectionChanged(KTextEditor::View *view)
 {
     if (view->selectionRange().isEmpty()) {
-        m_wordsInSelection = m_charsInSelection = 0;
+        m_wordsInSelection = 0;
+        m_charsInSelection = 0;
         Q_EMIT changed(m_wordsInDocument, 0, m_charsInDocument, 0);
         return;
     }
@@ -108,7 +109,8 @@ void WordCounter::selectionChanged(KTextEditor::View *view)
         m_wordsInSelection = countWords(text);
         m_charsInSelection = text.size();
     } else {
-        m_wordsInSelection = m_charsInSelection = 0;
+        m_wordsInSelection = 0;
+        m_charsInSelection = 0;
 
         const KTextEditor::Range firstLineRange(view->selectionRange().start(), firstLine, view->document()->lineLength(firstLine));
         const QString firstLineText = view->document()->text(firstLineRange);
@@ -125,6 +127,7 @@ void WordCounter::selectionChanged(KTextEditor::View *view)
         const QString lastLineText = view->document()->text(lastLineRange);
         m_wordsInSelection += countWords(lastLineText);
         m_charsInSelection += lastLineText.size();
+        m_charsInSelection += lastLine - firstLine;
     }
 
     Q_EMIT changed(m_wordsInDocument, m_wordsInSelection, m_charsInDocument, m_charsInSelection);
@@ -137,7 +140,7 @@ void WordCounter::recalculateLines()
     }
 
     int wordsCount = 0;
-    int charsCount = 0;
+    size_t charsCount = 0;
     int calculated = 0;
     int i = m_startRecalculationFrom;
     constexpr int MaximumLinesToRecalculate = 100;
@@ -163,6 +166,10 @@ void WordCounter::recalculateLines()
         if (i == m_startRecalculationFrom) {
             break;
         }
+    }
+
+    if (!m_countByLine.empty()) {
+        charsCount += m_countByLine.size() - 1;
     }
 
     m_wordsInDocument = wordsCount;

@@ -28,7 +28,7 @@ public:
     explicit WordCounter(KTextEditor::ViewPrivate *view);
 
 Q_SIGNALS:
-    void changed(int wordsInDocument, int wordsInSelection, int charsInDocument, int charsInSelection);
+    void changed(int wordsInDocument, int wordsInSelection, size_t charsInDocument, size_t charsInSelection);
 
 private Q_SLOTS:
     void textInserted(KTextEditor::Document *document, KTextEditor::Range range);
@@ -40,7 +40,7 @@ private Q_SLOTS:
 private:
     std::vector<int> m_countByLine;
     int m_wordsInDocument, m_wordsInSelection;
-    int m_charsInDocument, m_charsInSelection;
+    size_t m_charsInDocument, m_charsInSelection;
     QTimer m_timer;
     int m_startRecalculationFrom;
     KTextEditor::Document *m_document;

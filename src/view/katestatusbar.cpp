@@ -560,7 +560,7 @@ void KateStatusBar::toggleWordCount(bool on)
     wordCountChanged(0, 0, 0, 0);
 }
 
-void KateStatusBar::wordCountChanged(int wordsInDocument, int wordsInSelection, int charsInDocument, int charsInSelection)
+void KateStatusBar::wordCountChanged(int wordsInDocument, int wordsInSelection, size_t charsInDocument, size_t charsInSelection)
 {
     if (m_wordCounter) {
         if (charsInSelection > 0) {

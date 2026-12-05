@@ -74,7 +74,7 @@ public Q_SLOTS:
 
     void modeChanged();
 
-    void wordCountChanged(int, int, int, int);
+    void wordCountChanged(int, int, size_t, size_t);
 
     void toggleWordCount(bool on);
 
