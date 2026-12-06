@@ -2980,13 +2980,13 @@ void KTextEditor::ViewPrivate::selectWord(const KTextEditor::Cursor cursor)
     setSelection(doc()->wordRangeAt(cursor));
 }
 
-void KTextEditor::ViewPrivate::selectLine(const KTextEditor::Cursor cursor)
+void KTextEditor::ViewPrivate::selectLine(const KTextEditor::Cursor cursor, bool includeNewline)
 {
-    int line = cursor.line();
-    if (line + 1 >= doc()->lines()) {
-        setSelection(KTextEditor::Range(line, 0, line, doc()->lineLength(line)));
-    } else {
+    const int line = cursor.line();
+    if (includeNewline && line + 1 < doc()->lines()) {
         setSelection(KTextEditor::Range(line, 0, line + 1, 0));
+    } else {
+        setSelection(KTextEditor::Range(line, 0, line, doc()->lineLength(line)));
     }
 }
 

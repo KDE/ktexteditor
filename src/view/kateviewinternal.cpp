@@ -3351,7 +3351,7 @@ void KateViewInternal::mousePressEvent(QMouseEvent *e)
             if (e->modifiers() & Qt::ShiftModifier) {
                 updateSelection(m_cursor, true);
             } else {
-                view()->selectLine(m_cursor);
+                view()->selectLine(m_cursor, false);
                 if (view()->selection()) {
                     m_selectAnchor = view()->selectionRange().start();
                 }

@@ -459,7 +459,7 @@ public:
     void tagSelection(KTextEditor::Range oldSelection);
 
     void selectWord(const KTextEditor::Cursor cursor);
-    void selectLine(const KTextEditor::Cursor cursor);
+    void selectLine(const KTextEditor::Cursor cursor, bool includeNewline = true);
 
     // BEGIN EDIT STUFF
 public:
