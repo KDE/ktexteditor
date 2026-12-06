@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-20 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 20:54+0300\n"
+"PO-Revision-Date: 2026-12-05 20:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2602,7 +2602,7 @@ msgid ""
 "Search for syntax highlighting modes by language name or file extension (for "
 "example, C++ or .cpp)"
 msgstr ""
-"Sözdizim vurgulama kiplerini dil adı veya dosya uzantısına göre ara (C++ "
+"Söz dizimi vurgulama kiplerini dil adı veya dosya uzantısına göre ara (C++ "
 "veya .cpp)"
 
 #: mode/katemodemenulist.cpp:559
@@ -2664,7 +2664,7 @@ msgid ""
 "<p>Print a box displaying typographical conventions for the document type, "
 "as defined by the syntax highlighting being used.</p>"
 msgstr ""
-"<p>Kullanılan sözdizimi vurgulama kuralları ile tanımlandığı şekilde belge "
+"<p>Kullanılan söz dizimi vurgulama kuralları ile tanımlandığı şekilde belge "
 "türü için baskı düzeni antlaşmalarını gösteren bir kutu yazdırır.</p>"
 
 #: printing/printconfigwidgets.cpp:116
@@ -4985,7 +4985,7 @@ msgid ""
 "p><p>You can unset the Background and Selected Background colors from the "
 "context menu when appropriate.</p>"
 msgstr ""
-"<p>Bu liste, geçerli sözdizim renklendirme kipinin kapsamını gösterir ve "
+"<p>Bu liste, geçerli söz dizimi renklendirme kipinin kapsamını gösterir ve "
 "düzenlemeniz için seçenekler sağlar. Bağlam adı, güncel stil ayarlarını "
 "yansıtır.</p><p>Düğme takımını kullanarak düzenleme yapmak için <strong>&lt;"
 "BOŞLUK DÜĞMESİ&gt;</strong>’ne basın ve açılır menüden bir özellik seçin.</"
@@ -5219,7 +5219,7 @@ msgid ""
 "lines or current line a comment according to the text format as defined by "
 "the syntax highlight definition for the document.</p>"
 msgstr ""
-"<p>comment</p><p>Belge için sözdizim vurgulama tarafından tanımlanan "
+"<p>comment</p><p>Belge için söz dizimi vurgulama tarafından tanımlanan "
 "seçilmiş satırlar veya geçerli satıra açıklama satırları ekler.</p>"
 
 #: utils/katecmds.cpp:73
@@ -5229,7 +5229,7 @@ msgid ""
 "lines or current line according to the text format as defined by the syntax "
 "highlight definition for the document.</p>"
 msgstr ""
-"<p>uncomment</p><p>Belge için sözdizim vurgulama tarafından tanımlanan "
+"<p>uncomment</p><p>Belge için söz dizimi vurgulama tarafından tanımlanan "
 "seçilmiş satırlar veya geçerli satırlardaki açıklama satırlarını kaldırır.</"
 "p>"
 
@@ -5410,7 +5410,7 @@ msgid ""
 "the Tools → Highlighting menu. This command provides an autocompletion list "
 "for its argument.</p>"
 msgstr ""
-"<p>set-highlight <b>highlight</b></p><p>Bu, belge için sözdizim vurgulama "
+"<p>set-highlight <b>highlight</b></p><p>Bu, belge için söz dizimi vurgulama "
 "sistemini ayarlar. Değer olarak, Araçlar → Vurgulama menüsünde göründüğü "
 "gibi, uygun bir vurgulama adı kullanılır. Bu komut, verilen değer için uygun "
 "bir kendiliğinden tamamlama listesi de getirir.</p>"
@@ -6357,7 +6357,7 @@ msgstr "Belgenin yazı tipini ayarlayın."
 #, kde-format
 msgctxt "short translation please"
 msgid "Set the syntax highlighting."
-msgstr "Sözdizim vurgulamasını ayarla"
+msgstr "Söz dizimi vurgulamasını ayarla"
 
 #: variableeditor/variablelineedit.cpp:219
 #, kde-format
@@ -6583,7 +6583,7 @@ msgstr ""
 #: view/katestatusbar.cpp:216
 #, kde-format
 msgid "Syntax highlighting"
-msgstr "Sözdizimi vurgulaması"
+msgstr "Söz dizimi vurgulaması"
 
 #: view/katestatusbar.cpp:261
 #, kde-format
@@ -7565,7 +7565,7 @@ msgid ""
 "Copy the selection as HTML, formatted using the current syntax highlighting "
 "and color scheme settings."
 msgstr ""
-"Seçimi, geçerli sözdizim vurgulama ve renk şeması ayarları kullanılarak "
+"Seçimi, geçerli söz dizimi vurgulama ve renk şeması ayarları kullanılarak "
 "biçimlendirilmiş HTML olarak kopyalayın."
 
 #: view/kateview.cpp:997
