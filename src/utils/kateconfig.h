@@ -1040,6 +1040,7 @@ public:
         ShowWordCount,
         TextDragAndDrop,
         SmartCopyCut,
+        TripleClickSelectsNewline,
         UserSetsOfCharsToEncloseSelection,
         ViInputModeStealKeys,
         ViRelativeLineNumbers,
@@ -1300,6 +1301,11 @@ public:
     bool smartCopyCut() const
     {
         return value(SmartCopyCut).toBool();
+    }
+
+    bool tripleClickSelectsNewline() const
+    {
+        return value(TripleClickSelectsNewline).toBool();
     }
 
     bool mousePasteAtCursorPosition() const

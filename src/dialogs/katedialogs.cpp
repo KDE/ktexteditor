@@ -504,6 +504,7 @@ KateEditGeneralConfigTab::KateEditGeneralConfigTab(QWidget *parent)
     observeChanges(ui->chkShowStaticWordWrapMarker);
     observeChanges(ui->chkTextDragAndDrop);
     observeChanges(ui->chkSmartCopyCut);
+    observeChanges(ui->chkTripleClickSelectsNewline);
     observeChanges(ui->sbClipboardHistoryEntries);
     observeChanges(ui->chkStaticWordWrap);
     observeChanges(ui->cmbEncloseSelection);
@@ -562,6 +563,7 @@ void KateEditGeneralConfigTab::apply()
     KateViewConfig::global()->setValue(KateViewConfig::MousePasteAtCursorPosition, ui->chkMousePasteAtCursorPosition->isChecked());
     KateViewConfig::global()->setValue(KateViewConfig::TextDragAndDrop, ui->chkTextDragAndDrop->isChecked());
     KateViewConfig::global()->setValue(KateViewConfig::SmartCopyCut, ui->chkSmartCopyCut->isChecked());
+    KateViewConfig::global()->setValue(KateViewConfig::TripleClickSelectsNewline, ui->chkTripleClickSelectsNewline->isChecked());
     KateViewConfig::global()->setValue(KateViewConfig::ClipboardHistoryEntries, ui->sbClipboardHistoryEntries->value());
     KateViewConfig::global()->setValue(KateViewConfig::EnableAccessibility, ui->chkAccessibility->isChecked());
 
@@ -576,6 +578,7 @@ void KateEditGeneralConfigTab::reload()
     ui->chkShowStaticWordWrapMarker->setChecked(KateRendererConfig::global()->wordWrapMarker());
     ui->chkTextDragAndDrop->setChecked(KateViewConfig::global()->textDragAndDrop());
     ui->chkSmartCopyCut->setChecked(KateViewConfig::global()->smartCopyCut());
+    ui->chkTripleClickSelectsNewline->setChecked(KateViewConfig::global()->tripleClickSelectsNewline());
     ui->chkStaticWordWrap->setChecked(KateDocumentConfig::global()->wordWrap());
     ui->sbClipboardHistoryEntries->setValue(KateViewConfig::global()->clipboardHistoryEntries());
 

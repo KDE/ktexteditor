@@ -182,13 +182,23 @@
       </widget>
      </item>
      <item row="12" column="1">
+      <widget class="QCheckBox" name="chkTripleClickSelectsNewline">
+       <property name="toolTip">
+        <string>When enabled, triple-clicking a line also selects its trailing newline.</string>
+       </property>
+       <property name="text">
+        <string>Triple-click selects the trailing newline</string>
+       </property>
+      </widget>
+     </item>
+     <item row="13" column="1">
       <widget class="QCheckBox" name="chkMousePasteAtCursorPosition">
        <property name="text">
         <string>Don't move the text cursor when pasting by mouse</string>
        </property>
       </widget>
      </item>
-     <item row="13" column="0">
+     <item row="14" column="0">
       <widget class="QLabel" name="lblClipboardHistoryEntries">
        <property name="text">
         <string>Max Clipboard History Entries:</string>
@@ -198,7 +208,7 @@
        </property>
       </widget>
      </item>
-     <item row="13" column="1">
+     <item row="14" column="1">
       <widget class="QSpinBox" name="sbClipboardHistoryEntries">
        <property name="whatsThis">
         <string>This determines the number of entries to keep in the clipboard history</string>
@@ -246,14 +256,14 @@
        </property>
       </spacer>
      </item>
-     <item row="14" column="1">
+     <item row="15" column="1">
       <widget class="QCheckBox" name="chkAccessibility">
        <property name="text">
         <string>Enable accessibility notifications</string>
        </property>
       </widget>
      </item>
-     <item row="14" column="0">
+     <item row="15" column="0">
       <widget class="QLabel" name="label_3">
        <property name="text">
         <string>Accessibility:</string>
