@@ -6,6 +6,7 @@
 */
 
 #include "kateview_test.h"
+#include <kateviewinternal.h>
 
 #include <KSyntaxHighlighting/Repository>
 #include <KSyntaxHighlighting/Theme>
@@ -327,6 +328,87 @@ void KateViewTest::testDeselectByArrowKeys_data()
     testNewRow() << QStringLiteral("foobarhaz");
     testNewRow() << QStringLiteral("كلسشمن يتبكسب"); // We all win, translates Google
 }
+
+void KateViewTest::testLineNumberSelectionWithWordWrap()
+{
+    KTextEditor::DocumentPrivate doc;
+    doc.setText(QStringLiteral(
+        "This is a very long first line that should wrap across multiple visual rows in the editor widget.\n"
+        "This is a very long second line that should also wrap across multiple visual rows in the editor widget."));
+
+    auto *view = new KTextEditor::ViewPrivate(&doc, nullptr);
+    view->resize(300, 300);
+    view->config()->setDynWordWrap(true);
+    view->setLineNumbersOn(true);
+    view->show();
+
+    QCoreApplication::processEvents();
+
+    QCoreApplication::sendPostedEvents();
+    QCoreApplication::processEvents();
+
+    auto *internalView = static_cast<KateViewInternal *>(view->editorWidget());
+    QVERIFY(internalView);
+
+    auto *border = internalView->iconBorder();
+    QVERIFY(border);
+
+    QTRY_VERIFY(border->width() > 1);
+    border->repaint();
+    QCoreApplication::processEvents();
+
+    // Obtain the actual rendered positions of both logical lines.
+    const QPoint firstLine = border->mapFrom(
+        view, view->cursorToCoordinate(KTextEditor::Cursor(0, 0)));
+
+    const QPoint secondLine = border->mapFrom(
+        view, view->cursorToCoordinate(KTextEditor::Cursor(1, 0)));
+
+    QVERIFY(firstLine != QPoint(-1, -1));
+    QVERIFY(secondLine != QPoint(-1, -1));
+
+    // Calculate positions inside the corresponding visual rows.
+    const int x = 17;
+
+    const QPoint start(x, secondLine.y());
+    const QPoint end(x, firstLine.y());
+
+    QVERIFY(border->rect().contains(start));
+    QVERIFY(border->rect().contains(end));
+
+    // Select from the second logical line to the first.
+    QTest::mousePress(border, Qt::LeftButton, Qt::NoModifier, start);
+    QCoreApplication::processEvents();
+
+    QMouseEvent move(
+        QEvent::MouseMove,
+        end,
+        border->mapToGlobal(end),
+        Qt::NoButton,
+        Qt::LeftButton,
+        Qt::NoModifier);
+    QCoreApplication::sendEvent(border, &move);
+
+    QMouseEvent release(
+        QEvent::MouseButtonRelease,
+        end,
+        border->mapToGlobal(end),
+        Qt::LeftButton,
+        Qt::NoButton,
+        Qt::NoModifier);
+    QCoreApplication::sendEvent(border, &release);
+
+    QVERIFY(view->selection());
+
+    QCOMPARE(view->selectionRange().start(),
+             KTextEditor::Cursor(0, 0));
+
+    QCOMPARE(view->selectionRange().end(),
+             KTextEditor::Cursor(1, doc.line(1).length()));
+
+    delete view;
+}
+
 
 void KateViewTest::testDeselectByArrowKeys()
 {

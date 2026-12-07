@@ -28,6 +28,7 @@ private Q_SLOTS:
     void testCoordinatesToCursor();
     void testCursorToCoordinates();
     void testSelection();
+    void testLineNumberSelectionWithWordWrap();
     void testDeselectByArrowKeys_data();
     void testDeselectByArrowKeys();
     void testKillline();

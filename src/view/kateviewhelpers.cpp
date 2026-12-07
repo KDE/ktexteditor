@@ -2298,6 +2298,7 @@ void KateIconBorder::mousePressEvent(QMouseEvent *e)
     if (t.isValid()) {
         m_lastClickedLine = t.line();
         const auto area = positionToArea(e->pos());
+
         // IconBorder and AnnotationBorder have their own behavior; don't forward to view
         if (area != IconBorder && area != AnnotationBorder) {
             const auto pos = QPoint(0, e->position().y());

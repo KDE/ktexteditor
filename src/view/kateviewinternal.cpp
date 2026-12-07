@@ -2334,7 +2334,7 @@ void KateViewInternal::updateSelection(const KTextEditor::Cursor _newCursor, boo
                     m_selectAnchor = m_selectionCached.end();
                     if (m_selectAnchor.column() > 0) {
                         if (m_selectAnchor.line() + 1 >= doc()->lines()) {
-                            m_selectAnchor.setColumn(doc()->line(newCursor.line()).length());
+                            m_selectAnchor.setColumn(doc()->line(m_selectAnchor.line()).length());
                         } else {
                             m_selectAnchor.setPosition(m_selectAnchor.line() + 1, 0);
                         }
