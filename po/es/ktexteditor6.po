@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:05+0000\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
 "PO-Revision-Date: 2026-10-18 11:07+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -108,7 +108,7 @@ msgid "Word Wrap"
 msgstr "Ajuste de línea"
 
 #. i18n: ectx: Menu (view_menu_borders)
-#: data/katepart5ui.rc:85 dialogs/katedialogs.cpp:747
+#: data/katepart5ui.rc:85 dialogs/katedialogs.cpp:750
 #, kde-format
 msgid "Borders"
 msgstr "Bordes"
@@ -315,7 +315,7 @@ msgid "Scro&llbars visibility:"
 msgstr "Visi&bilidad de las barras de desplazamiento:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbShowScrollbars)
-#: dialogs/bordersappearanceconfigwidget.ui:183 dialogs/katedialogs.cpp:755
+#: dialogs/bordersappearanceconfigwidget.ui:183 dialogs/katedialogs.cpp:758
 #, kde-format
 msgid "Always On"
 msgstr "Siempre activo"
@@ -423,8 +423,8 @@ msgstr "No hay entradas en el historial del portapapeles"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
-#: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:609
-#: dialogs/katedialogs.cpp:743 dialogs/katedialogs.cpp:1026
+#: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1029
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
@@ -650,20 +650,32 @@ msgstr "Mover el texto seleccionado al arrastrarlo"
 msgid "Copy/cut the current line if invoked without any text selected"
 msgstr "Copiar/cortar la línea actual si se invoca sin texto seleccionado"
 
-#. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
+#, kde-format
+msgid "When enabled, triple-clicking a line also selects its trailing newline."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
+#: dialogs/editconfigwidget.ui:190
+#, kde-format
+msgid "Triple-click selects the trailing newline"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
+#: dialogs/editconfigwidget.ui:197
 #, kde-format
 msgid "Don't move the text cursor when pasting by mouse"
 msgstr "No mover el cursor de texto al pegar con el ratón"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClipboardHistoryEntries)
-#: dialogs/editconfigwidget.ui:194
+#: dialogs/editconfigwidget.ui:204
 #, kde-format
 msgid "Max Clipboard History Entries:"
 msgstr "Máximo de entradas del historial del portapapeles:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbClipboardHistoryEntries)
-#: dialogs/editconfigwidget.ui:204
+#: dialogs/editconfigwidget.ui:214
 #, kde-format
 msgid "This determines the number of entries to keep in the clipboard history"
 msgstr ""
@@ -671,7 +683,7 @@ msgstr ""
 "portapapeles"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBracketHelp)
-#: dialogs/editconfigwidget.ui:226
+#: dialogs/editconfigwidget.ui:236
 #, kde-format
 msgid ""
 "When you type these characters while text is selected, they will surround "
@@ -681,13 +693,13 @@ msgstr ""
 "texto en lugar de sustituirlo."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAccessibility)
-#: dialogs/editconfigwidget.ui:252
+#: dialogs/editconfigwidget.ui:262
 #, kde-format
 msgid "Enable accessibility notifications"
 msgstr "Activar las notificaciones de accesibilidad"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: dialogs/editconfigwidget.ui:259
+#: dialogs/editconfigwidget.ui:269
 #, kde-format
 msgid "Accessibility:"
 msgstr "Accesibilidad:"
@@ -1162,7 +1174,7 @@ msgstr "Cmd + Ctrl"
 msgid "Text Navigation"
 msgstr "Navegación de texto"
 
-#: dialogs/katedialogs.cpp:582
+#: dialogs/katedialogs.cpp:585
 #, kde-format
 msgctxt "Wrap words at (value is at 20 or larger)"
 msgid "%v character"
@@ -1170,64 +1182,64 @@ msgid_plural "%v characters"
 msgstr[0] "%v carácter"
 msgstr[1] "%v caracteres"
 
-#: dialogs/katedialogs.cpp:587
+#: dialogs/katedialogs.cpp:590
 #, kde-format
 msgid "Feature is not active"
 msgstr "Funcionalidad no activa"
 
-#: dialogs/katedialogs.cpp:589
+#: dialogs/katedialogs.cpp:592
 #, kde-format
 msgid "Disable Feature"
 msgstr "Desactivar funcionalidad"
 
-#: dialogs/katedialogs.cpp:591
+#: dialogs/katedialogs.cpp:594
 #, kde-format
 msgid "May be handy with Markdown"
 msgstr "Puede resultar útil con Markdown"
 
-#: dialogs/katedialogs.cpp:593
+#: dialogs/katedialogs.cpp:596
 #, kde-format
 msgid "Mirror characters, similar but not exactly like auto brackets"
 msgstr ""
 "Caracteres especulares, similares aunque no exactamente como los paréntesis "
 "automáticos"
 
-#: dialogs/katedialogs.cpp:595
+#: dialogs/katedialogs.cpp:598
 #, kde-format
 msgid "Non letter character"
 msgstr "No carácter de letra"
 
-#: dialogs/katedialogs.cpp:712
+#: dialogs/katedialogs.cpp:715
 #, kde-format
 msgid "Editing"
 msgstr "Edición"
 
-#: dialogs/katedialogs.cpp:717
+#: dialogs/katedialogs.cpp:720
 #, kde-format
 msgid "Editing Options"
 msgstr "Opciones de edición"
 
-#: dialogs/katedialogs.cpp:751
+#: dialogs/katedialogs.cpp:754
 #, kde-format
 msgid "Statusbar"
 msgstr "Barra de estado"
 
-#: dialogs/katedialogs.cpp:753
+#: dialogs/katedialogs.cpp:756
 #, kde-format
 msgid "Off"
 msgstr "Desactivado"
 
-#: dialogs/katedialogs.cpp:754
+#: dialogs/katedialogs.cpp:757
 #, kde-format
 msgid "Follow Line Numbers"
 msgstr "Seguir números de líneas"
 
-#: dialogs/katedialogs.cpp:945 dialogs/katedialogs.cpp:950
+#: dialogs/katedialogs.cpp:948 dialogs/katedialogs.cpp:953
 #, kde-format
 msgid "Appearance"
 msgstr "Aspecto"
 
-#: dialogs/katedialogs.cpp:986
+#: dialogs/katedialogs.cpp:989
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
@@ -1239,12 +1251,12 @@ msgstr ""
 "fallo del sistema. Si desactiva el uso de archivos de intercambio se puede "
 "producir una pérdida de datos si ocurre un fallo en el sistema."
 
-#: dialogs/katedialogs.cpp:1027
+#: dialogs/katedialogs.cpp:1030
 #, kde-format
 msgid "Advanced"
 msgstr "Avanzado"
 
-#: dialogs/katedialogs.cpp:1092
+#: dialogs/katedialogs.cpp:1095
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
@@ -1252,52 +1264,52 @@ msgstr ""
 "No suministró un sufijo o un prefijo para la copia de respaldo. Usando el "
 "sufijo predeterminado «~»"
 
-#: dialogs/katedialogs.cpp:1092
+#: dialogs/katedialogs.cpp:1095
 #, kde-format
 msgid "No Backup Suffix or Prefix"
 msgstr "Sin sufijo o prefijo de copia de respaldo"
 
-#: dialogs/katedialogs.cpp:1227
+#: dialogs/katedialogs.cpp:1230
 #, kde-format
 msgid "Open/Save"
 msgstr "Abrir/guardar"
 
-#: dialogs/katedialogs.cpp:1232
+#: dialogs/katedialogs.cpp:1235
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Apertura y grabación de archivos"
 
-#: dialogs/katedialogs.cpp:1255
+#: dialogs/katedialogs.cpp:1258
 #, kde-format
 msgid "&Line:"
 msgstr "&Línea:"
 
-#: dialogs/katedialogs.cpp:1256
+#: dialogs/katedialogs.cpp:1259
 #, kde-format
 msgid "Go to line number from clipboard"
 msgstr "Ir al número de línea del portapapeles"
 
-#: dialogs/katedialogs.cpp:1267
+#: dialogs/katedialogs.cpp:1270
 #, kde-format
 msgid "Go to"
 msgstr "Ir a"
 
-#: dialogs/katedialogs.cpp:1347
+#: dialogs/katedialogs.cpp:1350
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr "No se ha encontrado un número de línea válido en el portapapeles"
 
-#: dialogs/katedialogs.cpp:1411
+#: dialogs/katedialogs.cpp:1414
 #, kde-format
 msgid "Dictionary:"
 msgstr "Diccionario:"
 
-#: dialogs/katedialogs.cpp:1463
+#: dialogs/katedialogs.cpp:1466
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Activar recarga automática"
 
-#: dialogs/katedialogs.cpp:1466
+#: dialogs/katedialogs.cpp:1469
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1306,62 +1318,62 @@ msgstr ""
 "Vuelve a cargar y volverá a hacerlo automáticamente a partir de ahora sin "
 "avisar de los cambios del disco hasta que cierre la pestaña o la ventana."
 
-#: dialogs/katedialogs.cpp:1471
+#: dialogs/katedialogs.cpp:1474
 #, kde-format
 msgid "View &Difference"
 msgstr "Ver las &diferencias"
 
-#: dialogs/katedialogs.cpp:1473
+#: dialogs/katedialogs.cpp:1476
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Muestra las diferencias de los cambios."
 
-#: dialogs/katedialogs.cpp:1478
+#: dialogs/katedialogs.cpp:1481
 #, kde-format
 msgid "&Reload"
 msgstr "&Volver a cargar"
 
-#: dialogs/katedialogs.cpp:1480
+#: dialogs/katedialogs.cpp:1483
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr ""
 "Vuelve a cargar el archivo desde el disco. Los cambios sin guardar se "
 "perderán."
 
-#: dialogs/katedialogs.cpp:1484
+#: dialogs/katedialogs.cpp:1487
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "&Cerrar archivo"
 
-#: dialogs/katedialogs.cpp:1486
+#: dialogs/katedialogs.cpp:1489
 #, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Cierra el archivo descartando su contenido."
 
-#: dialogs/katedialogs.cpp:1490
+#: dialogs/katedialogs.cpp:1493
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "&Guardar como…"
 
-#: dialogs/katedialogs.cpp:1492
+#: dialogs/katedialogs.cpp:1495
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Le permite seleccionar una ubicación y guardar el archivo de nuevo."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1497 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1500 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Ignorar"
 
-#: dialogs/katedialogs.cpp:1498
+#: dialogs/katedialogs.cpp:1501
 #, kde-format
 msgid "Ignores the changes on disk without any action."
 msgstr "Ignora los cambios en disco sin más acciones."
 
-#: dialogs/katedialogs.cpp:1567 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1570 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
@@ -1369,18 +1381,18 @@ msgid ""
 msgstr ""
 "La orden diff falló. Asegúrese de que diff(1) está instalado y en su PATH."
 
-#: dialogs/katedialogs.cpp:1569 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1572 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Error creando Diff"
 
-#: dialogs/katedialogs.cpp:1576 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Los archivos son idénticos."
 
-#: dialogs/katedialogs.cpp:1576 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "Salida de diff"

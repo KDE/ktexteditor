@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:05+0000\n"
-"PO-Revision-Date: 2026-10-18 10:59+0200\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"PO-Revision-Date: 2026-12-06 23:37+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -105,7 +105,7 @@ msgid "Word Wrap"
 msgstr "Lámání slov"
 
 #. i18n: ectx: Menu (view_menu_borders)
-#: data/katepart5ui.rc:85 dialogs/katedialogs.cpp:747
+#: data/katepart5ui.rc:85 dialogs/katedialogs.cpp:750
 #, kde-format
 msgid "Borders"
 msgstr "Okraje"
@@ -312,7 +312,7 @@ msgid "Scro&llbars visibility:"
 msgstr "Vidite&lnost posuvníku:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbShowScrollbars)
-#: dialogs/bordersappearanceconfigwidget.ui:183 dialogs/katedialogs.cpp:755
+#: dialogs/bordersappearanceconfigwidget.ui:183 dialogs/katedialogs.cpp:758
 #, kde-format
 msgid "Always On"
 msgstr "Vždy zapnuto"
@@ -419,8 +419,8 @@ msgstr "Žádné záznamy v historii schránky"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
-#: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:609
-#: dialogs/katedialogs.cpp:743 dialogs/katedialogs.cpp:1026
+#: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1029
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
@@ -645,26 +645,38 @@ msgstr ""
 "Kopírovat/vyjmout aktuální řádek pokud zavoláno bez toho, že by byl vyznačen "
 "nějaký text"
 
-#. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
+#, kde-format
+msgid "When enabled, triple-clicking a line also selects its trailing newline."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
+#: dialogs/editconfigwidget.ui:190
+#, kde-format
+msgid "Triple-click selects the trailing newline"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
+#: dialogs/editconfigwidget.ui:197
 #, kde-format
 msgid "Don't move the text cursor when pasting by mouse"
 msgstr "Nehýbat kurzorem při vkládání myší"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClipboardHistoryEntries)
-#: dialogs/editconfigwidget.ui:194
+#: dialogs/editconfigwidget.ui:204
 #, kde-format
 msgid "Max Clipboard History Entries:"
 msgstr "Max záznamů v historii schránky:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbClipboardHistoryEntries)
-#: dialogs/editconfigwidget.ui:204
+#: dialogs/editconfigwidget.ui:214
 #, kde-format
 msgid "This determines the number of entries to keep in the clipboard history"
 msgstr "Tím se určuje počet položek, které se mají uchovat v historii schránky"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBracketHelp)
-#: dialogs/editconfigwidget.ui:226
+#: dialogs/editconfigwidget.ui:236
 #, kde-format
 msgid ""
 "When you type these characters while text is selected, they will surround "
@@ -674,13 +686,13 @@ msgstr ""
 "jeho nahrazení."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAccessibility)
-#: dialogs/editconfigwidget.ui:252
+#: dialogs/editconfigwidget.ui:262
 #, kde-format
 msgid "Enable accessibility notifications"
 msgstr "Zapnout oznámení o přístupnosti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: dialogs/editconfigwidget.ui:259
+#: dialogs/editconfigwidget.ui:269
 #, kde-format
 msgid "Accessibility:"
 msgstr "Přístupnost:"
@@ -1140,7 +1152,7 @@ msgstr "Cmd + Ctrl"
 msgid "Text Navigation"
 msgstr "Pohyb v textu"
 
-#: dialogs/katedialogs.cpp:582
+#: dialogs/katedialogs.cpp:585
 #, kde-format
 msgctxt "Wrap words at (value is at 20 or larger)"
 msgid "%v character"
@@ -1149,63 +1161,63 @@ msgstr[0] "%v znak"
 msgstr[1] "%v znaky"
 msgstr[2] "%v znaků"
 
-#: dialogs/katedialogs.cpp:587
+#: dialogs/katedialogs.cpp:590
 #, kde-format
 msgid "Feature is not active"
 msgstr "Vlastnost není aktivní"
 
-#: dialogs/katedialogs.cpp:589
+#: dialogs/katedialogs.cpp:592
 #, kde-format
 msgid "Disable Feature"
 msgstr "Zakázat vlastnost"
 
-#: dialogs/katedialogs.cpp:591
+#: dialogs/katedialogs.cpp:594
 #, kde-format
 msgid "May be handy with Markdown"
 msgstr "Může se hodit při práci s Markdownem"
 
-#: dialogs/katedialogs.cpp:593
+#: dialogs/katedialogs.cpp:596
 #, kde-format
 msgid "Mirror characters, similar but not exactly like auto brackets"
 msgstr ""
 "Zrcadlové znaky, podobné, ale ne zcela shodné s automatickými závorkami"
 
-#: dialogs/katedialogs.cpp:595
+#: dialogs/katedialogs.cpp:598
 #, kde-format
 msgid "Non letter character"
 msgstr "Nealfabetický znak"
 
-#: dialogs/katedialogs.cpp:712
+#: dialogs/katedialogs.cpp:715
 #, kde-format
 msgid "Editing"
 msgstr "Úpravy"
 
-#: dialogs/katedialogs.cpp:717
+#: dialogs/katedialogs.cpp:720
 #, kde-format
 msgid "Editing Options"
 msgstr "Možnosti editace"
 
-#: dialogs/katedialogs.cpp:751
+#: dialogs/katedialogs.cpp:754
 #, kde-format
 msgid "Statusbar"
 msgstr "Stavový panel"
 
-#: dialogs/katedialogs.cpp:753
+#: dialogs/katedialogs.cpp:756
 #, kde-format
 msgid "Off"
 msgstr "Vypnout"
 
-#: dialogs/katedialogs.cpp:754
+#: dialogs/katedialogs.cpp:757
 #, kde-format
 msgid "Follow Line Numbers"
 msgstr "Následovat čísla řádků"
 
-#: dialogs/katedialogs.cpp:945 dialogs/katedialogs.cpp:950
+#: dialogs/katedialogs.cpp:948 dialogs/katedialogs.cpp:953
 #, kde-format
 msgid "Appearance"
 msgstr "Vzhled"
 
-#: dialogs/katedialogs.cpp:986
+#: dialogs/katedialogs.cpp:989
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
@@ -1216,12 +1228,12 @@ msgstr ""
 "programu %1 obnovit vaši práci v případě selhání systému. Vypnutí swap "
 "souborů může v případě selhání systému vést ke ztrátě dat."
 
-#: dialogs/katedialogs.cpp:1027
+#: dialogs/katedialogs.cpp:1030
 #, kde-format
 msgid "Advanced"
 msgstr "Pokročilé"
 
-#: dialogs/katedialogs.cpp:1092
+#: dialogs/katedialogs.cpp:1095
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
@@ -1229,52 +1241,52 @@ msgstr ""
 "Neposkytli jste příponu ani předponu pro zálohu. Používám výchozí příponu: "
 "'~'"
 
-#: dialogs/katedialogs.cpp:1092
+#: dialogs/katedialogs.cpp:1095
 #, kde-format
 msgid "No Backup Suffix or Prefix"
 msgstr "Žádná přípona ani předpona zálohy"
 
-#: dialogs/katedialogs.cpp:1227
+#: dialogs/katedialogs.cpp:1230
 #, kde-format
 msgid "Open/Save"
 msgstr "Otevřít/Uložit"
 
-#: dialogs/katedialogs.cpp:1232
+#: dialogs/katedialogs.cpp:1235
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Otevírání a ukládání souborů"
 
-#: dialogs/katedialogs.cpp:1255
+#: dialogs/katedialogs.cpp:1258
 #, kde-format
 msgid "&Line:"
 msgstr "Čá&ra:"
 
-#: dialogs/katedialogs.cpp:1256
+#: dialogs/katedialogs.cpp:1259
 #, kde-format
 msgid "Go to line number from clipboard"
 msgstr "Přejít na číslo řádku ze schránky"
 
-#: dialogs/katedialogs.cpp:1267
+#: dialogs/katedialogs.cpp:1270
 #, kde-format
 msgid "Go to"
 msgstr "Přejít na"
 
-#: dialogs/katedialogs.cpp:1347
+#: dialogs/katedialogs.cpp:1350
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr "Ve schránce nebylo nalezeno žádné platné číslo řádku"
 
-#: dialogs/katedialogs.cpp:1411
+#: dialogs/katedialogs.cpp:1414
 #, kde-format
 msgid "Dictionary:"
 msgstr "Slovník:"
 
-#: dialogs/katedialogs.cpp:1463
+#: dialogs/katedialogs.cpp:1466
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Povolit automatické opětovné načtení"
 
-#: dialogs/katedialogs.cpp:1466
+#: dialogs/katedialogs.cpp:1469
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1283,60 +1295,60 @@ msgstr ""
 "Stránka se od této chvíle bude automaticky znovu načítat bez upozornění na "
 "změny na disku, a to až do okamžiku, kdy zavřete kartu nebo okno."
 
-#: dialogs/katedialogs.cpp:1471
+#: dialogs/katedialogs.cpp:1474
 #, kde-format
 msgid "View &Difference"
 msgstr "Zobrazit roz&díl"
 
-#: dialogs/katedialogs.cpp:1473
+#: dialogs/katedialogs.cpp:1476
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Zobrazí porovnání změn."
 
-#: dialogs/katedialogs.cpp:1478
+#: dialogs/katedialogs.cpp:1481
 #, kde-format
 msgid "&Reload"
 msgstr "Znovu načís&t"
 
-#: dialogs/katedialogs.cpp:1480
+#: dialogs/katedialogs.cpp:1483
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr "Znovu načte soubor z disku. Neuložené změny budou ztraceny."
 
-#: dialogs/katedialogs.cpp:1484
+#: dialogs/katedialogs.cpp:1487
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "&Zavřít soubor"
 
-#: dialogs/katedialogs.cpp:1486
+#: dialogs/katedialogs.cpp:1489
 #, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Zavře soubor a vymaže jeho obsah."
 
-#: dialogs/katedialogs.cpp:1490
+#: dialogs/katedialogs.cpp:1493
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "Uložit &jako…"
 
-#: dialogs/katedialogs.cpp:1492
+#: dialogs/katedialogs.cpp:1495
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Umožní vám vybrat umístění a uložit soubor znovu."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1497 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1500 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Ignorovat"
 
-#: dialogs/katedialogs.cpp:1498
+#: dialogs/katedialogs.cpp:1501
 #, kde-format
 msgid "Ignores the changes on disk without any action."
 msgstr "Ignoruje změny na disku bez jakékoliv činnosti."
 
-#: dialogs/katedialogs.cpp:1567 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1570 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
@@ -1345,18 +1357,18 @@ msgstr ""
 "Spuštění příkazu 'diff' selhalo. Ujistěte se, že je nainstalován a v "
 "proměnné PATH."
 
-#: dialogs/katedialogs.cpp:1569 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1572 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Chyba při vytvoření rozdílu"
 
-#: dialogs/katedialogs.cpp:1576 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Soubory jsou stejné."
 
-#: dialogs/katedialogs.cpp:1576 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "Výstup z diffu"
@@ -3657,7 +3669,7 @@ msgstr "Zvýraznění hledání"
 #: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
 #, kde-format
 msgid "Clear history"
-msgstr "Vyprázdnit historii"
+msgstr "Vymazat historii"
 
 #: search/katesearchbar.cpp:1171
 #, kde-format
