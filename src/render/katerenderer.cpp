@@ -393,7 +393,9 @@ void KateRenderer::paintIndentMarker(QPainter &paint, uint x, int line)
     }
 
     paint.setPen(myPen);
-    paint.drawLine(x + 2, 0, x + 2, lineHeight());
+    const qreal dpr = paint.device() ? paint.device()->devicePixelRatioF() : 1.0;
+    const qreal alignedX = qRound((x + 2) * dpr) / dpr;
+    paint.drawLine(QLineF(alignedX, 0, alignedX, lineHeight()));
     paint.setPen(penBackup);
 }
 
