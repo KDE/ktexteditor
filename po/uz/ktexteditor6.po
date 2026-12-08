@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -644,12 +644,14 @@ msgstr ""
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Yoqilganda, satrga uç marta bosiş uning oxiridagi yangi satr belgisini ham "
+"tanlaydi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Uç marta bosiş oxiridagi yangi satr belgisini ham tanlaydi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -8062,17 +8064,17 @@ msgstr "Muvaffaqiyat: "
 msgid "Command \"%1\" failed."
 msgstr "\"%1\" buyruği bajarilmadi."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Belgi turi %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Standart belgi turini belgilaş"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Izohlar panelini öçiriş"

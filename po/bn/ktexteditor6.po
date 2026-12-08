@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
 "PO-Revision-Date: 2005-01-04 11:33-0600\n"
 "Last-Translator: Deepayan Sarkar <deepayan@bengalinux.org>\n"
 "Language-Team: Bengali <kde-translation@bengalinux.org>\n"
@@ -7697,17 +7697,17 @@ msgstr "সফল:"
 msgid "Command \"%1\" failed."
 msgstr "কমাণ্ড \"%1\" ব্যর্থ"
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, fuzzy, kde-format
 msgid "Mark Type %1"
 msgstr "ধরন ১"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, fuzzy, kde-format
 msgid "Set Default Mark Type"
 msgstr "ডিফল্ট ধরন"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr ""

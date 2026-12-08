@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
 "PO-Revision-Date: 2026-09-25 17:24+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -7960,17 +7960,17 @@ msgstr "Vellukka: "
 msgid "Command \"%1\" failed."
 msgstr "Feil med kommandoen «%1»."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Merketype %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Vel standard merketype"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Fjern merknadslinja"

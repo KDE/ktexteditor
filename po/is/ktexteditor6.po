@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
 "PO-Revision-Date: 2026-06-24 17:52+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -8037,17 +8037,17 @@ msgstr "Tókst: "
 msgid "Command \"%1\" failed."
 msgstr "Skipunin \"%1\" mistókst."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Gerð merkis %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Velja sjálfgefna gerð merkis"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Afvirkja glósustiku"

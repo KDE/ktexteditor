@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-10-18 14:40+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"PO-Revision-Date: 2026-12-07 17:51+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -651,12 +651,14 @@ msgstr "Kopieer/knip de huidige regel als er geen geselecteerde tekst is"
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Indien ingeschakeld, drievoudig-klikken op een regel selecteert ook de nieuw-"
+"regel aan het eind."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Drievoudig klikken selecteert de nieuwe-regel aan het eind"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -8151,17 +8153,17 @@ msgstr "Succes: "
 msgid "Command \"%1\" failed."
 msgstr "Commando \"%1\" is mislukt."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Type %1 markeren"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Standaard markeerstijl instellen"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Annotatiebalk uitschakelen"

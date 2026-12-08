@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-20 19:44+0100\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"PO-Revision-Date: 2026-12-07 08:33+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -658,12 +658,14 @@ msgstr "Copia/retalla la línia actual si s'invoca sense cap text seleccionat"
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Quan està activat, en fer un triple clic a una línia també se selecciona la "
+"seva línia nova final."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Un triple clic selecciona la línia nova final"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -8157,17 +8159,17 @@ msgstr "Encert: "
 msgid "Command \"%1\" failed."
 msgstr "L'ordre «%1» ha fallat."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Tipus de marca %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Defineix el tipus de marca per omissió"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Desactiva la barra d'anotacions"

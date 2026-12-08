@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-10-18 20:50+0300\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"PO-Revision-Date: 2026-12-07 08:13+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -655,12 +655,14 @@ msgstr ""
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Якщо увімкнено, потрійне клацання на рядку позначатиме і його кінцевий "
+"символ розриву рядка."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Потрійне клацання позначає кінцевий розрив рядка"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -8134,17 +8136,17 @@ msgstr "Завершено: "
 msgid "Command \"%1\" failed."
 msgstr "Спроба виконання команди «%1» зазнала невдачі."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Тип позначки %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Встановити типовий стиль позначки"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Вимкнути панель анотування"

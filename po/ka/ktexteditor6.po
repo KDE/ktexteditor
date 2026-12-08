@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-10-18 04:02+0200\n"
+"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"PO-Revision-Date: 2026-12-07 08:53+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -640,13 +640,13 @@ msgstr "მონიშნული ტექსტის გარეშე მ
 #: dialogs/editconfigwidget.ui:187
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
-msgstr ""
+msgstr "როცა ჩართულია, ხაზზე სამმაგი წკაპი ხაზის გადატანასაც მონიშნავს."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "სამმაგი წკაპი ხაზის ბოლოში ხაზის გადატანასაც მონიშნავს"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -8048,17 +8048,17 @@ msgstr "წარმატება: "
 msgid "Command \"%1\" failed."
 msgstr "ბრძანება \"%1\" ავარიულად დასრულდა."
 
-#: view/kateviewhelpers.cpp:2644 view/kateviewhelpers.cpp:2645
+#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
 #, kde-format
 msgid "Mark Type %1"
 msgstr "ნიშნის ტიპი %1"
 
-#: view/kateviewhelpers.cpp:2668
+#: view/kateviewhelpers.cpp:2669
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "ნაგულისხმევი ნიშნის ტიპის დაყენება"
 
-#: view/kateviewhelpers.cpp:2813
+#: view/kateviewhelpers.cpp:2814
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "ანოტაციის ზოლის გამორთვა"
