@@ -17,14 +17,14 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 00:56+0000\n"
-"PO-Revision-Date: 2026-11-03 19:52+0900\n"
+"PO-Revision-Date: 2026-12-09 00:17+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: completion/katecompletionmodel.cpp:147
@@ -620,13 +620,13 @@ msgstr "若未選取文字，則複製/剪下目前這一行"
 #: dialogs/editconfigwidget.ui:187
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
-msgstr ""
+msgstr "啟用時，對一行連點三次選取整行時也會選取行末的換行符號。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "點三下會選取行尾換行符"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
