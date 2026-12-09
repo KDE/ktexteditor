@@ -2266,6 +2266,7 @@ void KateViewInternal::updateSelection(const KTextEditor::Cursor _newCursor, boo
             setSelection(KTextEditor::Range(m_cursor, newCursor));
         } else {
             bool doSelect = true;
+            const bool includeNewline = view()->config()->tripleClickSelectsNewline();
             switch (m_selectionMode) {
             case Word: {
                 // Restore selStartCached if needed. It gets nuked by
@@ -2320,7 +2321,7 @@ void KateViewInternal::updateSelection(const KTextEditor::Cursor _newCursor, boo
                     m_selectionCached = KTextEditor::Range(endLine(), 0, endLine(), 0);
                 }
                 if (newCursor.line() > m_selectionCached.start().line()) {
-                    if (newCursor.line() + 1 >= doc()->lines()) {
+                    if (newCursor.line() + 1 >= doc()->lines() || !includeNewline) {
                         newCursor.setColumn(doc()->line(newCursor.line()).length());
                     } else {
                         newCursor.setPosition(newCursor.line() + 1, 0);
@@ -2333,7 +2334,7 @@ void KateViewInternal::updateSelection(const KTextEditor::Cursor _newCursor, boo
                     // Grow to include entire line
                     m_selectAnchor = m_selectionCached.end();
                     if (m_selectAnchor.column() > 0) {
-                        if (m_selectAnchor.line() + 1 >= doc()->lines()) {
+                        if (m_selectAnchor.line() + 1 >= doc()->lines() || !includeNewline) {
                             m_selectAnchor.setColumn(doc()->line(m_selectAnchor.line()).length());
                         } else {
                             m_selectAnchor.setPosition(m_selectAnchor.line() + 1, 0);
@@ -2358,7 +2359,6 @@ void KateViewInternal::updateSelection(const KTextEditor::Cursor _newCursor, boo
             } break;
             default: /* nothing special to do */;
             }
-
             if (doSelect) {
                 setSelection(KTextEditor::Range(m_selectAnchor, newCursor));
             } else if (m_selectionCached.isValid()) { // we have a cached selection, so we restore that
