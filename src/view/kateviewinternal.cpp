@@ -3361,9 +3361,16 @@ void KateViewInternal::mousePressEvent(QMouseEvent *e)
                 QApplication::clipboard()->setText(view()->selectionText(), QClipboard::Selection);
             }
 
+            if (!view()->selection()) {
+                // empty line with "select newline" off: the drag still
+                // needs to know which line it started on
+                const int line = m_cursor.line();
+                m_selectAnchor = KTextEditor::Cursor(line, 0);
+                m_selectionCached = KTextEditor::Range(line, 0, line, 0);
+            }
             // Keep the line at the select anchor selected during further
             // mouse selection
-            if (m_selectAnchor.line() > view()->selectionRange().start().line()) {
+            else if (m_selectAnchor.line() > view()->selectionRange().start().line()) {
                 // Preserve the last selected line
                 if (m_selectAnchor == view()->selectionRange().end() && m_selectAnchor.column() == 0) {
                     m_selectionCached.setStart(KTextEditor::Cursor(m_selectAnchor.line() - 1, 0));
