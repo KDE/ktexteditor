@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 00:56+0000\n"
-"PO-Revision-Date: 2026-10-31 17:21+0400\n"
+"PO-Revision-Date: 2026-12-10 09:09+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -638,12 +638,14 @@ msgstr "انسخ/قصّ السّطر الحاليّ إن لم يكن هناك م
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"عند تفعيل هذه الميزة، يؤدي النقر ثلاث مرات على سطر ما إلى تحديد حرف نهاية "
+"السطر الموجود في نهايته أيضًا."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "النقر ثلاث مرات يؤدي إلى تحديد حرف نهاية السطر"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
