@@ -64,6 +64,7 @@
 #include <QWhatsThis>
 #include <QtAlgorithms>
 
+#include <algorithm>
 #include <math.h>
 
 // BEGIN KateMessageLayout
@@ -3143,7 +3144,7 @@ void KateViewSchemaAction::init()
 {
     m_group = nullptr;
     m_view = nullptr;
-    last = 0;
+    m_built = false;
 
     connect(menu(), &QMenu::aboutToShow, this, &KateViewSchemaAction::slotAboutToShow);
 }
@@ -3153,36 +3154,70 @@ void KateViewSchemaAction::updateMenu(KTextEditor::ViewPrivate *view)
     m_view = view;
 }
 
+void KateViewSchemaAction::rebuildMenu()
+{
+    menu()->clear();
+    names.clear();
+    subMenus.clear();
+    subMenusName.clear();
+    delete m_group;
+    m_group = new QActionGroup(menu());
+    m_group->setExclusive(true);
+
+    // sortedThemes() already orders by translatedName (case-insensitive).
+    const auto themes = KateHlManager::self()->sortedThemes();
+    for (const auto &theme : themes) {
+        const QString fullName = theme.translatedName();
+        if (fullName.isEmpty() || names.contains(fullName)) {
+            continue;
+        }
+        names << fullName;
+
+        QString group;
+        QString leaf = fullName;
+        const int slash = fullName.indexOf(QLatin1Char('/'));
+        if (slash > 0 && slash + 1 < fullName.size()) {
+            group = fullName.left(slash);
+            leaf = fullName.mid(slash + 1);
+        }
+
+        QMenu *parentMenu = menu();
+        if (!group.isEmpty()) {
+            auto it = std::find(subMenusName.begin(), subMenusName.end(), group);
+            if (it == subMenusName.end()) {
+                subMenusName.push_back(group);
+                // Themes are name-sorted, so first-seen group order follows group name order.
+                subMenus.push_back(parentMenu->addMenu(group));
+                it = --subMenusName.end();
+            }
+            const auto m = std::distance(subMenusName.begin(), it);
+            parentMenu = subMenus.at(m);
+        }
+
+        QAction *a = parentMenu->addAction(leaf, this, &KateViewSchemaAction::setSchema);
+        a->setData(theme.name());
+        a->setCheckable(true);
+        a->setActionGroup(m_group);
+    }
+
+    m_built = true;
+}
+
 void KateViewSchemaAction::slotAboutToShow()
 {
-    KTextEditor::ViewPrivate *view = m_view;
-
     const auto themes = KateHlManager::self()->sortedThemes();
-
-    if (!m_group) {
-        m_group = new QActionGroup(menu());
-        m_group->setExclusive(true);
+    if (!m_built || names.size() != themes.size()) {
+        rebuildMenu();
     }
 
-    for (int z = 0; z < themes.count(); z++) {
-        QString hlName = themes[z].translatedName();
-
-        if (!names.contains(hlName)) {
-            names << hlName;
-            QAction *a = menu()->addAction(hlName, this, &KateViewSchemaAction::setSchema);
-            a->setData(themes[z].name());
-            a->setCheckable(true);
-            a->setActionGroup(m_group);
-        }
-    }
-
-    if (!view) {
+    KTextEditor::ViewPrivate *view = m_view;
+    if (!view || !m_group) {
         return;
     }
 
-    QString id = view->rendererConfig()->schema();
-    const auto menuActions = menu()->actions();
-    for (QAction *a : menuActions) {
+    const QString id = view->rendererConfig()->schema();
+    const auto groupActions = m_group->actions();
+    for (QAction *a : groupActions) {
         a->setChecked(a->data().toString() == id);
     }
 }

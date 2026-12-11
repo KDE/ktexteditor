@@ -645,14 +645,17 @@ private:
 
     QPointer<KTextEditor::ViewPrivate> m_view;
     QStringList names;
+    QList<QMenu *> subMenus;
+    QStringList subMenusName;
     QActionGroup *m_group;
-    int last;
+    bool m_built = false;
 
 public:
     void slotAboutToShow();
 
 private:
     void setSchema();
+    void rebuildMenu();
 };
 
 #endif
