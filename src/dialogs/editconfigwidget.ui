@@ -184,10 +184,10 @@
      <item row="12" column="1">
       <widget class="QCheckBox" name="chkTripleClickSelectsNewline">
        <property name="toolTip">
-        <string>When enabled, triple-clicking a line also selects its trailing newline.</string>
+        <string>When enabled, selecting whole lines by triple-click or by dragging in the line number area also selects the trailing newline.</string>
        </property>
        <property name="text">
-        <string>Triple-click selects the trailing newline</string>
+        <string>Line selection includes the trailing newline</string>
        </property>
       </widget>
      </item>
