@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 00:56+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -651,13 +651,13 @@ msgstr "Копирај/исеци текући ред ако ништа није
 #: dialogs/editconfigwidget.ui:187
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
-msgstr ""
+msgstr "Кад је укључено, троклик на ред бира и његов пратећи нови ред."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Изабери и пратећи нови ред при троклику"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
