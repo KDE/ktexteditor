@@ -3764,40 +3764,23 @@ void KateViewInternal::mouseMoveEvent(QMouseEvent *e)
 
 void KateViewInternal::updateDirty()
 {
+    // cache fixed line height + widget size
     const int h = renderer()->lineHeight();
+    const int w = width();
 
-    int currentRectStart = -1;
-    int currentRectEnd = -1;
-
-    QRegion updateRegion;
-
-    {
-        for (int i = 0; i < cache()->viewCacheLineCount(); ++i) {
-            if (cache()->viewLine(i).isDirty()) {
-                if (currentRectStart == -1) {
-                    currentRectStart = h * i;
-                    currentRectEnd = h;
-                } else {
-                    currentRectEnd += h;
-                }
-
-            } else if (currentRectStart != -1) {
-                updateRegion += QRect(0, currentRectStart, width(), currentRectEnd);
-                currentRectStart = -1;
-                currentRectEnd = -1;
-            }
+    // compute one rect, we fold the region in paintEvent to one rect anyways
+    QRect updateRect;
+    for (int i = 0; i < cache()->viewCacheLineCount(); ++i) {
+        if (cache()->viewLine(i).isDirty()) {
+            updateRect = updateRect.united(QRect(0, h * i, w, h));
         }
     }
 
-    if (currentRectStart != -1) {
-        updateRegion += QRect(0, currentRectStart, width(), currentRectEnd);
-    }
-
-    if (!updateRegion.isEmpty()) {
+    if (!updateRect.isEmpty()) {
         if (debugPainting) {
-            qCDebug(LOG_KTE) << "Update dirty region " << updateRegion;
+            qCDebug(LOG_KTE) << "Update dirty region " << updateRect;
         }
-        update(updateRegion);
+        update(updateRect);
     }
 }
 
