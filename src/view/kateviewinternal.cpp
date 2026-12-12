@@ -3835,6 +3835,13 @@ void KateViewInternal::paintEvent(QPaintEvent *e)
     renderer()->setShowSpaces(doc()->config()->showSpaces());
     renderer()->updateMarkerSize();
 
+    // ensure we have no anti-aliasing effect for e.g. fills
+    paint.setRenderHint(QPainter::Antialiasing, false);
+
+    // paint once the full region with the normal background, avoid multiple small paints below
+    // important: as we allow some ARGB colors for other stuff, it is REALLY important to fill the full range once!
+    paint.fillRect(unionRect, m_view->rendererConfig()->backgroundColor());
+
     // paint line by line
     // this includes parts that span areas without real lines
     // translate to first line to paint
@@ -3845,7 +3852,6 @@ void KateViewInternal::paintEvent(QPaintEvent *e)
             if (!(z >= lineRangesSize)) {
                 cache()->viewLine(z).setDirty(false);
             }
-            paint.fillRect(0, 0, unionRect.width(), h, m_view->rendererConfig()->backgroundColor());
         }
 
         // paint text lines
@@ -3866,10 +3872,8 @@ void KateViewInternal::paintEvent(QPaintEvent *e)
                 const int thisLineTop = h * thisLine.viewLine();
                 paint.translate(QPoint(0, -thisLineTop));
 
-                // compute rect for line, fill the stuff
-                // important: as we allow some ARGB colors for other stuff, it is REALLY important to fill the full range once!
+                // compute rect for line
                 const QRectF lineRect(0, 0, unionRect.width(), h * thisLine.kateLineLayout()->viewLineCount());
-                paint.fillRect(lineRect, m_view->rendererConfig()->backgroundColor());
 
                 // THIS IS ULTRA EVIL AND ADDS STRANGE RENDERING ARTIFACTS WITH SCALING!!!!
                 // SEE BUG https://bugreports.qt.io/browse/QTBUG-66036
