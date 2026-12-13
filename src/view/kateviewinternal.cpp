@@ -3361,7 +3361,7 @@ void KateViewInternal::mousePressEvent(QMouseEvent *e)
                 QApplication::clipboard()->setText(view()->selectionText(), QClipboard::Selection);
             }
 
-            if (!view()->selection()) {
+            if (!view()->selection() && !view()->config()->tripleClickSelectsNewline()) {
                 // empty line with "select newline" off: the drag still
                 // needs to know which line it started on
                 const int line = m_cursor.line();
