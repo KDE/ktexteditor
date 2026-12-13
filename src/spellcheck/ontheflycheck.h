@@ -68,6 +68,9 @@ protected:
     SpellCheckItem m_currentlyCheckedItem;
     QList<SpellCheckItem> m_misspelledList;
     ModificationList m_modificationList;
+    // last sentence context used for language detection and the language guessed for it
+    QString m_lastLanguageContext;
+    QString m_lastContextLanguage;
     KateSpellCheckManager::OffsetList m_currentDecToEncOffsetList;
     std::map<KTextEditor::View *, KTextEditor::Range> m_displayRangeMap;
 
@@ -104,6 +107,7 @@ protected:
 
 protected:
     void performSpellCheck();
+    QString languageFromLineContext(KTextEditor::Range range, const QString &dictionary);
     void addToDictionary(const QString &word);
     void addToSession(const QString &word);
     void misspelling(const QString &word, int start);
