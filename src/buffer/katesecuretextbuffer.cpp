@@ -8,8 +8,6 @@
 
 #include "config.h"
 
-#include <KAuth/HelperSupport>
-
 #ifndef Q_OS_WIN
 #include <cerrno>
 #include <unistd.h>
@@ -20,8 +18,6 @@
 #include <QFileInfo>
 #include <QString>
 #include <QTemporaryFile>
-
-KAUTH_HELPER_MAIN("org.kde.ktexteditor6.katetextbuffer", SecureTextBuffer)
 
 ActionReply SecureTextBuffer::savefile(const QVariantMap &args)
 {
