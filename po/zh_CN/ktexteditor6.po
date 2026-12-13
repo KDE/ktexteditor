@@ -613,13 +613,13 @@ msgstr "复制/剪切当前行 (如果触发操作时没有选择任何文本)"
 #: dialogs/editconfigwidget.ui:187
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
-msgstr ""
+msgstr "启用后，三击某行还会选中其行尾的换行符。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "三击时选中行尾换行符"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197

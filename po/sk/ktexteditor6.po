@@ -641,12 +641,14 @@ msgstr "Kopírovať/vystrihnúť aktuálny riadok, ak sa vyvolá bez vybratého 
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Ak je zapnuté, trojité kliknutie na riadok vyberie aj jeho koncový znak "
+"nového riadka."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Trojité kliknutie vyberie koncový znak nového riadka"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197

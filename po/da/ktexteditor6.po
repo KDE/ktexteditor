@@ -6,20 +6,21 @@
 # Lars K. Schunk <lars@schunk.dk>, 2001, 2002.
 # Martin Schlander <mschlander@opensuse.org>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021.
 # Anders Lund <anders@alweb.dk>, 2008, 2009.
+# SPDX-FileCopyrightText: 2026 Peter N Andreasen <oz1ktx@pm.me>
 msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 00:56+0000\n"
-"PO-Revision-Date: 2021-09-09 21:34+0200\n"
-"Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
+"PO-Revision-Date: 2026-12-12 18:01+0100\n"
+"Last-Translator: Peter N Andreasen <oz1ktx@pm.me>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.04.2\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.10\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -66,7 +67,7 @@ msgstr "&Fil"
 #: data/katepart5ui.rc:10
 #, kde-format
 msgid "&Print/Export"
-msgstr ""
+msgstr "&Udskriv/eksportér"
 
 #. i18n: ectx: Menu (edit)
 #: data/katepart5ui.rc:17
@@ -82,15 +83,13 @@ msgstr "Find varianter"
 
 #. i18n: ectx: Menu (selection)
 #: data/katepart5ui.rc:46
-#, fuzzy, kde-format
-#| msgid "&Section:"
+#, kde-format
 msgid "Selection"
-msgstr "&Afsnit:"
+msgstr "Markering"
 
 #. i18n: ectx: Menu (capitalization)
 #: data/katepart5ui.rc:53
-#, fuzzy, kde-format
-#| msgid "Capitalize"
+#, kde-format
 msgid "Capitalization"
 msgstr "Store begyndelsesbogstaver"
 
@@ -98,7 +97,7 @@ msgstr "Store begyndelsesbogstaver"
 #: data/katepart5ui.rc:73
 #, kde-format
 msgid "&View"
-msgstr "Tekst&vindue"
+msgstr "&Vis"
 
 #. i18n: ectx: Menu (view_menu_word_wrap)
 #: data/katepart5ui.rc:79
@@ -116,14 +115,13 @@ msgstr "Kanter"
 #: data/katepart5ui.rc:93
 #, kde-format
 msgid "&Code Folding"
-msgstr "&tekstfoldning"
+msgstr "Sammenfoldning af &kode"
 
 #. i18n: ectx: Menu (go)
 #: data/katepart5ui.rc:110
-#, fuzzy, kde-format
-#| msgid "Go"
+#, kde-format
 msgid "&Go"
-msgstr "Gå"
+msgstr "&Gå"
 
 #. i18n: ectx: Menu (tools)
 #: data/katepart5ui.rc:125
@@ -146,10 +144,9 @@ msgstr "Stavekontrol"
 
 #. i18n: ectx: Menu (speech)
 #: data/katepart5ui.rc:154 data/katepart5ui.rc:184
-#, fuzzy, kde-format
-#| msgid "Text to search for"
+#, kde-format
 msgid "Text to Speech"
-msgstr "Tekst at søge efter"
+msgstr "Tekst-til-tale"
 
 #. i18n: ectx: Menu (settings)
 #: data/katepart5ui.rc:162
@@ -165,10 +162,9 @@ msgstr "Hovedværktøjslinje"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/bordersappearanceconfigwidget.ui:25
-#, fuzzy, kde-format
-#| msgid "Code Folding"
+#, kde-format
 msgid "Code block folding:"
-msgstr "Tekstfoldning"
+msgstr "Sammenfoldning af kodeblok:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkShowFoldingMarkers)
 #: dialogs/bordersappearanceconfigwidget.ui:32
@@ -183,7 +179,7 @@ msgstr ""
 #: dialogs/bordersappearanceconfigwidget.ui:35
 #, kde-format
 msgid "Show arrows to collapse code blocks"
-msgstr ""
+msgstr "Vis pile til at folde kodeblokke sammen"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkShowFoldingPreview)
 #: dialogs/bordersappearanceconfigwidget.ui:42
@@ -197,37 +193,33 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowFoldingPreview)
 #: dialogs/bordersappearanceconfigwidget.ui:45
-#, fuzzy, kde-format
-#| msgid "Show preview of folded code"
+#, kde-format
 msgid "Show preview of folded blocks on hover"
 msgstr "Forhåndsvis foldet kode"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/bordersappearanceconfigwidget.ui:52
-#, fuzzy, kde-format
-#| msgid "Scro&llbars visibility:"
+#, kde-format
 msgid "Folding arrows visibility:"
-msgstr "Synlighed af ru&llebjælker:"
+msgstr "Synlighed af pile til foldning:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFoldingArrowVisiblity)
 #: dialogs/bordersappearanceconfigwidget.ui:63
-#, fuzzy, kde-format
-#| msgid "Show &Icon Border"
+#, kde-format
 msgid "Show on Hover"
-msgstr "Vis &ikonpanel"
+msgstr "Forhåndsvis med musen over"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFoldingArrowVisiblity)
 #: dialogs/bordersappearanceconfigwidget.ui:68
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgid "Show Always"
-msgstr "Altid"
+msgstr "Vis altid"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/bordersappearanceconfigwidget.ui:92
 #, kde-format
 msgid "Left side:"
-msgstr ""
+msgstr "Venstre side:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkIconBorder)
 #: dialogs/bordersappearanceconfigwidget.ui:99
@@ -244,10 +236,9 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarMarks)
 #: dialogs/bordersappearanceconfigwidget.ui:102
 #: dialogs/bordersappearanceconfigwidget.ui:155
-#, fuzzy, kde-format
-#| msgid "Show &scrollbar marks"
+#, kde-format
 msgid "Show marks"
-msgstr "Vis mærker på &rullebjælken"
+msgstr "Vis mærker"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkLineNumbers)
 #: dialogs/bordersappearanceconfigwidget.ui:109
@@ -277,17 +268,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineModification)
 #: dialogs/bordersappearanceconfigwidget.ui:122
-#, fuzzy, kde-format
-#| msgid "Highlight range between selected brackets"
+#, kde-format
 msgid "Highlight changed and unsaved lines"
-msgstr "Fremhæv område mellem markerede klammer"
+msgstr "Fremhæv linjer som er ændrede og ikke gemt"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/bordersappearanceconfigwidget.ui:145
-#, fuzzy, kde-format
-#| msgid "Show &scrollbar marks"
+#, kde-format
 msgid "Scrollbars:"
-msgstr "Vis mærker på &rullebjælken"
+msgstr "Rullebjælker:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMarks)
 #: dialogs/bordersappearanceconfigwidget.ui:152
@@ -312,8 +301,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarPreview)
 #: dialogs/bordersappearanceconfigwidget.ui:165
-#, fuzzy, kde-format
-#| msgid "Show text &preview on scrollbar"
+#, kde-format
 msgid "Show preview when hovering over scrollbar"
 msgstr "Forhånds&vis tekst på rullebjælke"
 
@@ -343,10 +331,9 @@ msgstr "Altid fra"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/bordersappearanceconfigwidget.ui:217
-#, fuzzy, kde-format
-#| msgid "Minim&ap width:"
+#, kde-format
 msgid "Minimap:"
-msgstr "Bredde på mini&kort:"
+msgstr "Minikort:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMiniMap)
 #: dialogs/bordersappearanceconfigwidget.ui:224
@@ -360,10 +347,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarMiniMap)
 #: dialogs/bordersappearanceconfigwidget.ui:227
-#, fuzzy, kde-format
-#| msgid "Show scrollbar mini-map"
+#, kde-format
 msgid "Show minimap"
-msgstr "Vis minikort på rullebjælken"
+msgstr "Vis minikort"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:250
@@ -401,7 +387,7 @@ msgstr ""
 #: dialogs/bordersappearanceconfigwidget.ui:279
 #, kde-format
 msgid "By date created"
-msgstr ""
+msgstr "Efter oprettelsesdato"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByPosition)
 #: dialogs/bordersappearanceconfigwidget.ui:286
@@ -411,29 +397,25 @@ msgstr "Bogmærkerne vil blive sorteret efter de linjenumre de er placeret på."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByPosition)
 #: dialogs/bordersappearanceconfigwidget.ui:289
-#, fuzzy, kde-format
-#| msgid "Show &line numbers"
+#, kde-format
 msgid "By line number"
-msgstr "Vis &linjenumre"
+msgstr "Efter linjenummer"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: dialogs/bordersappearanceconfigwidget.ui:296
-#, fuzzy, kde-format
-#| msgid "Sort Bookmarks Menu"
+#, kde-format
 msgid "Sort bookmarks menu:"
-msgstr "Sortér bogmærkemenu"
+msgstr "Sortér bogmærkemenu:"
 
 #: dialogs/clipboardhistorydialog.cpp:264
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Select next edit point"
+#, kde-format
 msgid "Select text to paste."
-msgstr "Markér næste redigeringspunkt"
+msgstr "Vælg tekst som skal indsættes."
 
 #: dialogs/clipboardhistorydialog.cpp:296
 #, kde-format
 msgid "No entries in clipboard history"
-msgstr ""
+msgstr "Ingen elementer i udklipsholderens historik"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
@@ -454,13 +436,13 @@ msgstr "Aktivér &auto-fuldførelse"
 #: dialogs/completionconfigtab.ui:42
 #, kde-format
 msgid "Auto select &first completion entry"
-msgstr "Auto-markér &første fuldførelsesindgang"
+msgstr "Vælg automatisk &første fuldførelsesindgang"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTabCompletion)
 #: dialogs/completionconfigtab.ui:49
 #, kde-format
 msgid "Cycle through the list of completions using Tab / Shift+Tab"
-msgstr ""
+msgstr "Gennemløb listen over fuldførelser med Tab / Skift+Tab"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkEnterCompletion)
 #: dialogs/completionconfigtab.ui:56
@@ -470,18 +452,19 @@ msgid ""
 "editor. If disabled, Tab key or double-click can still be used to trigger "
 "completion."
 msgstr ""
+"Et tryk på Enter vil indsætte teksten fra det valgte fuldførelseselement i "
+"editoren. Hvis deaktiveret, kan Tab-tasten eller dobbeltklik stadig bruges "
+"til at udløse fuldførelse."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkEnterCompletion)
 #: dialogs/completionconfigtab.ui:59
-#, fuzzy, kde-format
-#| msgid "Use this to unindent a selected block of text."
+#, kde-format
 msgid "Use Enter key to insert selected completion"
-msgstr "Brug dette til at afindrykke en markeret tekstblok."
+msgstr "Brug Enter tasten til at indsætte den valgte fuldførelse"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbWordCompletion)
 #: dialogs/completionconfigtab.ui:69
-#, fuzzy, kde-format
-#| msgid "A&uto Word Completion"
+#, kde-format
 msgid "A&uto word completion"
 msgstr "A&utomatisk ordfuldførelse"
 
@@ -506,15 +489,12 @@ msgstr "Fjern hale ved fuldførelse"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/completionconfigtab.ui:121
-#, fuzzy, kde-format
-#| msgid ""
-#| "Keyword completion provides suggestions based on the keywords which exist "
-#| "in the document's language."
+#, kde-format
 msgid ""
 "Word completion provides suggestions based on the words found in the document"
 msgstr ""
-"Nøgleordsfuldførelse giver forslag baseret på nøgleord som findes i i "
-"dokumentets sprog."
+"Ordfuldførelse giver forslag baseret på ord som findes i i \n"
+"dokumentet"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbKeywordCompletion)
 #: dialogs/completionconfigtab.ui:134
@@ -534,10 +514,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbShowDoc)
 #: dialogs/completionconfigtab.ui:156
-#, fuzzy, kde-format
-#| msgid "Auto Completion"
+#, kde-format
 msgid "Documentation with completion"
-msgstr "Auto-fuldførelse"
+msgstr "Dokumentation med fuldførelse"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/completionconfigtab.ui:165
@@ -546,13 +525,14 @@ msgid ""
 "Show documentation beside completion box. If disabled, documentation can be "
 "shown by pressing Alt key."
 msgstr ""
+"Vis dokumentation ved siden af fuldførelsesboksen. Hvis deaktiveret, kan "
+"dokumentation vises ved at trykke på Alt-tasten."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/editconfigwidget.ui:22
-#, fuzzy, kde-format
-#| msgid "Word Wrap"
+#, kde-format
 msgid "Word wrap:"
-msgstr "Tekstombrydning"
+msgstr "Ordombrydning:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkStaticWordWrap)
 #: dialogs/editconfigwidget.ui:29
@@ -577,7 +557,7 @@ msgstr ""
 #: dialogs/editconfigwidget.ui:32
 #, kde-format
 msgid "Wrap &words at a fixed column"
-msgstr ""
+msgstr "Ombryd &ord ved en fast kolonne"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkShowStaticWordWrapMarker)
 #: dialogs/editconfigwidget.ui:39
@@ -592,11 +572,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowStaticWordWrapMarker)
 #: dialogs/editconfigwidget.ui:42
-#, fuzzy, kde-format
-#| msgctxt "short translation please"
-#| msgid "Set the word wrap column."
+#, kde-format
 msgid "&Draw vertical line at the word wrap column"
-msgstr "Angiv kolonne for ordombrydning."
+msgstr "Vis lo&dret linje ved kolonnen for ordombrydning"
 
 #. i18n: ectx: property (text), widget (QLabel, lblWordWrap)
 #: dialogs/editconfigwidget.ui:49
@@ -622,16 +600,15 @@ msgstr "Standard input-tilstand:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/editconfigwidget.ui:120
-#, fuzzy, kde-format
-#| msgid "Auto Brackets"
+#, kde-format
 msgid "Brackets:"
-msgstr "Autoklammer"
+msgstr "Klammer:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoBrackets)
 #: dialogs/editconfigwidget.ui:127
 #, kde-format
 msgid "Automatically close brackets when opening bracket is typed"
-msgstr ""
+msgstr "Luk automatisk parenteser, når der skrives en startparentes"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbEncloseSelection)
 #: dialogs/editconfigwidget.ui:140
@@ -645,30 +622,25 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, lbEncloseSelection)
 #: dialogs/editconfigwidget.ui:143
-#, fuzzy, kde-format
-#| msgid " character"
-#| msgid_plural " characters"
+#, kde-format
 msgid "Enclosing characters:"
-msgstr " tegn"
+msgstr "Omgivende  tegn:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/editconfigwidget.ui:166
-#, fuzzy, kde-format
-#| msgid "Copy and Paste"
+#, kde-format
 msgid "Copy and paste:"
-msgstr "Kopiér og indsæt"
+msgstr "Kopiér og indsæt:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTextDragAndDrop)
 #: dialogs/editconfigwidget.ui:173
-#, fuzzy, kde-format
-#| msgid "Move selected text by drag and drop"
+#, kde-format
 msgid "Move selected text when dragged"
 msgstr "Flyt markeret tekst med træk og slip"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSmartCopyCut)
 #: dialogs/editconfigwidget.ui:180
-#, fuzzy, kde-format
-#| msgid "Copy/Cut the current line if no selection"
+#, kde-format
 msgid "Copy/cut the current line if invoked without any text selected"
 msgstr "Kopiér/klip den aktuelle linje hvis intet er markeret"
 
@@ -677,31 +649,34 @@ msgstr "Kopiér/klip den aktuelle linje hvis intet er markeret"
 #, kde-format
 msgid "When enabled, triple-clicking a line also selects its trailing newline."
 msgstr ""
+"Når aktiveret, trippel-klik på en linje vælger også dens efterfølgende "
+"linjeskift."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Triple-click selects the trailing newline"
-msgstr ""
+msgstr "Trippel-klik vælger det efterfølgende linjeskift"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
 #, kde-format
 msgid "Don't move the text cursor when pasting by mouse"
-msgstr ""
+msgstr "Flyt ikke tekstmarkøren ved indsættelse med musen"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClipboardHistoryEntries)
 #: dialogs/editconfigwidget.ui:204
-#, fuzzy, kde-format
-#| msgid "Clipboard &History"
+#, kde-format
 msgid "Max Clipboard History Entries:"
-msgstr "Udklipsholder&historik"
+msgstr "Max længde af udklipsholderhistorik:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbClipboardHistoryEntries)
 #: dialogs/editconfigwidget.ui:214
 #, kde-format
 msgid "This determines the number of entries to keep in the clipboard history"
 msgstr ""
+"Dette bestemmer antallet af indgange, der skal beholdes i udklipsholderens "
+"historik"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBracketHelp)
 #: dialogs/editconfigwidget.ui:236
@@ -710,18 +685,20 @@ msgid ""
 "When you type these characters while text is selected, they will surround "
 "the selected text instead of replacing it."
 msgstr ""
+"Når du skriver disse tegn, mens tekst er markeret, vil de omgive den "
+"markerede tekst i stedet for at erstatte den."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAccessibility)
 #: dialogs/editconfigwidget.ui:262
 #, kde-format
 msgid "Enable accessibility notifications"
-msgstr ""
+msgstr "Aktivér tilgængelighedsnotifikationer"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/editconfigwidget.ui:269
 #, kde-format
 msgid "Accessibility:"
-msgstr ""
+msgstr "Tilgængelighed:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFiletype)
 #: dialogs/filetypeconfigwidget.ui:14
@@ -805,16 +782,17 @@ msgid ""
 "set, such as highlight, indent-mode, encoding, etc.</p><p>For a full list of "
 "known variables, see the manual.</p>"
 msgstr ""
-"<p>Denne streng lader dig redigere Kates indstillinger for de filer der "
-"vælges af denne mimetype ved brug af Kate-variabler. Du kan sætte næsten et "
-"alle indstillinger, såsom syntaksfremhævningstilstand, indrykningstilstand, "
-"tegnsæt, osv.</p><p>For en fuld liste af kendte variabler, se manualen.</p>"
+"<p>Denne streng gør det muligt at konfigurere Kates indstillinger for de "
+"filer, der vælges af denne MIME-type, ved hjælp af Kate-variabler. Næsten "
+"enhver konfigurationsindstilling kan angives, såsom fremhævning, "
+"indrykningstilstand, tegnkodning osv.</p><p>Se manualen for en fuld liste "
+"over kendte variabler.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblHl)
 #: dialogs/filetypeconfigwidget.ui:123
 #, kde-format
 msgid "&Highlighting:"
-msgstr "&Syntaksfremhævning:"
+msgstr "&Fremhævning:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblIndenter)
 #: dialogs/filetypeconfigwidget.ui:136
@@ -952,10 +930,9 @@ msgstr "Tabulatorer &og mellemrum"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoDetectIndent)
 #: dialogs/indentationconfigwidget.ui:167
-#, fuzzy, kde-format
-#| msgid "A&utomatic end of line detection"
+#, kde-format
 msgid "Automatically detect file indentation"
-msgstr "A&utodetektion af linjeafslutning"
+msgstr "Autodetektion af filens indrykning"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbProperties)
 #: dialogs/indentationconfigwidget.ui:177
@@ -1022,16 +999,7 @@ msgstr "&Backspace-tast i foranstillede blanktegn af-indrykker"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/indentationconfigwidget.ui:225
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
-#| "css\">\n"
-#| "p, li { white-space: pre-wrap; }\n"
-#| "</style></head><body>\n"
-#| "<p>Tab key action (if no selection exists) <a href=\"If you want <b>Tab</"
-#| "b> to align the current line in the current code block like in emacs, "
-#| "make <b>Tab</b> a shortcut to the action <b>Align</b>.\"><span>More ...</"
-#| "span></a></p></body></html>"
+#, kde-format
 msgid ""
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
 "\">\n"
@@ -1049,7 +1017,7 @@ msgstr ""
 "<p>Handling for tabulatortast (hvis ingen markering findes) <a href=\"Hvis "
 "du vil at <b>Tabulator</b> skal justere den aktuelle linje i den aktuelle "
 "kodeblok som i Emacs, så gør <b>Tabulator</b> til en genvej til handlingen "
-"<b>Justér</b>.\"><span>Mere ...</span></a></p></body></html>"
+"<b>Formatér indrykning</b>.\"><span>Mere ...</span></a></p></body></html>"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbTabAdvances)
 #: dialogs/indentationconfigwidget.ui:276
@@ -1122,13 +1090,11 @@ msgid "Increase indentation level if in l&eading blank space"
 msgstr "Forøg indrykningsniveau hvis i &foranstillede mellemrum"
 
 #: dialogs/katedialogs.cpp:185 dialogs/katedialogs.cpp:187
-#, fuzzy, kde-format
-#| msgid " character"
-#| msgid_plural " characters"
+#, kde-format
 msgid "%v character"
 msgid_plural "%v characters"
-msgstr[0] " tegn"
-msgstr[1] " tegn"
+msgstr[0] "%v tegn"
+msgstr[1] "%v tegn"
 
 #: dialogs/katedialogs.cpp:211
 #, kde-format
@@ -1146,52 +1112,49 @@ msgid "Spellcheck"
 msgstr "Stavekontrol"
 
 #: dialogs/katedialogs.cpp:410 dialogs/katedialogs.cpp:417
-#, fuzzy, kde-format
-#| msgctxt "@item:intable Text context"
-#| msgid "Alert"
+#, kde-format
 msgid "Alt"
-msgstr "Advarsel"
+msgstr "Alt"
 
 #: dialogs/katedialogs.cpp:411 dialogs/katedialogs.cpp:419
 #, kde-format
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 #: dialogs/katedialogs.cpp:412
 #, kde-format
 msgid "Meta"
-msgstr ""
+msgstr "Meta"
 
 #: dialogs/katedialogs.cpp:413 dialogs/katedialogs.cpp:421
 #, kde-format
 msgid "Ctrl + Alt"
-msgstr ""
+msgstr "Ctrl + Alt"
 
 #: dialogs/katedialogs.cpp:414
 #, kde-format
 msgid "Meta + Alt"
-msgstr ""
+msgstr "Meta + Alt"
 
 #: dialogs/katedialogs.cpp:415
 #, kde-format
 msgid "Ctrl + Meta"
-msgstr ""
+msgstr "Ctrl + Meta"
 
 #: dialogs/katedialogs.cpp:418
-#, fuzzy, kde-format
-#| msgid "Command"
+#, kde-format
 msgid "Cmd"
-msgstr "Kommando"
+msgstr "Cmd"
 
 #: dialogs/katedialogs.cpp:420
 #, kde-format
 msgid "Cmd + Alt"
-msgstr ""
+msgstr "Cmd + Alt"
 
 #: dialogs/katedialogs.cpp:422
 #, kde-format
 msgid "Cmd + Ctrl"
-msgstr ""
+msgstr "Cmd + Ctrl"
 
 #: dialogs/katedialogs.cpp:480
 #, kde-format
@@ -1199,14 +1162,12 @@ msgid "Text Navigation"
 msgstr "Tekstnavigation"
 
 #: dialogs/katedialogs.cpp:585
-#, fuzzy, kde-format
-#| msgid " character"
-#| msgid_plural " characters"
+#, kde-format
 msgctxt "Wrap words at (value is at 20 or larger)"
 msgid "%v character"
 msgid_plural "%v characters"
-msgstr[0] " tegn"
-msgstr[1] " tegn"
+msgstr[0] "%v tegn"
+msgstr[1] "%v tegn"
 
 #: dialogs/katedialogs.cpp:590
 #, kde-format
@@ -1226,7 +1187,7 @@ msgstr "Kan være nyttigt med markdown"
 #: dialogs/katedialogs.cpp:596
 #, kde-format
 msgid "Mirror characters, similar but not exactly like auto brackets"
-msgstr "Spejl karakterer, minder om, men er ikke det samme som, autoklammer"
+msgstr "Spejl tegn, minder om, men er ikke det samme som, autoklammer"
 
 #: dialogs/katedialogs.cpp:598
 #, kde-format
@@ -1244,11 +1205,9 @@ msgid "Editing Options"
 msgstr "Redigeringsindstillinger"
 
 #: dialogs/katedialogs.cpp:754
-#, fuzzy, kde-format
-#| msgctxt "Language"
-#| msgid "Stata"
+#, kde-format
 msgid "Statusbar"
-msgstr "Stata"
+msgstr "Statuslinje"
 
 #: dialogs/katedialogs.cpp:756
 #, kde-format
@@ -1272,6 +1231,10 @@ msgid ""
 "your work in the case of a system crash. Disabling swap files may cause data "
 "loss in case of a system crash."
 msgstr ""
+"%1 sikkerhedskopierer ikke-gemte filer til \"swap-filer\". Swap-filer giver "
+"%1 mulighed for at gendanne dit arbejde i tilfælde af et systemnedbrud. "
+"Deaktivering af swap-filer kan forårsage datatab i tilfælde af et "
+"systemnedbrud."
 
 #: dialogs/katedialogs.cpp:1030
 #, kde-format
@@ -1304,7 +1267,7 @@ msgstr "Åbning og gemning af filer"
 #: dialogs/katedialogs.cpp:1258
 #, kde-format
 msgid "&Line:"
-msgstr "&linje:"
+msgstr "&Linje:"
 
 #: dialogs/katedialogs.cpp:1259
 #, kde-format
@@ -1337,6 +1300,8 @@ msgid ""
 "Reloads and will automatically reload without warning about disk changes "
 "from now until you close either the tab or window."
 msgstr ""
+"Genindlæser og vil automatisk genindlæse uden advarsel om diskændringer fra "
+"nu af, indtil du lukker enten fanebladet eller vinduet."
 
 #: dialogs/katedialogs.cpp:1474
 #, kde-format
@@ -1344,10 +1309,9 @@ msgid "View &Difference"
 msgstr "Vis &forskel"
 
 #: dialogs/katedialogs.cpp:1476
-#, fuzzy, kde-format
-#| msgid "Shows a diff of the changes"
+#, kde-format
 msgid "Shows a diff of the changes."
-msgstr "Viser en diff over ændringerne"
+msgstr "Viser en diff over ændringerne."
 
 #: dialogs/katedialogs.cpp:1481
 #, kde-format
@@ -1355,8 +1319,7 @@ msgid "&Reload"
 msgstr "&Genindlæs"
 
 #: dialogs/katedialogs.cpp:1483
-#, fuzzy, kde-format
-#| msgid "Reload the file from disk. Unsaved changes will be lost."
+#, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr "Genindlæs filen fra disken. Ikke-gemte ændringer vil gå tabt."
 
@@ -1367,17 +1330,15 @@ msgid "&Close File"
 msgstr "&Luk fil"
 
 #: dialogs/katedialogs.cpp:1489
-#, fuzzy, kde-format
-#| msgid "Close the file, discarding its content."
+#, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Luk filen og kassér indholdet."
 
 #: dialogs/katedialogs.cpp:1493
-#, fuzzy, kde-format
-#| msgid "&Save As..."
+#, kde-format
 msgctxt "@action"
 msgid "&Save As…"
-msgstr "&Gem som..."
+msgstr "&Gem som…"
 
 #: dialogs/katedialogs.cpp:1495
 #, kde-format
@@ -1436,7 +1397,7 @@ msgid ""
 msgstr ""
 "Hvis aktiveret, vil tryk på Home-tasten få markøren til at ignorere blanke "
 "tegn og gå til begyndelsen af en linjes tekst. Det samme gælder for End-"
-"tasten"
+"tasten."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSmartHome)
 #: dialogs/navigationconfigwidget.ui:38
@@ -1462,15 +1423,13 @@ msgstr "&PageUp/PageDown flytter markør"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkCamelCursor)
 #: dialogs/navigationconfigwidget.ui:55
-#, fuzzy, kde-format
-#| msgid ""
-#| "Selects whether cursor jumps full words or breaks at camel case humps."
+#, kde-format
 msgid ""
 "Selects whether cursor stops at camel case humps and underscores within a "
 "word."
 msgstr ""
-"Vælg om markøren springer hele ord eller stopper ved store bogstaver (camel "
-"case)."
+"Vælger om markøren stopper ved store bogstaver (camel case) og understreger "
+"i et ord."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCamelCursor)
 #: dialogs/navigationconfigwidget.ui:58
@@ -1478,6 +1437,8 @@ msgstr ""
 msgid ""
 "Stop at 'camelCase' and 'snake_case' subwords when moving the cursor by word"
 msgstr ""
+"Stop ved 'camelCase'- og 'snake_case'-underord, når markøren flyttes ord for "
+"ord"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAutoCenterCursor)
 #: dialogs/navigationconfigwidget.ui:79
@@ -1560,41 +1521,39 @@ msgstr "Backspace-tasten fjerner basistegnet med dets diakritiske tegn"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbCycleBookmarks)
 #: dialogs/navigationconfigwidget.ui:184
-#, fuzzy, kde-format
-#| msgid "Go to the previous bookmark."
+#, kde-format
 msgid "Allow to cycle through bookmarks"
-msgstr "Gå til det forrige bogmærke."
+msgstr "Tillad at bladre gennem bogmærker"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbMulticursor)
 #: dialogs/navigationconfigwidget.ui:194
-#, fuzzy, kde-format
-#| msgid "From &cursor"
+#, kde-format
 msgid "Multicursor"
-msgstr "Fra &markør"
+msgstr "Flere markører"
 
 #. i18n: ectx: property (text), widget (QLabel, lblMulticursormodifiers)
 #: dialogs/navigationconfigwidget.ui:200
 #, kde-format
 msgid "Multiple Cursor Modifiers"
-msgstr ""
+msgstr "Modifikatorer for flere markører"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoReloadVersionControl)
 #: dialogs/opensaveconfigadvwidget.ui:34
 #, kde-format
 msgid "Auto reload files in version control"
-msgstr ""
+msgstr "Genindlæs automatisk filer i versionsstyring"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoReloadOnExternalChanges)
 #: dialogs/opensaveconfigadvwidget.ui:41
 #, kde-format
 msgid "Auto reload files on external changes"
-msgstr ""
+msgstr "Genindlæs automatisk filer ved eksterne ændringer"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/opensaveconfigadvwidget.ui:48
 #, kde-format
 msgid "Write a backup file on save for:"
-msgstr ""
+msgstr "Skriv en sikkerhedskopifil ved gemning for:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkBackupLocalFiles)
 #: dialogs/opensaveconfigadvwidget.ui:55
@@ -1619,8 +1578,8 @@ msgid ""
 "If this option is enabled, backups for remote files will be created when "
 "saving."
 msgstr ""
-"Hvis denne indstilling er aktiveret, vil der blive taget backup af eksterne "
-"filer når de gemmes."
+"Hvis denne indstilling er aktiveret, vil der blive lavet en sikkerhedskopi "
+"af eksterne filer når de gemmes."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkBackupRemoteFiles)
 #: dialogs/opensaveconfigadvwidget.ui:68
@@ -1632,7 +1591,7 @@ msgstr "&Eksterne filer"
 #: dialogs/opensaveconfigadvwidget.ui:75
 #, kde-format
 msgid "Prefix for backup files:"
-msgstr ""
+msgstr "Præfiks for sikkerhedskopifiler:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, edtBackupPrefix)
 #: dialogs/opensaveconfigadvwidget.ui:85
@@ -1644,46 +1603,43 @@ msgstr "Angiv det præfiks som backup-fillens navn skal starte med."
 #: dialogs/opensaveconfigadvwidget.ui:92
 #, kde-format
 msgid "Suffix for backup files:"
-msgstr ""
+msgstr "Suffiks for sikkerhedskopifiler:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, edtBackupSuffix)
 #: dialogs/opensaveconfigadvwidget.ui:102
 #, kde-format
 msgid "Enter the suffix to append to the backup file names."
-msgstr "Angiv den endelse der skal tilføjes til backup-filers navn."
+msgstr "Angiv den endelse der skal tilføjes til sikkerhedskopiens filnavn."
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:109
-#, fuzzy, kde-format
-#| msgid "Swap file:"
+#, kde-format
 msgid "Swap file mode:"
-msgstr "Swap-fil:"
+msgstr "Tilstand for swapfil:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:125
 #, kde-format
 msgid "Enabled, Store In Default Directory"
-msgstr ""
+msgstr "Aktiveret, gem i standardmappe"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:130
 #, kde-format
 msgid "Enabled, Store In Custom Directory"
-msgstr ""
+msgstr "Aktiveret, gem i brugerdefineret mappe"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapDirectory)
 #: dialogs/opensaveconfigadvwidget.ui:138
-#, fuzzy, kde-format
-#| msgid "Swap file:"
+#, kde-format
 msgid "Store swap files in:"
-msgstr "Swap-fil:"
+msgstr "Gem swapfiler i:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapFileSync)
 #: dialogs/opensaveconfigadvwidget.ui:158
-#, fuzzy, kde-format
-#| msgid "Disable swap files syncing"
+#, kde-format
 msgid "Save swap files every:"
-msgstr "Deaktivér synkronisering af swap-filer"
+msgstr "Gem swapfiler hvert:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spbSwapFileSync)
 #: dialogs/opensaveconfigadvwidget.ui:171
@@ -1697,20 +1653,19 @@ msgstr "s"
 msgid ""
 "This string is located in katedialogs.cpp in KateSaveConfigTab's constructor."
 msgstr ""
+"Denne streng er placeret i katedialogs.cpp i KateSaveConfigTab's konstruktør."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkEditorConfig)
 #: dialogs/opensaveconfigadvwidget.ui:209
-#, fuzzy, kde-format
-#| msgid "Do not use config file"
+#, kde-format
 msgid "Honor settings in .editorconfig file"
-msgstr "Brug ikke konfigurationsfil"
+msgstr "Brug indstillingerne i .editorconfig filen"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseFirstLineAsDocName)
 #: dialogs/opensaveconfigadvwidget.ui:229
-#, fuzzy, kde-format
-#| msgid "Use this to close the current document"
+#, kde-format
 msgid "Use first line of untitled documents for document name"
-msgstr "Brug denne til at lukke aktive dokument"
+msgstr "Brug den første linje af dokumenter uden navn som dokumentnavn"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbFileFormat)
 #: dialogs/opensaveconfigwidget.ui:29
@@ -1722,7 +1677,7 @@ msgstr "Filformat"
 #: dialogs/opensaveconfigwidget.ui:40
 #, kde-format
 msgid "&Encoding:"
-msgstr "&Tegnsæt:"
+msgstr "&Tegnkodning:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cmbEncoding)
 #: dialogs/opensaveconfigwidget.ui:50
@@ -1731,15 +1686,15 @@ msgid ""
 "This defines the standard encoding to use to open/save files, if not changed "
 "in the open/save dialog or by using a command line option."
 msgstr ""
-"Dette bestemmer standardtegnsættet der skal bruges til at åbne/gemme filer, "
-"hvis det ikke ændres i åbn-/gem-dialogen eller ved brug af et "
+"Dette definerer den standardtegnkodning, der bruges til at åbne og gemme "
+"filer, hvis den ikke ændres i dialogboksen til at åbne/gemme eller via et "
 "kommandolinjetilvalg."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncodingDetection)
 #: dialogs/opensaveconfigwidget.ui:57
 #, kde-format
 msgid "&Encoding detection:"
-msgstr "D&etektering af tegnsæt:"
+msgstr "D&etektering af tegnkodning:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cmbEncodingDetection)
 #: dialogs/opensaveconfigwidget.ui:67
@@ -1749,15 +1704,16 @@ msgid ""
 "in the open/save dialog, nor the encoding specified on command line match "
 "the content of the file, this detection will be run."
 msgstr ""
-"Hvis hverken det tegnsæt der er valgt som standard ovenfor, eller tegnsættet "
-"angivet i åbn-/gem-dialogen, eller tegnsættet angivet på kommandolinjen, "
-"matcher indholdet af filen vil denne detektering blive kørt."
+"hvis hverken den tegnkodning, der er valgt som standard ovenfor, den "
+"tegnkodning, der er angivet i dialogboksen til at åbne/gemme, eller den "
+"tegnkodning, der er angivet på kommandolinjen, matcher filens indhold, køres "
+"denne registrering."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncodingDetection2)
 #: dialogs/opensaveconfigwidget.ui:74
 #, kde-format
 msgid "&Fallback encoding:"
-msgstr "&Reservetegnsæt:"
+msgstr "&Reservetegnkodning:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cmbEncodingFallback)
 #: dialogs/opensaveconfigwidget.ui:84
@@ -1771,14 +1727,14 @@ msgid ""
 "found, the right Unicode encoding will be chosen; otherwise encoding "
 "detection will run, if both fail the fallback encoding will be tried."
 msgstr ""
-"Dette bestemmer det reservetegnsæt der skal prøves til åbning af filer, hvis "
-"hverken det tegnsæt der er valgt som standard ovenfor, eller tegnsættet "
-"angivet i åbn-/gem-dialogen, eller tegnsættet angivet på kommandolinjen, "
-"matcher indholdet af filen. Før dette bruges gøres et forsøg på at bestemme "
-"tegnsættet ved at lede efter en byterækkefølge-markør i starten af filen. "
-"Hvis der findes en, vil det korrekte unicode-tegnsæt blive valgt, ellers vil "
-"tegnsætdetekteringen køre, hvis begge fejler vil reservetegnsættet blive "
-"prøvet."
+"Dette definerer den reservekodning, der forsøges brugt til at åbne filer, "
+"hvis hverken den tegnkodning, der er valgt som standard ovenfor, den "
+"tegnkodning, der er angivet i dialogboksen til at åbne/gemme, eller den "
+"tegnkodning, der er angivet på kommandolinjen, matcher filens indhold. Før "
+"denne bruges, forsøges det at fastslå den relevante tegnkodning ved at lede "
+"efter en byte-rækkefølgemarkering (BOM) i starten af filen: hvis der findes "
+"en, vælges den rette Unicode-tegnkodning; ellers køres registrering af "
+"tegnkodning, og hvis begge dele mislykkes, forsøges reservekodningen."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEOL)
 #: dialogs/opensaveconfigwidget.ui:91
@@ -1830,10 +1786,10 @@ msgid ""
 "Unicode encoding. The byte order mark is not visible in the displayed "
 "document."
 msgstr ""
-"Byterækkefølge-markøren er en særlig sekvens i begyndelsen af dokumenter med "
-"Unicode-tegnsæt. Det hjælper editorer med at åbne tekstdokumenter med det "
-"korrekte Unicode-tegnsæt. Byterækkefølge-markøren er ikke synlig i det viste "
-"dokument."
+"Byte-rækkefølgemarkeringen (BOM) er en særlig sekvens i begyndelsen af "
+"Unicode-kodede dokumenter. Den hjælper editorer med at åbne tekstdokumenter "
+"med den rette Unicode-tegnkodning. Byte-rækkefølgemarkeringen er ikke synlig "
+"i det viste dokument."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkEnableBOM)
 #: dialogs/opensaveconfigwidget.ui:135
@@ -1915,76 +1871,69 @@ msgstr "Tilføj linjeskift nederst i filen ved gemning"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbAutoSave)
 #: dialogs/opensaveconfigwidget.ui:239
-#, fuzzy, kde-format
-#| msgid "Enable Auto Reload"
+#, kde-format
 msgid "Enable Auto Save (local files only)"
-msgstr "Aktivér autogenindlæsning"
+msgstr "Aktivér autogenindlæsning (kun lokale filer)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbAutoSaveOnFocus)
 #: dialogs/opensaveconfigwidget.ui:254
 #, kde-format
 msgid "Auto save document when the active document is losing focus"
-msgstr ""
+msgstr "Gem automatisk dokumentet, når det aktive dokument mister fokus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/opensaveconfigwidget.ui:263
 #, kde-format
 msgid "Auto save interval:"
-msgstr ""
+msgstr "Interval for automatisk gemning:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spbAutoSaveInterval)
 #: dialogs/opensaveconfigwidget.ui:273
 #, kde-format
 msgid " seconds"
-msgstr ""
+msgstr " sekunder"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowHighlightingMode)
 #: dialogs/statusbarconfigwidget.ui:19
-#, fuzzy, kde-format
-#| msgid "Syntax highlighting"
+#, kde-format
 msgid "Show highlighting mode"
-msgstr "Syntaksfremhævning"
+msgstr "Vis syntaksfremhævning"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowInputMode)
 #: dialogs/statusbarconfigwidget.ui:26
-#, fuzzy, kde-format
-#| msgid "Use Vi input mode"
+#, kde-format
 msgid "Show input mode"
-msgstr "Brug Vi-input-tilstand"
+msgstr "Vis input-tilstand"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowActiveDictionary)
 #: dialogs/statusbarconfigwidget.ui:33
-#, fuzzy, kde-format
-#| msgid "Change dictionary"
+#, kde-format
 msgid "Show active dictionary"
-msgstr "Skift ordbog"
+msgstr "Vis aktuel ordbog"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowTabSetting)
 #: dialogs/statusbarconfigwidget.ui:40
-#, fuzzy, kde-format
-#| msgid "Show tab indicators:"
+#, kde-format
 msgid "Show tab setting"
-msgstr "Vis tabulatorindikering:"
+msgstr "Vis tabulatorindstilling"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowLineColumn)
 #: dialogs/statusbarconfigwidget.ui:47
-#, fuzzy, kde-format
-#| msgid "Show line count"
+#, kde-format
 msgid "Show line column"
-msgstr "Vis antal linjer"
+msgstr "Vis linje kolonne"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowEncoding)
 #: dialogs/statusbarconfigwidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Broken Encoding"
+#, kde-format
 msgid "Show File Encoding"
-msgstr "Defekt tegnsæt"
+msgstr "Vis filens tegnkodning"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowEOL)
 #: dialogs/statusbarconfigwidget.ui:61
 #, kde-format
 msgid "Show Line Ending Type"
-msgstr ""
+msgstr "Vis linjeafslutningstype"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/textareaappearanceconfigwidget.ui:28
@@ -1994,10 +1943,9 @@ msgstr "Editorskrifttype:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblLineHeight)
 #: dialogs/textareaappearanceconfigwidget.ui:48
-#, fuzzy, kde-format
-#| msgid "Line length limit:"
+#, kde-format
 msgid "&Line Height Multiplier:"
-msgstr "Grænse på linjelængde:"
+msgstr "Multiplikator for &linjelængde:"
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, spbLineHeightMultiplier)
 #: dialogs/textareaappearanceconfigwidget.ui:58
@@ -2006,6 +1954,8 @@ msgid ""
 "This value will be multiplied with the font's default line height. A value "
 "of 1.0 means that the default height will be used."
 msgstr ""
+"Denne værdi vil blive ganget med skrifttypens standardlinjehøjde. En værdi "
+"på 1,0 betyder, at standardhøjden vil blive brugt."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/textareaappearanceconfigwidget.ui:93
@@ -2027,8 +1977,7 @@ msgstr "Altid"
 
 #. i18n: ectx: property (text), widget (QLabel, lbMarkerDescription)
 #: dialogs/textareaappearanceconfigwidget.ui:122
-#, fuzzy, kde-format
-#| msgid "Whitespace indicator size:"
+#, kde-format
 msgid "Whitespace indicator si&ze:"
 msgstr "Størrelse på indikering af blanktegn:"
 
@@ -2040,10 +1989,9 @@ msgstr "Størrelse på den synlige fremhævningsmarkør."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/textareaappearanceconfigwidget.ui:166
-#, fuzzy, kde-format
-#| msgid "Show tab indicators:"
+#, kde-format
 msgid "Show &tab indicators:"
-msgstr "Vis tabulatorindikering:"
+msgstr "Vis &tabulatorindikering:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkShowTabs)
 #: dialogs/textareaappearanceconfigwidget.ui:176
@@ -2090,13 +2038,16 @@ msgid ""
 "bracket, especially in long function/class declarations and deeply nested if "
 "blocks"
 msgstr ""
+"Hvis dette er aktiveret, vises en forhåndsvisning af linjerne nær en "
+"matchende startparentes. Dette kan hjælpe med hurtigt at bestemme konteksten "
+"for en slutparentes, især i lange funktions-/klassedeklarationer og dybt "
+"indlejrede if-blokke"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowBracketMatchPreview)
 #: dialogs/textareaappearanceconfigwidget.ui:225
-#, fuzzy, kde-format
-#| msgid "Show preview of folded code"
+#, kde-format
 msgid "Show preview of matching open bracket"
-msgstr "Forhåndsvis foldet kode"
+msgstr "Forhåndsvis matchende startklamme"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkAnimateBracketMatching)
 #: dialogs/textareaappearanceconfigwidget.ui:232
@@ -2118,6 +2069,8 @@ msgstr ""
 #, kde-format
 msgid "Flash matching bracket when cursor moves to other bracket in pair"
 msgstr ""
+"Blink matchende parentes, når markøren flyttes til den anden parentes i "
+"parret"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/textareaappearanceconfigwidget.ui:261
@@ -2151,10 +2104,9 @@ msgstr "Vis antal linjer"
 
 #. i18n: ectx: property (text), widget (QLabel, label_25)
 #: dialogs/textareaappearanceconfigwidget.ui:304
-#, fuzzy, kde-format
-#| msgid "Fold first line"
+#, kde-format
 msgid "Fold first line:"
-msgstr "Foldning af første linje"
+msgstr "Foldning af første linje:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkFoldFirstLine)
 #: dialogs/textareaappearanceconfigwidget.ui:317
@@ -2178,8 +2130,7 @@ msgstr "Dynamisk ordombrydning:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkDynWrapAtStaticMarker)
 #: dialogs/textareaappearanceconfigwidget.ui:344
-#, fuzzy, kde-format
-#| msgid "Wrap dynamic at static word wrap marker"
+#, kde-format
 msgid "Wrap dynamically at static word wrap marker"
 msgstr "Ombryd dynamisk ved statisk ordombrydningsmærke"
 
@@ -2203,17 +2154,15 @@ msgstr "Vælg hvornår dynamiske tekstombrydningsindikatorer skal vises."
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: dialogs/textareaappearanceconfigwidget.ui:391
-#, fuzzy, kde-format
-#| msgid "Indent wrapped lines:"
+#, kde-format
 msgid "I&ndent wrapped lines:"
-msgstr "Indryk linjer der er ombrudte:"
+msgstr "&Indryk linjer der er ombrudte:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblDynamicWordWrapIndicators_2)
 #: dialogs/textareaappearanceconfigwidget.ui:408
-#, fuzzy, kde-format
-#| msgid "Don't indent lines wider than:"
+#, kde-format
 msgid "&Don't indent lines wider than:"
-msgstr "Indryk ikke linjer som er bredere end:"
+msgstr "In&dryk ikke linjer som er bredere end:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbDynamicWordWrapDepth)
 #: dialogs/textareaappearanceconfigwidget.ui:424
@@ -2243,10 +2192,9 @@ msgstr "% af tekstvinduets bredde"
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
 #: dialogs/textareaappearanceconfigwidget.ui:443
-#, fuzzy, kde-format
-#| msgid "Show i&ndentation lines"
+#, kde-format
 msgid "Show i&ndentation lines:"
-msgstr "Vis i&ndrykningslinjer"
+msgstr "Vis i&ndrykningslinjer:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowIndentationLines)
 #: dialogs/textareaappearanceconfigwidget.ui:453
@@ -2272,7 +2220,7 @@ msgstr "Genindlæs dokument automatisk"
 #: document/katedocument.cpp:225
 #, kde-format
 msgid "Automatic reload the document when it was changed on disk"
-msgstr "Genindlæs automatisk dokumentet når det blev ændret på disken"
+msgstr "Genindlæs automatisk dokumentet når det er ændret på disken"
 
 #: document/katedocument.cpp:2309
 #, kde-format
@@ -2280,8 +2228,8 @@ msgid ""
 "The file %1 could not be loaded, as it was not possible to read from it.<br /"
 ">Check if you have read access to this file."
 msgstr ""
-"Filen %1 kunne ikke indlæses, da det ikke var muligt at læse fra den.<br /"
-">Kontrollér om du har læseadgang til denne fil."
+"Filen %1 kunne ikke indlæses, da det ikke var muligt at læse fra den.<br /> "
+"Kontrollér om du har læseadgang til denne fil."
 
 #: document/katedocument.cpp:2314
 #, kde-format
@@ -2295,8 +2243,7 @@ msgid "&Close"
 msgstr "&Luk"
 
 #: document/katedocument.cpp:2319 document/katedocument.cpp:6590
-#, fuzzy, kde-format
-#| msgid "Close message"
+#, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
 msgstr "Luk besked"
@@ -2309,10 +2256,10 @@ msgid ""
 ">Either reopen the file with the correct encoding chosen or enable the read-"
 "write mode again in the tools menu to be able to edit it."
 msgstr ""
-"Filen %1 blev åbnet med tegnsættet %2 men indeholdt ugyldige tegn.<br />Den "
-"er sat i skrivebeskyttet tilstand da indholdet kan blive ødelagt hvis den "
-"gemmes.<br />Åbn filen igen med det korrekte tegnsæt valgt eller aktivér læs/"
-"skriv-tilstand igen i menuen Værktøjer for at kunne redigere den."
+"Filen %1 blev åbnet med tegnkodningen %2, men indeholdt ugyldige tegn.<br /"
+">Den er sat i skrivebeskyttet tilstand, da lagring kan ødelægge dens indhold."
+"<br />Genåbn enten filen med den korrekte tegnkodning valgt, eller aktivér "
+"læse-/skrivetilstand igen i menuen Værktøjer for at kunne redigere den."
 
 #: document/katedocument.cpp:2470
 #, kde-format
@@ -2379,8 +2326,8 @@ msgid ""
 "The selected encoding cannot encode every Unicode character in this "
 "document. Do you really want to save it? There could be some data lost."
 msgstr ""
-"Det valgte tegnsæt indeholder ikke alle Unicode-tegn i dokumentet. Vil du "
-"virkelig gemme det? Datatab kan forekomme."
+"Den valgte tegnkodning kan ikke kode alle Unicode-tegn i dette dokument. Vil "
+"du virkelig gemme det? Der kan gå data tabt."
 
 #: document/katedocument.cpp:2603
 #, kde-format
@@ -2412,7 +2359,7 @@ msgstr ""
 #: document/katedocument.cpp:2729
 #, kde-format
 msgid "Failed to create backup copy."
-msgstr "Kunne ikke oprette backup-kopi."
+msgstr "Kunne ikke oprette sikkerhedskopi."
 
 #: document/katedocument.cpp:2730
 #, kde-format
@@ -2431,10 +2378,9 @@ msgid "Close Nevertheless"
 msgstr "Luk alligevel"
 
 #: document/katedocument.cpp:4644
-#, fuzzy, kde-format
-#| msgid "Untitled"
+#, kde-format
 msgid "Untitled (%1)"
-msgstr "Unavngivet"
+msgstr "Unavngivet (%1)"
 
 #: document/katedocument.cpp:4646
 #, kde-format
@@ -2456,16 +2402,23 @@ msgid ""
 "\n"
 "Close the other document and save?"
 msgstr ""
+"Filen %1 er allerede åben i et andet dokument.\n"
+"\n"
+"Hvis dette dokument gemmes der, vil det efterlade to dokumenter for den "
+"samme fil, og hvis et af dem gemmes, vil det overskrive ændringerne i det "
+"andet.\n"
+"\n"
+"Luk det andet dokument og gem?"
 
 #: document/katedocument.cpp:5073
 #, kde-format
 msgid "File Already Open"
-msgstr ""
+msgstr "Filen er allerede åben"
 
 #: document/katedocument.cpp:5074
 #, kde-format
 msgid "Close Other && Save"
-msgstr ""
+msgstr "Luk andet && gem"
 
 #: document/katedocument.cpp:5086
 #, kde-format
@@ -2517,16 +2470,14 @@ msgstr ""
 "remove-trailing-spaces"
 
 #: document/katedocument.cpp:5745
-#, fuzzy, kde-format
-#| msgid "The file '%1' was modified by another program."
+#, kde-format
 msgid "The file '%1' was modified on disk."
-msgstr "Filen \"%1\" er blevet ændret af et andet program."
+msgstr "Filen \"%1\" er blevet ændret på disken."
 
 #: document/katedocument.cpp:5747
-#, fuzzy, kde-format
-#| msgid "The file '%1' was deleted by another program."
+#, kde-format
 msgid "The file '%1' was deleted or moved on disk."
-msgstr "Filen \"%1\" blev slettet af et andet program."
+msgstr "Filen \"%1\" blev slettet eller flyttet på disken."
 
 #: document/katedocument.cpp:6083
 #, kde-format
@@ -2568,15 +2519,13 @@ msgid "Normal Mode"
 msgstr "Normal tilstand"
 
 #: inputmode/kateviinputmode.cpp:33
-#, fuzzy, kde-format
-#| msgid "VI: INSERT MODE"
+#, kde-format
 msgctxt "The INSERT mode of VI"
 msgid "VI: INSERT"
 msgstr "Vi: INDSÆTNINGSTILSTAND"
 
 #: inputmode/kateviinputmode.cpp:36
-#, fuzzy, kde-format
-#| msgid "VI: NORMAL MODE"
+#, kde-format
 msgctxt "The NORMAL mode of VI"
 msgid "VI: NORMAL"
 msgstr "Vi: NORMALTILSTAND"
@@ -2658,12 +2607,10 @@ msgid "Modes && Filetypes"
 msgstr "Tilstande og filtyper"
 
 #: mode/katemodemenulist.cpp:137
-#, fuzzy, kde-format
-#| msgctxt "Placeholder in search bar"
-#| msgid "Search..."
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
-msgstr "Søg..."
+msgstr "Søg…"
 
 #: mode/katemodemenulist.cpp:139
 #, kde-format
@@ -2717,7 +2664,7 @@ msgstr "Udskriv syntaksfork&laring"
 #: printing/printconfigwidgets.cpp:46
 #, kde-format
 msgid "Don't print folded code"
-msgstr ""
+msgstr "Udskriv ikke foldet kode"
 
 #: printing/printconfigwidgets.cpp:54
 #, kde-format
@@ -2891,10 +2838,9 @@ msgid "&Color theme:"
 msgstr "&Farvetema:"
 
 #: printing/printconfigwidgets.cpp:494
-#, fuzzy, kde-format
-#| msgid "Font"
+#, kde-format
 msgid "Font:"
-msgstr "Skrifttype"
+msgstr "Skrifttype:"
 
 #: printing/printconfigwidgets.cpp:498
 #, kde-format
@@ -2932,16 +2878,12 @@ msgid "Select the color theme to use for the print."
 msgstr "Vælg det farvetema der skal bruges til udskriften."
 
 #: printing/printconfigwidgets.cpp:549
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>If enabled, the background color of the editor will be used.</"
-#| "p><p>This may be useful if your color scheme is designed for a dark "
-#| "background.</p>"
+#, kde-format
 msgid ""
 "<p>If enabled, the background color of the editor will be used.</p><p>This "
 "may be useful if your color theme is designed for a dark background.</p>"
 msgstr ""
-"<p>Hvis aktiveret, vil editorens baggrundsfarve blive anvendt.</p> <p>Dette "
+"<p>Hvis aktiveret, vil editorens baggrundsfarve blive anvendt.</p><p>Dette "
 "kan være nyttigt hvis dit farveskema er designet til en mørk baggrund.</p>"
 
 #: printing/printconfigwidgets.cpp:552
@@ -3007,144 +2949,109 @@ msgid "Emmet"
 msgstr "Emmet"
 
 #: script/data/commands/emmet.js:13
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Wrap with tag"
+#, kde-format
 msgctxt "Script command name"
 msgid "Wrap with Tag"
 msgstr "Ombryd med mærke"
 
 #: script/data/commands/emmet.js:18
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Move cursor to matching tag"
+#, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Matching Tag"
 msgstr "Flyt markør til matchende mærke"
 
 #: script/data/commands/emmet.js:22
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Select HTML/XML tag contents inwards"
+#, kde-format
 msgctxt "Script command name"
 msgid "Select HTML/XML Tag Contents Inwards"
 msgstr "Markér HTML-/XML-mærkeindhold indad"
 
 #: script/data/commands/emmet.js:26
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Select HTML/XML tag contents outwards"
+#, kde-format
 msgctxt "Script command name"
 msgid "Select HTML/XML Tag Contents Outwards"
 msgstr "Markér HTML-/XML-mærkeindhold udad"
 
 #: script/data/commands/emmet.js:30
-#, fuzzy, kde-format
-#| msgid "Toggle Comment"
+#, kde-format
 msgctxt "Script command name"
 msgid "Toggle Comment"
 msgstr "Slå kommentar til/fra"
 
 #: script/data/commands/emmet.js:34
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Go to next edit point"
+#, kde-format
 msgctxt "Script command name"
 msgid "Go to Next Edit Point"
 msgstr "Gå til næste redigeringspunkt"
 
 #: script/data/commands/emmet.js:38
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Go to previous edit point"
+#, kde-format
 msgctxt "Script command name"
 msgid "Go to Previous Edit Point"
 msgstr "Gå til forrige redigeringspunkt"
 
 #: script/data/commands/emmet.js:42
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Select next edit point"
+#, kde-format
 msgctxt "Script command name"
 msgid "Select Next Edit Point"
 msgstr "Markér næste redigeringspunkt"
 
 #: script/data/commands/emmet.js:46
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Select previous edit point"
+#, kde-format
 msgctxt "Script command name"
 msgid "Select Previous Edit Point"
 msgstr "Markér forrige redigeringspunkt"
 
 #: script/data/commands/emmet.js:50
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Delete tag under cursor"
+#, kde-format
 msgctxt "Script command name"
 msgid "Delete Tag Under Cursor"
 msgstr "Slet mærke under markør"
 
 #: script/data/commands/emmet.js:54
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Split or join a tag"
+#, kde-format
 msgctxt "Script command name"
 msgid "Split or Join a Tag"
 msgstr "Opdel eller flet et mærke"
 
 #: script/data/commands/emmet.js:58
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Evaluate a simple math expression"
+#, kde-format
 msgctxt "Script command name"
 msgid "Evaluate a Simple Math Expression"
 msgstr "Evaluér et simpelt matematisk udtryk"
 
 #: script/data/commands/emmet.js:62
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Decrement number by 1"
+#, kde-format
 msgctxt "Script command name"
 msgid "Decrement Number by 1"
 msgstr "Formindsk tal med 1"
 
 #: script/data/commands/emmet.js:66
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Decrement number by 10"
+#, kde-format
 msgctxt "Script command name"
 msgid "Decrement Number by 10"
 msgstr "Formindsk tal med 10"
 
 #: script/data/commands/emmet.js:70
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Decrement number by 0.1"
+#, kde-format
 msgctxt "Script command name"
 msgid "Decrement Number by 0.1"
 msgstr "Formindsk tal med 0.1"
 
 #: script/data/commands/emmet.js:74
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Increment number by 1"
+#, kde-format
 msgctxt "Script command name"
 msgid "Increment Number by 1"
 msgstr "Forøg tal med 1"
 
 #: script/data/commands/emmet.js:78
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Increment number by 10"
+#, kde-format
 msgctxt "Script command name"
 msgid "Increment Number by 10"
 msgstr "Forøg tal med 10"
 
 #: script/data/commands/emmet.js:82
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Increment number by 0.1"
+#, kde-format
 msgctxt "Script command name"
 msgid "Increment Number by 0.1"
 msgstr "Forøg tal med 0.1"
@@ -3177,16 +3084,13 @@ msgstr "Flytter caret til den aktuelle opmærknings par"
 msgid ""
 "Select contents of HTML/XML tag, moving inward on continuous invocations"
 msgstr ""
-"Markér indhold af HTML-/XML-opmærkning, flytter indad ved fortsættende "
-"invokationer"
+"Markér indhold af HTML-/XML-opmærkning, flytter indad ved gentagne kald"
 
 #: script/data/commands/emmet.js:100
 #, kde-format
 msgid ""
 "Select contents of HTML/XML tag, moving outwards on continuous invocations"
-msgstr ""
-"Markér indhold af HTML-/XML-opmærkning, flytter udad ved fortsættende "
-"invokationer"
+msgstr "Markér indhold af HTML-/XML-opmærkning, flytter udad ved gentagne kald"
 
 #: script/data/commands/emmet.js:101
 #, kde-format
@@ -3259,9 +3163,7 @@ msgid "Increment number under cursor by 0.1"
 msgstr "Forøg tal under markør med 0,1"
 
 #: script/data/commands/jumpMatchingIndent.js:9
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Move cursor to previous matching indent"
+#, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Previous Matching Indent"
 msgstr "Flyt markør til forrige matchende indrykning"
@@ -3277,28 +3179,22 @@ msgid "Navigation"
 msgstr "Navigation"
 
 #: script/data/commands/jumpMatchingIndent.js:14
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Next Matching Indent"
 msgstr "Flyt markør til næste matchende indrykning"
 
 #: script/data/commands/jumpMatchingIndent.js:19
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Next Blank Line"
-msgstr "Flyt markør til næste matchende indrykning"
+msgstr "Flyt markør til næste tomme linje"
 
 #: script/data/commands/jumpMatchingIndent.js:24
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Move cursor to previous matching indent"
+#, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Previous Blank Line"
-msgstr "Flyt markør til forrige matchende indrykning"
+msgstr "Flyt markør til forrige tomme linje"
 
 #: script/data/commands/jumpMatchingIndent.js:80
 #, kde-format
@@ -3311,37 +3207,32 @@ msgid "Move cursor to next matching indent"
 msgstr "Flyt markør til næste matchende indrykning"
 
 #: script/data/commands/jumpMatchingIndent.js:85
-#, fuzzy, kde-format
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgid "Move cursor to next blank line"
-msgstr "Flyt markør til næste matchende indrykning"
+msgstr "Flyt markør til næste tomme linje"
 
 #: script/data/commands/jumpMatchingIndent.js:87
-#, fuzzy, kde-format
-#| msgid "Move cursor to previous matching indent"
+#, kde-format
 msgid "Move cursor to previous blank line"
-msgstr "Flyt markør til forrige matchende indrykning"
+msgstr "Flyt markør til forrige tomme linje"
 
 #: script/data/commands/navigation.js:9
 #, kde-format
 msgctxt "Script command name"
 msgid "Go to Next Paragraph"
-msgstr ""
+msgstr "Gå til næste afsnit"
 
 #: script/data/commands/navigation.js:13
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Go to previous edit point"
+#, kde-format
 msgctxt "Script command name"
 msgid "Go to Previous Paragraph"
-msgstr "Gå til forrige redigeringspunkt"
+msgstr "Gå til forrige afsnit"
 
 #: script/data/commands/utils.js:9
-#, fuzzy, kde-format
-#| msgid "Re&move trailing spaces:"
+#, kde-format
 msgctxt "Script command name"
 msgid "Remove Trailing Spaces"
-msgstr "&Fjern efterstillede mellemrum:"
+msgstr "Fjern efterstillede mellemrum"
 
 #: script/data/commands/utils.js:10 script/data/commands/utils.js:14
 #: script/data/commands/utils.js:18 script/data/commands/utils.js:22
@@ -3355,22 +3246,19 @@ msgid "Editing"
 msgstr "Redigering"
 
 #: script/data/commands/utils.js:13
-#, fuzzy, kde-format
-#| msgid "Re&move trailing spaces:"
+#, kde-format
 msgctxt "Script command name"
 msgid "Remove Leading Spaces"
-msgstr "&Fjern efterstillede mellemrum:"
+msgstr "Fjern foranstillede mellemrum"
 
 #: script/data/commands/utils.js:17
-#, fuzzy, kde-format
-#| msgid "Re&move trailing spaces:"
+#, kde-format
 msgctxt "Script command name"
 msgid "Remove Trailing and Leading Spaces"
-msgstr "&Fjern efterstillede mellemrum:"
+msgstr "Fjern mellemrum før og efter"
 
 #: script/data/commands/utils.js:21
-#, fuzzy, kde-format
-#| msgid "Join Lines"
+#, kde-format
 msgctxt "Script command name"
 msgid "Join Lines"
 msgstr "Slå linjer sammen"
@@ -3400,12 +3288,10 @@ msgid "Duplicate Selected Lines Up"
 msgstr "Duplikér markerede linjer opad"
 
 #: script/data/commands/utils.js:43
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Duplicate Selected Lines Up"
+#, kde-format
 msgctxt "Script command name"
 msgid "Duplicate selected text"
-msgstr "Duplikér markerede linjer opad"
+msgstr "Duplikér markeret tekst"
 
 #: script/data/commands/utils.js:47
 #, kde-format
@@ -3420,11 +3306,10 @@ msgid "URI-decode Selected Text"
 msgstr "URI-dekod markeret tekst"
 
 #: script/data/commands/utils.js:55
-#, fuzzy, kde-format
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgctxt "Script command name"
 msgid "Remove Empty Lines"
-msgstr "Flyt markør til næste matchende indrykning"
+msgstr "Fjern tomme linjer"
 
 #: script/data/commands/utils.js:410
 #, kde-format
@@ -3505,6 +3390,15 @@ msgid ""
 "first non-blank character that occurs after a colon to align them all on the "
 "same column."
 msgstr ""
+"Denne kommando justerer linjer i den valgte blok eller i hele dokumentet til "
+"den kolonne, der er angivet af et regulært udtryk givet som et argument."
+"<br><br>Hvis du angiver et tomt mønster, vil den som standard justere til "
+"det første ikke-blanke tegn.<br>Hvis mønsteret har en indfangning, vil den "
+"indrykke ved det indfangede match.<br><br><i>Eksempler</i>:"
+"<br>'<code>alignon -</code>' vil indsætte mellemrum før det første '-' på "
+"hver linje for at justere dem alle til den samme kolonne.<br>'<code>alignon :"
+"\\s+(.)</code>' vil indsætte mellemrum før det første ikke-blanke tegn, der "
+"forekommer efter et kolon, for at justere dem alle til den samme kolonne."
 
 #: script/data/commands/utils.js:434
 #, kde-format
@@ -3583,6 +3477,9 @@ msgid ""
 "Select text forward from current cursor position to the first occurrence of "
 "the given argument after it (or the end of the current line by default)."
 msgstr ""
+"Markér tekst fremad fra den aktuelle markørposition til den første forekomst "
+"af det givne argument efter den (eller slutningen af den aktuelle linje som "
+"standard)."
 
 #: script/data/commands/utils.js:452
 #, kde-format
@@ -3591,6 +3488,9 @@ msgid ""
 "the given argument before it (or the beginning of the current line by "
 "default)."
 msgstr ""
+"Markér tekst bagud fra den aktuelle markørposition til den sidste forekomst "
+"af det givne argument før den (eller begyndelsen af den aktuelle linje som "
+"standard)."
 
 #: script/data/indentation/ada.js:2
 #, kde-format
@@ -3716,10 +3616,9 @@ msgid "No help specified for command '%1' in script %2"
 msgstr "Ingen hjælp angivet for kommandoen \"%1\" i scriptet %2"
 
 #: script/katescript.cpp:282
-#, fuzzy, kde-format
-#| msgid "Error loading script %1"
+#, kde-format
 msgid "Error loading script %1: %2"
-msgstr "Fejl under indlæsning af scriptet %1"
+msgstr "Fejl under indlæsning af scriptet %1: %2"
 
 #: script/katescriptmanager.cpp:319
 #, kde-format
@@ -3789,10 +3688,9 @@ msgid "SearchHighLight"
 msgstr "FremhævningsSøgning"
 
 #: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
-#, fuzzy, kde-format
-#| msgid "Clear Dictionary Ranges"
+#, kde-format
 msgid "Clear history"
-msgstr "Ryd ordbogsområder"
+msgstr "Ryd historik"
 
 #: search/katesearchbar.cpp:1171
 #, kde-format
@@ -3802,11 +3700,10 @@ msgstr "Begyndelse af linje"
 #: search/katesearchbar.cpp:1172
 #, kde-format
 msgid "End of line"
-msgstr "Linjeafslutning"
+msgstr "Slutning af linje"
 
 #: search/katesearchbar.cpp:1174
-#, fuzzy, kde-format
-#| msgid "Any single character (excluding line breaks)"
+#, kde-format
 msgid "Match any character excluding new line (by default)"
 msgstr "Et hvilkensomhelst enkelt tegn (undtaget linjeskift)"
 
@@ -3893,7 +3790,7 @@ msgstr "Ikke-ciffer"
 #: search/katesearchbar.cpp:1219
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
-msgstr "Mellemrum (undtagen linjeskift)"
+msgstr "Blanktegn (undtagen linjeskift)"
 
 #: search/katesearchbar.cpp:1220
 #, kde-format
@@ -3908,17 +3805,17 @@ msgstr "Ordtegn (alfanumeriske tegn plus \"_\")"
 #: search/katesearchbar.cpp:1222
 #, kde-format
 msgid "Non-word character"
-msgstr "Tegn som ikke er ordkarakterer"
+msgstr "Tegn som ikke er ordtegn"
 
 #: search/katesearchbar.cpp:1225
 #, kde-format
 msgid "Octal character 000 to 377 (2^8-1)"
-msgstr "Oktal tegnrepresentation 000 til 377 (2^8-1)"
+msgstr "Oktal tegn 000 til 377 (2^8-1)"
 
 #: search/katesearchbar.cpp:1226
 #, kde-format
 msgid "Hex character 0000 to FFFF (2^16-1)"
-msgstr "Hextegn 0000 til FFFF (2^16-1)"
+msgstr "Hexadecimal tegn 0000 til FFFF (2^16-1)"
 
 #: search/katesearchbar.cpp:1227
 #, kde-format
@@ -3943,12 +3840,12 @@ msgstr "Negativt fremadkig"
 #: search/katesearchbar.cpp:1237
 #, kde-format
 msgid "Fixed-length positive lookbehind"
-msgstr ""
+msgstr "Positivt lookbehind med fast længde"
 
 #: search/katesearchbar.cpp:1238
 #, kde-format
 msgid "Fixed-length negative lookbehind"
-msgstr ""
+msgstr "Negativt lookbehind med fast længde"
 
 #: search/katesearchbar.cpp:1243
 #, kde-format
@@ -3968,12 +3865,12 @@ msgstr "Afslut konvertering af store/små bogstaver"
 #: search/katesearchbar.cpp:1246
 #, kde-format
 msgid "Lowercase first character conversion"
-msgstr "Konvertering af første bog til lille"
+msgstr "Konvertering af første tegn til lille"
 
 #: search/katesearchbar.cpp:1247
 #, kde-format
 msgid "Uppercase first character conversion"
-msgstr "Konvertering af første bog til stort"
+msgstr "Konvertering af første tegn til stort (versal)"
 
 #: search/katesearchbar.cpp:1248
 #, kde-format
@@ -4058,7 +3955,7 @@ msgstr "Hele ord"
 #: search/searchbarpower.ui:123
 #, kde-format
 msgid "Escape sequences"
-msgstr "Undvigesekvenser"
+msgstr "Escape-sekvenser"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchMode)
 #: search/searchbarpower.ui:128
@@ -4127,12 +4024,10 @@ msgid "Spell check canceled."
 msgstr "Stavekontrol annulleret."
 
 #: spellcheck/spellcheckbar.cpp:245
-#, fuzzy, kde-format
-#| msgctxt "progress label"
-#| msgid "Spell checking in progress..."
+#, kde-format
 msgctxt "@info:progress"
 msgid "Spell checking in progress…"
-msgstr "Stavekontrol i gang..."
+msgstr "Stavekontrol i gang…"
 
 #: spellcheck/spellcheckbar.cpp:246 spellcheck/spellcheckbar.cpp:435
 #, kde-format
@@ -4366,11 +4261,10 @@ msgid "I&gnore All"
 msgstr "I&gnorér alle"
 
 #: spellcheck/spellcheckdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Spelling (from cursor)..."
+#, kde-format
 msgctxt "@action"
 msgid "Spelling (from Cursor)…"
-msgstr "Stavekontrol (fra markøren)..."
+msgstr "Stavekontrol (fra markøren)…"
 
 #: spellcheck/spellcheckdialog.cpp:54
 #, kde-format
@@ -4388,27 +4282,23 @@ msgid "Add to Dictionary"
 msgstr "Føj til ordbog"
 
 #: spellcheck/spellingmenu.cpp:170
-#, fuzzy, kde-format
-#| msgid "Spelling"
+#, kde-format
 msgid "Spelling '%1'"
-msgstr "Stavekontrol"
+msgstr "Stavning '%1'"
 
 #: swapfile/kateswapdiffcreator.cpp:87
-#, fuzzy, kde-format
-#| msgid ""
-#| "The diff command could not be started. Please make sure that diff(1) is "
-#| "installed and in your PATH."
+#, kde-format
 msgid ""
 "The diff command could not be found. Please make sure that diff(1) is "
 "installed and in your PATH."
 msgstr ""
-"Diff-kommandoen kunne ikke startes. Sørg for at diff(1) er installeret og i "
+"Diff-kommandoen kunne ikke findes. Sørg for at diff(1) er installeret og i "
 "din søgesti (PATH)."
 
 #: swapfile/kateswapdiffcreator.cpp:98
 #, kde-format
 msgid "The diff command '%1' could not be started."
-msgstr ""
+msgstr "Diff-kommandoen '%1' kunne ikke startes."
 
 #: swapfile/kateswapfile.cpp:642
 #, kde-format
@@ -4431,8 +4321,7 @@ msgid "Discard"
 msgstr "Kassér"
 
 #: syntax/katecolortreewidget.cpp:34 syntax/katecolortreewidget.cpp:61
-#, fuzzy, kde-format
-#| msgid "Use default color from the KDE color scheme"
+#, kde-format
 msgid "Use default color from the color theme"
 msgstr "Brug standardfarve fra KDE's farvetema"
 
@@ -4497,32 +4386,28 @@ msgid "S&trikeout"
 msgstr "Gennems&treg"
 
 #: syntax/katestyletreewidget.cpp:260
-#, fuzzy, kde-format
-#| msgid "Normal &Color..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Normal &Color…"
-msgstr "Normal &farve..."
+msgstr "Normal &farve…"
 
 #: syntax/katestyletreewidget.cpp:263
-#, fuzzy, kde-format
-#| msgid "&Selected Color..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Selected Color…"
-msgstr "&Markeret farve..."
+msgstr "&Markeret farve…"
 
 #: syntax/katestyletreewidget.cpp:266
-#, fuzzy, kde-format
-#| msgid "&Background Color..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Background Color…"
-msgstr "&Baggrundsfarve..."
+msgstr "&Baggrundsfarve…"
 
 #: syntax/katestyletreewidget.cpp:269
-#, fuzzy, kde-format
-#| msgid "S&elected Background Color..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "S&elected Background Color…"
-msgstr "&Markeret baggrundsfarve..."
+msgstr "&Markeret baggrundsfarve…"
 
 #: syntax/katestyletreewidget.cpp:275
 #, kde-format
@@ -4621,7 +4506,7 @@ msgstr "Filendelse"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Preprocessor"
-msgstr "Præprocesser"
+msgstr "Præprocessor"
 
 #: syntax/katethemeconfig.cpp:65
 #, kde-format
@@ -4687,7 +4572,7 @@ msgstr "Base-N heltal"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Floating Point"
-msgstr "Decimaltal"
+msgstr "Kommatal"
 
 #: syntax/katethemeconfig.cpp:89
 #, kde-format
@@ -4756,10 +4641,9 @@ msgid "Error"
 msgstr "Fejl"
 
 #: syntax/katethemeconfig.cpp:162
-#, fuzzy, kde-format
-#| msgid "Use Default"
+#, kde-format
 msgid "Use Default Colors"
-msgstr "Brug standard"
+msgstr "Brug standardfarver"
 
 #: syntax/katethemeconfig.cpp:182
 #, kde-format
@@ -4854,7 +4738,7 @@ msgstr "<p>Denne farve vil blive brugt til linjenumre (hvis aktiveret).</p>"
 #: syntax/katethemeconfig.cpp:240
 #, kde-format
 msgid "Current Line Number"
-msgstr "Aktuel linjenummer"
+msgstr "Aktuelt linjenummer"
 
 #: syntax/katethemeconfig.cpp:242
 #, kde-format
@@ -4942,7 +4826,7 @@ msgstr "Linje med stavefejl"
 #, kde-format
 msgid ""
 "<p>Sets the color of the line that is used to indicate spelling mistakes.</p>"
-msgstr "<p>Sætter linjefarven der bruges til at indikere stavekontroller.</p>"
+msgstr "<p>Sætter linjefarven der bruges til at indikere stavefejl.</p>"
 
 #: syntax/katethemeconfig.cpp:297
 #, kde-format
@@ -5054,13 +4938,7 @@ msgid "Not Editable Placeholder"
 msgstr "Ikke-redigérbar pladsholder"
 
 #: syntax/katethemeconfig.cpp:501
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>This list displays the default styles for the current schema and "
-#| "offers the means to edit them. The style name reflects the current style "
-#| "settings.</p><p>To edit the colors, click the colored squares, or select "
-#| "the color to edit from the popup menu.</p><p>You can unset the Background "
-#| "and Selected Background colors from the popup menu when appropriate.</p>"
+#, kde-format
 msgid ""
 "<p>This list displays the default styles for the current color theme and "
 "offers the means to edit them. The style name reflects the current style "
@@ -5068,12 +4946,12 @@ msgid ""
 "color to edit from the popup menu.</p><p>You can unset the Background and "
 "Selected Background colors from the popup menu when appropriate.</p>"
 msgstr ""
-"<p>Denne liste viser standardtypografierne for det nuværende farveskema og "
-"giver mulighed redigere dem. Kontekst-navnets typografi viser aktuelle "
-"indstilling.</p><p>For at redigere farverne skal du klikke på de farvede "
-"firkanter eller vælge farven der skal redigeres fra popop-menuen.</p><p>Du "
-"kan nulstille baggrunds- og markeret baggrunds-farverne fra popup-menuen når "
-"det det passer dig.</p>"
+"<p>Denne liste viser standardtypografierne for det aktuelle farvetema og "
+"giver mulighed for at redigere dem. Typografinavnet afspejler de aktuelle "
+"typografiindstillinger.</p><p>For at redigere farverne skal du klikke på de "
+"farvede firkanter eller vælge den farve, der skal redigeres, fra pop op-"
+"menuen.</p><p>Du kan fjerne baggrunds- og markeret baggrunds-farverne fra "
+"pop op-menuen, når det er relevant.</p>"
 
 #: syntax/katethemeconfig.cpp:568
 #, kde-format
@@ -5108,7 +4986,7 @@ msgstr "Diverse"
 #: syntax/katethemeconfig.cpp:704
 #, kde-format
 msgid "H&ighlight:"
-msgstr "Syntaksf&remhævning:"
+msgstr "Fremhævn&ing:"
 
 #: syntax/katethemeconfig.cpp:746
 #, kde-format
@@ -5131,22 +5009,19 @@ msgstr ""
 "farverne fra kontekstmenuen som det passer dig.</p>"
 
 #: syntax/katethemeconfig.cpp:1027
-#, fuzzy, kde-format
-#| msgid "Default Text Styles"
+#, kde-format
 msgid "Default Theme"
-msgstr "Standardtypografier"
+msgstr "Standardtema"
 
 #: syntax/katethemeconfig.cpp:1028
-#, fuzzy, kde-format
-#| msgid "Choose Editor..."
+#, kde-format
 msgid "Theme Editor"
-msgstr "Vælg editor..."
+msgstr "Temaeditor"
 
 #: syntax/katethemeconfig.cpp:1046
-#, fuzzy, kde-format
-#| msgid "Selected text:"
+#, kde-format
 msgid "Select theme:"
-msgstr "Markeret tekst:"
+msgstr "Vælg tema:"
 
 #: syntax/katethemeconfig.cpp:1119
 #, kde-format
@@ -5154,30 +5029,28 @@ msgid "&Theme:"
 msgstr "&Tema:"
 
 #: syntax/katethemeconfig.cpp:1128
-#, fuzzy, kde-format
-#| msgid "&Copy..."
+#, kde-format
 msgctxt "@action:button"
 msgid "&Copy…"
-msgstr "&Kopiér..."
+msgstr "&Kopiér…"
 
 #: syntax/katethemeconfig.cpp:1136
-#, fuzzy, kde-format
-#| msgid "Export..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Export…"
-msgstr "Eksportér..."
+msgstr "Eksportér…"
 
 #: syntax/katethemeconfig.cpp:1140
-#, fuzzy, kde-format
-#| msgid "Import..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Import…"
-msgstr "Importér..."
+msgstr "Importér…"
 
 #: syntax/katethemeconfig.cpp:1147
 #, kde-format
 msgid "Bundled read-only theme. To modify the theme, please copy it."
 msgstr ""
+"Medfølgende skrivebeskyttet tema. Kopiér venligst temaet for at ændre det."
 
 #: syntax/katethemeconfig.cpp:1160
 #, kde-format
@@ -5195,10 +5068,9 @@ msgid "Highlighting Text Styles"
 msgstr "Typografier til syntaksfremhævning"
 
 #: syntax/katethemeconfig.cpp:1180
-#, fuzzy, kde-format
-#| msgid "Exporting color schema: %1"
+#, kde-format
 msgid "Exporting color theme: %1"
-msgstr "Eksporterer farveskema: %1"
+msgstr "Eksporterer farvetema: %1"
 
 #: syntax/katethemeconfig.cpp:1182 syntax/katethemeconfig.cpp:1203
 #, kde-format
@@ -5206,36 +5078,33 @@ msgid "Color theme"
 msgstr "Farvetema"
 
 #: syntax/katethemeconfig.cpp:1203
-#, fuzzy, kde-format
-#| msgid "Importing Color Schema"
+#, kde-format
 msgid "Importing Color Theme"
-msgstr "Importerer farveskema"
+msgstr "Importerer farvetema"
 
 #: syntax/katethemeconfig.cpp:1217
-#, fuzzy, kde-format
-#| msgid "Do you really want to delete the snippet \"%1\"?"
+#, kde-format
 msgid ""
 "Importing will overwrite the existing theme file \"%1\". This can not be "
 "undone."
-msgstr "Vil du virkelig slette tekststumpen \"%1\"?"
+msgstr ""
+"Import vil overskrive den eksisterende temafil \"%1\". Dette kan ikke "
+"fortrydes."
 
 #: syntax/katethemeconfig.cpp:1219
-#, fuzzy, kde-format
-#| msgid "Close Nevertheless"
+#, kde-format
 msgid "Import Nevertheless"
 msgstr "Luk alligevel"
 
 #: syntax/katethemeconfig.cpp:1308
-#, fuzzy, kde-format
-#| msgid "Use KDE Color Scheme"
+#, kde-format
 msgid "Follow System Color Scheme"
-msgstr "Brug KDE's farvetema"
+msgstr "Brug KDE's farveskema"
 
 #: syntax/katethemeconfig.cpp:1375
-#, fuzzy, kde-format
-#| msgid "Do you really want to delete the snippet \"%1\"?"
+#, kde-format
 msgid "Do you really want to delete the theme \"%1\"? This can not be undone."
-msgstr "Vil du virkelig slette tekststumpen \"%1\"?"
+msgstr "Vil du virkelig slette temaet \"%1\"? Dette kan ikke fortrydes."
 
 #: syntax/katethemeconfig.cpp:1377
 #, kde-format
@@ -5250,17 +5119,14 @@ msgstr "Kopiér tema"
 #: syntax/katethemeconfig.cpp:1420
 #, kde-format
 msgid "Name for copy of color theme \"%1\":"
-msgstr ""
+msgstr "Navn på kopi af farvetema \"%1\":"
 
 #: syntax/katethemeconfig.cpp:1432
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>The schema %1 already exists.</p><p>Please choose a different schema "
-#| "name.</p>"
+#, kde-format
 msgid ""
 "<p>The theme \"%1\" already exists.</p><p>Please choose a different theme "
 "name.</p>"
-msgstr "<p>Skemaet %1 findes allerede.</p><p>Vælg et andet skemanavn.</p>"
+msgstr "<p>Temaet \"%1\" findes allerede.</p><p>Vælg et andet temanavn.</p>"
 
 #: syntax/katethemeconfig.cpp:1433
 #, kde-format
@@ -5285,10 +5151,9 @@ msgid "Normal"
 msgstr "Normal"
 
 #: utils/katebookmarks.cpp:49
-#, fuzzy, kde-format
-#| msgid "Set &Bookmark"
+#, kde-format
 msgid "Toggle &Bookmark"
-msgstr "Sæt &bogmærke"
+msgstr "Sæt/slet &bogmærke"
 
 #: utils/katebookmarks.cpp:53
 #, kde-format
@@ -5710,76 +5575,64 @@ msgstr ""
 "\"am\" eller \"pm\".</td></tr></table></p>"
 
 #: utils/katecmds.cpp:620
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Duplicate Selected Lines Up"
+#, kde-format
 msgid "Remove Duplicate Lines"
 msgstr "Duplikér markerede linjer opad"
 
 #: utils/katecmds.cpp:621
-#, fuzzy, kde-format
-#| msgid "Remove duplicate lines from the selected text or whole document."
+#, kde-format
 msgid "Remove Duplicates and Sort Text Alphabetically"
-msgstr ""
-"Fjern duplikerede linjer fra den markerede tekst eller hele dokumentet."
+msgstr "Fjern duplikerede linjer fra den markerede tekst eller hele dokumentet"
 
 #: utils/katecmds.cpp:622
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Sort Selected Text"
+#, kde-format
 msgid "Sort Text Naturally"
 msgstr "Sortér markeret tekst"
 
 #: utils/katecmds.cpp:623
-#, fuzzy, kde-format
-#| msgctxt "Script command name"
-#| msgid "Sort Selected Text"
+#, kde-format
 msgid "Sort Selected Text Alphabetically"
 msgstr "Sortér markeret tekst"
 
 #: utils/katecmds.cpp:698
-#, fuzzy, kde-format
-#| msgid "Sort the selected text or whole document in natural order.<br>"
+#, kde-format
 msgid ""
 "<p>sort</p><p>Sort the selected text or whole document if there is no "
 "selection</p>"
 msgstr ""
-"Sortér den markerede tekst eller hele dokumentet i naturlig rækkefølge.<br>"
+"<p>sort</p><p>Sortér den markerede tekst eller hele dokumentet, hvis der "
+"ikke er nogen markering</p>"
 
 #: utils/katecmds.cpp:702
-#, fuzzy, kde-format
-#| msgid "Remove duplicate lines from the selected text or whole document."
+#, kde-format
 msgid ""
 "<p>uniq</p><p>Remove duplicate lines from the selected text or whole "
 "document if there is no selection.</p>"
 msgstr ""
-"Fjern duplikerede linjer fra den markerede tekst eller hele dokumentet."
+"<p>uniq</p><p>Fjern duplikerede linjer fra den markerede tekst eller hele "
+"dokumentet, hvis der ikke er nogen markering.</p>"
 
 #: utils/katecmds.cpp:706
-#, fuzzy, kde-format
-#| msgid "Sort the selected text or whole document in natural order.<br>"
+#, kde-format
 msgid ""
 "<p>sortuniq</p><p>Sort the selected text or whole document and then remove "
 "all duplicate lines.</p>"
 msgstr ""
-"Sortér den markerede tekst eller hele dokumentet i naturlig rækkefølge.<br>"
+"<p>sortuniq</p><p>Sortér den markerede tekst eller hele dokumentet, og fjern "
+"derefter alle duplikerede linjer.</p>"
 
 #: utils/katecmds.cpp:710
-#, fuzzy, kde-format
-#| msgid ""
-#| "Sort the selected text or whole document in natural order.<br>Here is an "
-#| "example to show the difference to the normal sort method:<br>sort(a10, "
-#| "a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
+#, kde-format
 msgid ""
 "<p>natsort</p><p>Sort the selected text or whole document in natural order."
 "<br>Here is an example to show the difference to the normal sort method:"
 "<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10</"
 "p>"
 msgstr ""
-"Sortér den markerede tekst eller hele dokumentet i naturlig rækkefølge."
-"<br>Her er et eksempel for at vise forskellen til den normale "
+"<p>natsort</p><p>Sortér den markerede tekst eller hele dokumentet i naturlig "
+"rækkefølge.<br>Her er et eksempel for at vise forskellen til den normale "
 "sorteringsmetode:<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, "
-"a2) => a1, a2, a10"
+"a2) => a1, a2, a10</p>"
 
 #: utils/kateglobal.cpp:60
 #, kde-format
@@ -5792,8 +5645,7 @@ msgid "Embeddable editor component"
 msgstr "Editor-komponent til indlejring"
 
 #: utils/kateglobal.cpp:64
-#, fuzzy, kde-format
-#| msgid "(c) 2000-2021 The Kate Authors"
+#, kde-format
 msgid "(c) 2000-2025 The Kate Authors"
 msgstr "(c) 2000-2021 Kate-udviklerne"
 
@@ -6157,14 +6009,17 @@ msgstr "Alle de mennesker der har hjulpet og som jeg har glemt at nævne"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Erik Kjær Pedersen,Lars K. Schunk,Martin Schlander,Anders Lund"
+msgstr ""
+"Erik Kjær Pedersen,Lars K. Schunk,Martin Schlander,Anders Lund, Peter N "
+"Andreasen"
 
 #: utils/kateglobal.cpp:131
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
-"erik@binghamton.edu,lars@schunk.dk,mschlander@opensuse.org,anders@alweb.dk"
+"erik@binghamton.edu,lars@schunk.dk,mschlander@opensuse.org,anders@alweb.dk, "
+"oz1ktx@pm.me"
 
 #: utils/kateglobal.cpp:255
 #, kde-format
@@ -6334,11 +6189,9 @@ msgid "Number of rows of the current document."
 msgstr "Antal rækker i det aktuelle dokument."
 
 #: utils/katevariableexpansionmanager.cpp:219
-#, fuzzy, kde-format
-#| msgctxt "@item:intable Text context"
-#| msgid "Comment Variable"
+#, kde-format
 msgid "Read a document variable."
-msgstr "Kommentarvariabel"
+msgstr "Læs en dokumentvariabel."
 
 #: utils/katevariableexpansionmanager.cpp:227
 #, kde-format
@@ -6499,7 +6352,7 @@ msgstr "Angiver tilstand for linjeafslutning."
 msgctxt "short translation please"
 msgid ""
 "Enable whether pressing enter will insert selected auto completion item."
-msgstr ""
+msgstr "Aktivér om tryk på retur indsætter valgt autofuldførelse."
 
 #: variableeditor/variablelineedit.cpp:182
 #, kde-format
@@ -6731,11 +6584,10 @@ msgstr "Mellemrum"
 #: view/katestatusbar.cpp:197
 #, kde-format
 msgid "Encoding"
-msgstr "Tegnsæt"
+msgstr "Tegnkodning"
 
 #: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
-#, fuzzy, kde-format
-#| msgid "End of line"
+#, kde-format
 msgid "End of line type"
 msgstr "Linjeafslutning"
 
@@ -6762,7 +6614,7 @@ msgstr "Syntaksfremhævning"
 #: view/katestatusbar.cpp:261
 #, kde-format
 msgid "Line/Column compact mode"
-msgstr ""
+msgstr "Kompakt tilstand for linje/kolonne"
 
 #: view/katestatusbar.cpp:308
 #, kde-format
@@ -6772,12 +6624,12 @@ msgstr "[BLOK] %1"
 #: view/katestatusbar.cpp:324
 #, kde-format
 msgid "%1/%2:%3"
-msgstr ""
+msgstr "%1/%2:%3"
 
 #: view/katestatusbar.cpp:326
 #, kde-format
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: view/katestatusbar.cpp:330
 #, kde-format
@@ -6810,12 +6662,10 @@ msgid "Indent/Tab: %1/%2"
 msgstr "Indrykning/Tab: %1/%2"
 
 #: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
-#, fuzzy, kde-format
-#| msgctxt "Language Section"
-#| msgid "Other"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Other…"
-msgstr "Andet"
+msgstr "Andet…"
 
 #: view/katestatusbar.cpp:477
 #, kde-format
@@ -6843,14 +6693,10 @@ msgid "Words %1/%2, Chars %3/%4"
 msgstr "Ord %1/%2, tegn %3/%4"
 
 #: view/katestatusbar.cpp:574
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "%1 and %3 are the selected words/chars count, %2 and %4 are the total "
-#| "words/chars count."
-#| msgid "Words %1/%2, Chars %3/%4"
+#, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
-msgstr "Ord %1/%2, tegn %3/%4"
+msgstr "Ord %1, tegn %2"
 
 #: view/katestatusbar.cpp:589
 #, kde-format
@@ -6877,8 +6723,7 @@ msgstr ""
 "udklipsholder."
 
 #: view/kateview.cpp:454
-#, fuzzy, kde-format
-#| msgid "Clipboard &History"
+#, kde-format
 msgid "Clipboard &History Paste"
 msgstr "Udklipsholder&historik"
 
@@ -6888,8 +6733,7 @@ msgid "Paste Selection"
 msgstr "Indsæt markering"
 
 #: view/kateview.cpp:461
-#, fuzzy, kde-format
-#| msgid "Paste previously copied or cut clipboard contents"
+#, kde-format
 msgid "Paste previously mouse selection contents"
 msgstr ""
 "Indsæt det sidst kopierede eller udklippede indhold fra udklipsholderen"
@@ -6897,35 +6741,31 @@ msgstr ""
 #: view/kateview.cpp:465
 #, kde-format
 msgid "Paste From File"
-msgstr ""
+msgstr "Indsæt fra fil"
 
 #: view/kateview.cpp:469
-#, fuzzy, kde-format
-#| msgid "Swap File Options"
+#, kde-format
 msgid "Copy File Location"
 msgstr "Indstillinger for swap-fil"
 
 #: view/kateview.cpp:470
 #, kde-format
 msgid "Copy the current file name and line number"
-msgstr ""
+msgstr "Kopiér det aktuelle filnavn og linjenummer"
 
 #: view/kateview.cpp:473
-#, fuzzy, kde-format
-#| msgid "Paste previously copied or cut clipboard contents"
+#, kde-format
 msgid "Swap with Clipboard Contents"
 msgstr ""
 "Indsæt det sidst kopierede eller udklippede indhold fra udklipsholderen"
 
 #: view/kateview.cpp:474
-#, fuzzy, kde-format
-#| msgid "Cut the selected text and move it to the clipboard"
+#, kde-format
 msgid "Swap the selected text with the clipboard contents"
 msgstr "Klip den markerede tekst ud og flyt den til udklipsholderen"
 
 #: view/kateview.cpp:477
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgid "Take Screenshot of Selection"
 msgstr "Indsæt markering"
 
@@ -6983,41 +6823,34 @@ msgstr ""
 "indstille om tabulatorer skal bruges eller om de skal erstattes af mellemrum."
 
 #: view/kateview.cpp:510
-#, fuzzy, kde-format
-#| msgid "Indentation Properties"
+#, kde-format
 msgid "Convert Indentation to Spaces"
 msgstr "Indrykningsegenskaber"
 
 #: view/kateview.cpp:517
-#, fuzzy, kde-format
-#| msgid "&Indentation"
+#, kde-format
 msgid "Convert Indentation to Tabs"
-msgstr "&Indrykning"
+msgstr "Konvertér indrykning til tabulatorer"
 
 #: view/kateview.cpp:532
-#, fuzzy, kde-format
-#| msgid "&Indentation"
+#, kde-format
 msgid "&Format Indentation"
-msgstr "&Indrykning"
+msgstr "Formatér indrykning"
 
 #: view/kateview.cpp:533
-#, fuzzy, kde-format
-#| msgid ""
-#| "Use this to align the current line or block of text to its proper indent "
-#| "level."
+#, kde-format
 msgid ""
 "Use this to auto indent the current line or block of text to its proper "
 "indent level."
 msgstr ""
-"Brug denne til at justere den nuværende linje eller blok af tekst til sit "
-"korrekte indrykningsniveau."
+"Brug denne til at auto-indrykke den aktuelle linje eller blok af tekst til "
+"sit korrekte indrykningsniveau."
 
 #: view/kateview.cpp:537
-#, fuzzy, kde-format
-#| msgid "&Align"
+#, kde-format
 msgctxt "@action"
 msgid "&Align On…"
-msgstr "&Justér"
+msgstr "&Juster på…"
 
 #: view/kateview.cpp:539
 #, kde-format
@@ -7032,6 +6865,15 @@ msgid ""
 "blank character that occurs after a colon to align them all on the same "
 "column."
 msgstr ""
+"Denne kommando justerer linjer i den markerede blok eller hele dokumentet på "
+"den kolonne, der er angivet af et regulært udtryk, som du vil blive bedt om."
+"<br /><br />Hvis du angiver et tomt mønster, vil den som standard justere på "
+"det første ikke-blanke tegn.<br />Hvis mønsteret har en indfangning, vil den "
+"indrykke på det indfangede match.<br /><br /><i>Eksempler</i>:<br />Med '-' "
+"vil den indsætte mellemrum før det første '-' på hver linje for at justere "
+"dem alle på den samme kolonne.<br />Med ':\\s+(.)' vil den indsætte "
+"mellemrum før det første ikke-blanke tegn, der forekommer efter et kolon, "
+"for at justere dem alle på den samme kolonne."
 
 #: view/kateview.cpp:550
 #, kde-format
@@ -7050,14 +6892,12 @@ msgstr ""
 "defineret i sprogets syntaks-fremhævningsdefinition."
 
 #: view/kateview.cpp:558
-#, fuzzy, kde-format
-#| msgid "Go to previous editing line"
+#, kde-format
 msgid "Go to Previous Editing Location"
 msgstr "Gå til forrige redigeringslinje"
 
 #: view/kateview.cpp:564
-#, fuzzy, kde-format
-#| msgid "Go to next editing line"
+#, kde-format
 msgid "Go to Next Editing Location"
 msgstr "Gå til næste redigeringslinje"
 
@@ -7095,13 +6935,12 @@ msgstr "Slå skrivebeskyttelse af dokumentet til/fra"
 #: view/kateview.cpp:588
 #, kde-format
 msgid "&Force RTL Direction"
-msgstr ""
+msgstr "&Gennemtving RTL-retning"
 
 #: view/kateview.cpp:589
-#, fuzzy, kde-format
-#| msgid "Text Decorations"
+#, kde-format
 msgid "Force RTL Text Direction"
-msgstr "Tekstdekorationer"
+msgstr "Gennemtving RTL retning"
 
 #: view/kateview.cpp:599
 #, kde-format
@@ -7165,10 +7004,9 @@ msgstr ""
 "denne handling."
 
 #: view/kateview.cpp:636
-#, fuzzy, kde-format
-#| msgid "Re&move trailing spaces:"
+#, kde-format
 msgid "Remove Trailing Spaces"
-msgstr "&Fjern efterstillede mellemrum:"
+msgstr "Fjern efterstillede mellemrum"
 
 #: view/kateview.cpp:654
 #, kde-format
@@ -7196,18 +7034,16 @@ msgid "Save the current document to disk, with a name of your choice."
 msgstr "Gem det aktuelle dokument til disken under et navn du vælger."
 
 #: view/kateview.cpp:669
-#, fuzzy, kde-format
-#| msgid "Save As with Encoding..."
+#, kde-format
 msgctxt "@action"
 msgid "Save As with Encodin&g…"
-msgstr "Gem som med tegnsæt..."
+msgstr "Gem som med tegnkodning…"
 
 #: view/kateview.cpp:675
-#, fuzzy, kde-format
-#| msgid "Save &Copy As..."
+#, kde-format
 msgctxt "@action"
 msgid "Save Cop&y As…"
-msgstr "Gem &kopi som..."
+msgstr "Gem &kopi som…"
 
 #: view/kateview.cpp:676
 #, kde-format
@@ -7224,8 +7060,7 @@ msgstr ""
 "markøren til."
 
 #: view/kateview.cpp:684
-#, fuzzy, kde-format
-#| msgid "Move to Previous Modified Line"
+#, kde-format
 msgid "Go to Previous Modified Line"
 msgstr "Gå til forrige ændrede linje"
 
@@ -7235,8 +7070,7 @@ msgid "Move upwards to the previous modified line."
 msgstr "Gå op til den forrige ændrede linje."
 
 #: view/kateview.cpp:690
-#, fuzzy, kde-format
-#| msgid "Move to Next Modified Line"
+#, kde-format
 msgid "Go to Next Modified Line"
 msgstr "Gå til næste ændrede linje"
 
@@ -7246,11 +7080,10 @@ msgid "Move downwards to the next modified line."
 msgstr "Gå ned til den næste ændrede linje."
 
 #: view/kateview.cpp:695
-#, fuzzy, kde-format
-#| msgid "&Configure Editor..."
+#, kde-format
 msgctxt "@action"
 msgid "&Configure Editor…"
-msgstr "&Indstil editor..."
+msgstr "&Indstil editor…"
 
 #: view/kateview.cpp:697
 #, kde-format
@@ -7275,10 +7108,9 @@ msgstr ""
 "dokument."
 
 #: view/kateview.cpp:711
-#, fuzzy, kde-format
-#| msgid "&Color Theme"
+#, kde-format
 msgid "&Editor Color Theme"
-msgstr "&Farvetema"
+msgstr "&Farvetema i editor"
 
 #: view/kateview.cpp:717
 #, kde-format
@@ -7344,8 +7176,7 @@ msgstr ""
 "markeringstilstand og blokmarkeringstilstand."
 
 #: view/kateview.cpp:763
-#, fuzzy, kde-format
-#| msgid "Switch to next Input Mode"
+#, kde-format
 msgid "Switch to Next Input Mode"
 msgstr "Skift til næste input-tilstand"
 
@@ -7368,24 +7199,19 @@ msgstr ""
 "Vælg om indtastet tekst skal indsættes eller overskrive eksisterende tekst."
 
 #: view/kateview.cpp:775
-#, fuzzy, kde-format
-#| msgid "Whitespaces"
+#, kde-format
 msgid "Show Whitespace"
-msgstr "Mellemrum"
+msgstr "Vis blanktegn"
 
 #: view/kateview.cpp:778
-#, fuzzy, kde-format
-#| msgid ""
-#| "If this option is checked, the text lines will be wrapped at the view "
-#| "border on the screen.<br /><br />This is only a view option, meaning the "
-#| "document will not changed."
+#, kde-format
 msgid ""
 "If this option is checked, whitespaces in this document will be visible.<br /"
 "><br />This is only a view option, meaning the document will not be changed."
 msgstr ""
-"Hvis denne indstilling er aktiveret, vil teksten blive ombrudt ved "
-"vindueskanten på skærmen.<br /><br />Dette er kun et visningstilvalg, dvs. "
-"at selve dokumentet ikke bliver ændret."
+"Hvis denne indstilling er aktiveret, vil blanktegn i dette dokument være "
+"synlige.<br /><br />Dette er kun et visningstilvalg, dvs. at selve "
+"dokumentet ikke bliver ændret."
 
 #: view/kateview.cpp:782
 #, kde-format
@@ -7393,11 +7219,7 @@ msgid "&Dynamic Word Wrap"
 msgstr "&Dynamisk ombrydning"
 
 #: view/kateview.cpp:786
-#, fuzzy, kde-format
-#| msgid ""
-#| "If this option is checked, the text lines will be wrapped at the view "
-#| "border on the screen.<br /><br />This is only a view option, meaning the "
-#| "document will not changed."
+#, kde-format
 msgid ""
 "If this option is checked, the text lines will be wrapped at the view border "
 "on the screen.<br /><br />This is only a view option, meaning the document "
@@ -7449,7 +7271,7 @@ msgstr ""
 #: view/kateview.cpp:807
 #, kde-format
 msgid "Show Static &Word Wrap Marker"
-msgstr "Vis statisk &tekstombrydningsmærker"
+msgstr "Vis statiske &tekstombrydningsmærker"
 
 #: view/kateview.cpp:810
 #, kde-format
@@ -7507,7 +7329,7 @@ msgid ""
 "Show/hide the marks on the vertical scrollbar.<br /><br />The marks show "
 "bookmarks, for instance."
 msgstr ""
-"Vis/skjul mærker på den lodrette rullebjælke. <br /><br />Mærkerne viser f."
+"Vis/skjul mærker på den lodrette rullebjælke. <br /><br /> Mærkerne viser f."
 "eks. bogmærker."
 
 #: view/kateview.cpp:834
@@ -7568,7 +7390,7 @@ msgstr "&Linjeafslutning"
 #, kde-format
 msgid "Choose which line endings should be used, when you save the document"
 msgstr ""
-"Vælg hvilken type linjeafslutninger der skal bruges når du gemmer dokumentet."
+"Vælg hvilken type linjeafslutninger der skal bruges når du gemmer dokumentet"
 
 #: view/kateview.cpp:881
 #, kde-format
@@ -7605,7 +7427,7 @@ msgstr ""
 #: view/kateview.cpp:895
 #, kde-format
 msgid "E&ncoding"
-msgstr "&Tegnsæt"
+msgstr "&Tegnkodning"
 
 #: view/kateview.cpp:899
 #, kde-format
@@ -7635,34 +7457,34 @@ msgstr "Find forrige forekomst af markeret tekst."
 #: view/kateview.cpp:915
 #, kde-format
 msgid "Find and Select Next Occurrence"
-msgstr ""
+msgstr "Find og markér næste forekomst"
 
 #: view/kateview.cpp:917
-#, fuzzy, kde-format
-#| msgid "Finds next occurrence of selected text."
+#, kde-format
 msgid "Finds next occurrence of the word under cursor and add it to selection."
-msgstr "Finder den næste forekomst af markeret tekst."
+msgstr ""
+"Finder den næste forekomst af ordet under markøren og tilføjer det til "
+"markering."
 
 #: view/kateview.cpp:921
 #, kde-format
 msgid "Mark Currently Selected Occurrence as Skipped"
-msgstr ""
+msgstr "Markér aktuelt valgte forekomst som sprunget over"
 
 #: view/kateview.cpp:923
 #, kde-format
 msgid "Marks the currently selected word as skipped."
-msgstr ""
+msgstr "Markerer det aktuelt valgte ord som sprunget over."
 
 #: view/kateview.cpp:927
 #, kde-format
 msgid "Find and Select All Occurrences"
-msgstr ""
+msgstr "Find og markér alle forekomster"
 
 #: view/kateview.cpp:929
-#, fuzzy, kde-format
-#| msgid "Finds next occurrence of selected text."
+#, kde-format
 msgid "Finds all occurrences of the word under cursor and selects them."
-msgstr "Finder den næste forekomst af markeret tekst."
+msgstr "Finder alle forekomster af ordet under markøren og vælger dem."
 
 #: view/kateview.cpp:933
 #, kde-format
@@ -7686,59 +7508,54 @@ msgstr ""
 #: view/kateview.cpp:944
 #, kde-format
 msgid "Add Cursors to Line Ends"
-msgstr ""
+msgstr "Tilføj markører til linjeslutninger"
 
 #: view/kateview.cpp:946
-#, fuzzy, kde-format
-#| msgctxt "short translation please"
-#| msgid "Wrap the text cursor at the end of a line."
+#, kde-format
 msgid "Creates a cursor at the end of every line in selection."
-msgstr "Flyt tekstmarkøren til næste linje ved linjeafslutning."
+msgstr "Opret en markør i slutningen af hver linje i markeringen."
 
 #: view/kateview.cpp:950
 #, kde-format
 msgid "Add Caret below Cursor"
-msgstr ""
+msgstr "Tilføj markør under markør"
 
 #: view/kateview.cpp:952
-#, fuzzy, kde-format
-#| msgid "Select the entire text of the current document."
+#, kde-format
 msgid "Adds a caret in the line below the current caret."
-msgstr "Markér al tekst i det aktuelle dokument."
+msgstr "Tilføj en markør i linjen under den aktuelle markør."
 
 #: view/kateview.cpp:956
 #, kde-format
 msgid "Add Caret above Cursor"
-msgstr ""
+msgstr "Tilføj markør over markør"
 
 #: view/kateview.cpp:958
 #, kde-format
 msgid "Adds a caret in the line above the current caret."
-msgstr ""
+msgstr "Tilføjer en markør på linjen over den aktuelle markør."
 
 #: view/kateview.cpp:962
-#, fuzzy, kde-format
-#| msgid "Enable camel case cursor movement"
+#, kde-format
 msgid "Toggle Camel Case Cursor Movement"
 msgstr "Aktivér markørbevægelse efter store bogstaver (camel case)"
 
 #: view/kateview.cpp:963
-#, fuzzy, kde-format
-#| msgid "Enable camel case cursor movement"
+#, kde-format
 msgid "Toggle between normal word movement and camel case cursor movement."
-msgstr "Aktivér markørbevægelse efter store bogstaver (camel case)"
+msgstr ""
+"Skift mellem normal markørbevægelse og markørbevægelse efter store bogstaver "
+"(camel case)."
 
 #: view/kateview.cpp:967
-#, fuzzy, kde-format
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgid "Remove Cursors from Empty Lines"
-msgstr "Flyt markør til næste matchende indrykning"
+msgstr "Fjern markører fra tomme linjer"
 
 #: view/kateview.cpp:968
-#, fuzzy, kde-format
-#| msgid "Move cursor to next matching indent"
+#, kde-format
 msgid "Remove cursors from empty lines"
-msgstr "Flyt markør til næste matchende indrykning"
+msgstr "Fjern markører fra tomme linjer"
 
 #: view/kateview.cpp:972
 #, kde-format
@@ -7751,11 +7568,10 @@ msgid "Enable/disable automatic spell checking"
 msgstr "Aktivér/deaktivér automatisk stavekontrol"
 
 #: view/kateview.cpp:979
-#, fuzzy, kde-format
-#| msgid "Change dictionary"
+#, kde-format
 msgctxt "@action"
 msgid "Change Dictionary…"
-msgstr "Skift ordbog"
+msgstr "Skift ordbog…"
 
 #: view/kateview.cpp:980
 #, kde-format
@@ -7784,13 +7600,14 @@ msgid ""
 "Copy the selection as HTML, formatted using the current syntax highlighting "
 "and color scheme settings."
 msgstr ""
+"Kopiér markeringen som HTML, formateret med de aktuelle indstillinger for "
+"syntaksfremhævning og farvetema."
 
 #: view/kateview.cpp:997
-#, fuzzy, kde-format
-#| msgid "E&xport as HTML..."
+#, kde-format
 msgctxt "@action"
 msgid "E&xport as HTML…"
-msgstr "E&ksportér som HTML..."
+msgstr "E&ksportér som HTML…"
 
 #: view/kateview.cpp:999
 #, kde-format
@@ -7832,10 +7649,9 @@ msgid "Select Word Right"
 msgstr "Markér ord til højre"
 
 #: view/kateview.cpp:1082
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgid "Start the Marked Selection"
-msgstr "Indsæt markering"
+msgstr "Start markering"
 
 #: view/kateview.cpp:1083
 #, kde-format
@@ -7843,6 +7659,8 @@ msgid ""
 "Emulate the Emacs-like selection mode, where the beginning is marked and "
 "then the selection is continuously updated."
 msgstr ""
+"Efterlign den Emacs-lignende markeringstilstand, hvor begyndelsen markeres "
+"og markeringen derefter opdateres løbende."
 
 #: view/kateview.cpp:1088
 #, kde-format
@@ -7965,8 +7783,7 @@ msgid "Select to Bottom of View"
 msgstr "Markér til bunden af vinduet"
 
 #: view/kateview.cpp:1254
-#, fuzzy, kde-format
-#| msgid "Move to Matching Bracket"
+#, kde-format
 msgid "Go to Matching Bracket"
 msgstr "Gå til modsvarende klamme"
 
@@ -7976,28 +7793,24 @@ msgid "Select to Matching Bracket"
 msgstr "Markér til modsvarende klamme"
 
 #: view/kateview.cpp:1267
-#, fuzzy, kde-format
-#| msgid "Move Word Right"
+#, kde-format
 msgid "Move Sub-Word Right"
-msgstr "Flyt ord til højre"
+msgstr "Flyt del-ord til højre"
 
 #: view/kateview.cpp:1274
-#, fuzzy, kde-format
-#| msgid "Select Word Right"
+#, kde-format
 msgid "Select Sub-Word Right"
-msgstr "Markér ord til højre"
+msgstr "Markér del-ord til højre"
 
 #: view/kateview.cpp:1281
-#, fuzzy, kde-format
-#| msgid "Move Word Left"
+#, kde-format
 msgid "Move Sub-Word Left"
-msgstr "Flyt ord til venstre"
+msgstr "Flyt del-ord til venstre"
 
 #: view/kateview.cpp:1288
-#, fuzzy, kde-format
-#| msgid "Select Word Left"
+#, kde-format
 msgid "Select Sub-Word Left"
-msgstr "Markér ord til venstre"
+msgstr "Markér del-ord til venstre"
 
 #: view/kateview.cpp:1298
 #, kde-format
@@ -8007,7 +7820,7 @@ msgstr "Byt tegn"
 #: view/kateview.cpp:1303
 #, kde-format
 msgid "Transpose Words"
-msgstr "Transponér ord"
+msgstr "Byt ord"
 
 #: view/kateview.cpp:1308
 #, kde-format
@@ -8035,8 +7848,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 #: view/kateview.cpp:1340
-#, fuzzy, kde-format
-#| msgid "Insert Tab"
+#, kde-format
 msgid "Insert Tab Character"
 msgstr "Indsæt tabulator"
 
@@ -8055,8 +7867,7 @@ msgstr ""
 "nuværende."
 
 #: view/kateview.cpp:1354
-#, fuzzy, kde-format
-#| msgid "Insert a non-indented Newline"
+#, kde-format
 msgid "Insert a Non-Indented Newline"
 msgstr "Indsæt en ikke-indrykket ny linje"
 
@@ -8070,24 +7881,26 @@ msgstr ""
 #: view/kateview.cpp:1363
 #, kde-format
 msgid "Insert a Newline Above Current Line"
-msgstr ""
+msgstr "Indsæt et linjeskift over aktuel linje"
 
 #: view/kateview.cpp:1364
 #, kde-format
 msgid ""
 "Insert a new line above current line without modifying the current line."
 msgstr ""
+"Indsæt en ny linje over den aktuelle linje uden at ændre den aktuelle linje."
 
 #: view/kateview.cpp:1372
 #, kde-format
 msgid "Insert a Newline Below Current Line"
-msgstr ""
+msgstr "Indsæt et linjeskift under aktuel linje"
 
 #: view/kateview.cpp:1373
 #, kde-format
 msgid ""
 "Insert a new line below current line without modifying the current line."
 msgstr ""
+"Indsæt en ny linje under den aktuelle linje uden at ændre den aktuelle linje."
 
 #: view/kateview.cpp:1382
 #, kde-format
@@ -8116,16 +7929,14 @@ msgid "Use this to unindent a selected block of text."
 msgstr "Brug dette til at afindrykke en markeret tekstblok."
 
 #: view/kateview.cpp:1398
-#, fuzzy, kde-format
-#| msgid "Delete Word Left"
+#, kde-format
 msgid "Delete Sub-Word Left"
-msgstr "Slet ord til venstre"
+msgstr "Slet del-ord til venstre"
 
 #: view/kateview.cpp:1405
-#, fuzzy, kde-format
-#| msgid "Delete Word Right"
+#, kde-format
 msgid "Delete Sub-Word Right"
-msgstr "Slet ord til højre"
+msgstr "Slet del-ord til højre"
 
 #: view/kateview.cpp:1426
 #, kde-format
@@ -8148,28 +7959,24 @@ msgid "Toggle Contained Nodes"
 msgstr "Skift indeholdte knuder"
 
 #: view/kateview.cpp:1447
-#, fuzzy, kde-format
-#| msgid "Text selection of the current document."
+#, kde-format
 msgid "Say current selection or document"
-msgstr "Markeret tekst i det aktuelle dokument."
+msgstr "Oplæs nuværende markering eller dokument"
 
 #: view/kateview.cpp:1457
-#, fuzzy, kde-format
-#| msgid "Save the current document"
+#, kde-format
 msgid "Stop current output"
-msgstr "Gem det aktive dokument"
+msgstr "Stop aktuelt output"
 
 #: view/kateview.cpp:1463
-#, fuzzy, kde-format
-#| msgid "Save the current document"
+#, kde-format
 msgid "Pause current output"
-msgstr "Gem det aktive dokument"
+msgstr "Sæt nuværende output på pause"
 
 #: view/kateview.cpp:1469
-#, fuzzy, kde-format
-#| msgid "Save the current document"
+#, kde-format
 msgid "Resume current output"
-msgstr "Gem det aktive dokument"
+msgstr "Genoptag nuværende output"
 
 #: view/kateview.cpp:1640
 #, kde-format
@@ -8179,11 +7986,10 @@ msgstr "(R/O) %1"
 #: view/kateview.cpp:1828
 #, kde-format
 msgid "Camel case movement disabled"
-msgstr ""
+msgstr "Camel case-bevægelse deaktiveret"
 
 #: view/kateview.cpp:1830
-#, fuzzy, kde-format
-#| msgid "Enable camel case cursor movement"
+#, kde-format
 msgid "Camel case movement enabled"
 msgstr "Aktivér markørbevægelse efter store bogstaver (camel case)"
 
@@ -8198,15 +8004,14 @@ msgid "Open File"
 msgstr "Åbn fil"
 
 #: view/kateview.cpp:3995
-#, fuzzy, kde-format
-#| msgid "&Align"
+#, kde-format
 msgid "Align On"
-msgstr "&Justér"
+msgstr "&Justér aktiveret"
 
 #: view/kateview.cpp:3995
 #, kde-format
 msgid "Alignment pattern:"
-msgstr ""
+msgstr "Justeringsmønster:"
 
 #: view/kateview.cpp:5079
 #, kde-format
@@ -8265,7 +8070,7 @@ msgstr "Kommandoen \"%1\" findes ikke"
 #: view/kateviewhelpers.cpp:1319 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
-msgstr "Fejl: Linjeområde er ikke tilladt med kommandoen \"%1\""
+msgstr "Fejl: Linjeområde er ikke tilladt med kommandoen \"%1\"."
 
 #: view/kateviewhelpers.cpp:1329 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
@@ -8293,71 +8098,62 @@ msgid "Disable Annotation Bar"
 msgstr "Deaktivér annotationslinje"
 
 #: view/screenshotdialog.cpp:175
-#, fuzzy, kde-format
-#| msgid "Open/Save"
+#, kde-format
 msgid "Save"
-msgstr "Åbn/gem"
+msgstr "Gem"
 
 #: view/screenshotdialog.cpp:176
-#, fuzzy, kde-format
-#| msgid "&Copy..."
+#, kde-format
 msgid "Copy"
-msgstr "&Kopiér..."
+msgstr "Kopiér"
 
 #: view/screenshotdialog.cpp:177
-#, fuzzy, kde-format
-#| msgid "&Background Color..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Background Color…"
-msgstr "&Baggrundsfarve..."
+msgstr "&Baggrundsfarve…"
 
 #: view/screenshotdialog.cpp:179
-#, fuzzy, kde-format
-#| msgid "Text Decorations"
+#, kde-format
 msgid "Show Extra Decorations"
-msgstr "Tekstdekorationer"
+msgstr "Vis ekstra tekstdekorationer"
 
 #: view/screenshotdialog.cpp:180
-#, fuzzy, kde-format
-#| msgid "Show i&ndentation lines"
+#, kde-format
 msgid "Show Window Decorations"
-msgstr "Vis i&ndrykningslinjer"
+msgstr "Vis vinduesdekorationer"
 
 #: view/screenshotdialog.cpp:185
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Take Screenshot of Selection"
-msgstr "Indsæt markering"
+msgstr "Tag skærmbillede af markering"
 
 #: view/screenshotdialog.cpp:257
-#, fuzzy, kde-format
-#| msgid "Show &Line Numbers"
+#, kde-format
 msgid "Don't Show Line Numbers"
-msgstr "Vis &linjenumre"
+msgstr "Vis ikke linjenumre"
 
 #: view/screenshotdialog.cpp:258
-#, fuzzy, kde-format
-#| msgid "Show &Line Numbers"
+#, kde-format
 msgid "Show Line Numbers From 1"
-msgstr "Vis &linjenumre"
+msgstr "Vis linjenumre fra 1"
 
 #: view/screenshotdialog.cpp:259
-#, fuzzy, kde-format
-#| msgid "Show &Line Numbers"
+#, kde-format
 msgid "Show Actual Line Numbers"
-msgstr "Vis &linjenumre"
+msgstr "Vis aktuelle linjenumre"
 
 #: view/screenshotdialog.cpp:422
 #, kde-format
 msgctxt "@title:window"
 msgid "Screenshot saving failed"
-msgstr ""
+msgstr "Gemning af skærmbillede mislykkedes"
 
 #: view/screenshotdialog.cpp:422
 #, kde-format
 msgid "Screenshot saving failed: %1"
-msgstr ""
+msgstr "Gemning af skærmbillede mislykkedes: %1"
 
 #: vimode/appcommands.cpp:72
 #, kde-format
@@ -8365,10 +8161,9 @@ msgid "All documents written to disk"
 msgstr "Alle dokumenter skrevet til disk"
 
 #: vimode/appcommands.cpp:74
-#, fuzzy, kde-format
-#| msgid "All documents written to disk"
+#, kde-format
 msgid "Only some documents were written to disk"
-msgstr "Alle dokumenter skrevet til disk"
+msgstr "Kun nogle dokumenter skrevet til disk"
 
 #: vimode/appcommands.cpp:79
 #, kde-format
@@ -8447,7 +8242,7 @@ msgid ""
 msgstr ""
 "<p><b>sp,split&mdash; Opdel det aktuelle tekstvindue vandret i to</b></"
 "p><p>Brug: <tt><b>sp[lit]</b></tt></p><p>Resultatet er to tekstvinduer i "
-"sammedokument.</p>"
+"samme dokument.</p>"
 
 #: vimode/appcommands.cpp:258
 #, kde-format
@@ -8458,7 +8253,7 @@ msgid ""
 msgstr ""
 "<p><b>sp,split&mdash; Opdel det aktuelle tekstvindue lodret i to</b></"
 "p><p>Brug: <tt><b>vs[plit]</b></tt></p><p>Resultatet er to tekstvinduer i "
-"sammedokument.</p>"
+"samme dokument.</p>"
 
 #: vimode/appcommands.cpp:264
 #, kde-format
@@ -8488,12 +8283,7 @@ msgstr ""
 "et nyt dokument.<br /></p>"
 
 #: vimode/appcommands.cpp:280
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p><b>e[dit] &mdash; reload current document</b></p><p>Usage: "
-#| "<tt><b>e[dit]</b></tt></p><p>Starts <b>e</b>diting the current document "
-#| "again. This is useful to re-edit the current file, when it has been "
-#| "changed by another program.</p>"
+#, kde-format
 msgid ""
 "<p><b>e[dit] &mdash; reload current document</b></p><p>Usage: <tt><b>e[dit]</"
 "b></tt></p><p>Starts <b>e</b>diting the current document again. This is "
@@ -8502,7 +8292,7 @@ msgstr ""
 "<p><b>e[dit] &mdash; genindlæs det aktuelle dokument</b></p><p>Brug: "
 "<tt><b>e[dit]</b></tt></p><p>Genstarter r<b>e</b>digering af det aktuelle "
 "dokument. Dette er nyttigt til at gen-redigere den aktuelle fil, når den er "
-"blevet ændret af et andet program.</p>"
+"blevet ændret på disken.</p>"
 
 #: vimode/appcommands.cpp:528
 #, kde-format
@@ -8764,7 +8554,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Aktivér markørbevægelse efter store bogstaver (camel case)"
 
 #, fuzzy
-#~| msgid "The file '%1' was created by another program."
 #~ msgid "The file '%1' was created on disk."
 #~ msgstr "Filen \"%1\" er blevet oprettet af et andet program."
 
@@ -8782,7 +8571,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr[1] " tegn"
 
 #, fuzzy
-#~| msgid "&Save As..."
 #~ msgid "Save..."
 #~ msgstr "&Gem som..."
 
@@ -8793,7 +8581,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Andet..."
 
 #, fuzzy
-#~| msgid "&Align"
 #~ msgid "&Align On..."
 #~ msgstr "&Justér"
 
@@ -8887,12 +8674,10 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Zoom"
 
 #, fuzzy
-#~| msgid "&Default schema for %1:"
 #~ msgid "&Default theme for %1:"
 #~ msgstr "&Standard farveskema for %1:"
 
 #, fuzzy
-#~| msgid "Automatic Spell Checking"
 #~ msgid "Automatic Selection"
 #~ msgstr "Automatisk stavekontrol"
 
@@ -8908,9 +8693,6 @@ msgstr "Mærke ikke sat: %1"
 #~ "indlæst"
 
 #, fuzzy
-#~| msgid ""
-#~| "Meaning of current icon: Document was modified or deleted by another "
-#~| "program"
 #~ msgid "Meaning of current icon: Document was modified or deleted on disk"
 #~ msgstr ""
 #~ "Betydning af aktuelt ikon: Dokumentet er blevet ændret eller slettet af "
@@ -9303,7 +9085,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Eksporterer farveskema"
 
 #, fuzzy
-#~| msgid "Replace existing schema %1"
 #~ msgid "Replace existing theme %1"
 #~ msgstr "Erstat det eksisterende skema %1"
 
@@ -9860,8 +9641,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "GLSL"
 
 #, fuzzy
-#~| msgctxt "Language"
-#~| msgid "D"
 #~ msgctxt "Language Section"
 #~ msgid "3D"
 #~ msgstr "D"
@@ -10371,8 +10150,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "SQL"
 
 #, fuzzy
-#~| msgctxt "Language"
-#~| msgid "FTL"
 #~ msgctxt "Language"
 #~ msgid "STL"
 #~ msgstr "FTL"
@@ -10623,15 +10400,11 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "PostScript Printer Description"
 
 #, fuzzy
-#~| msgid " character"
-#~| msgid_plural " characters"
 #~ msgctxt "spinbox special value for 1"
 #~ msgid "1 character"
 #~ msgstr " tegn"
 
 #, fuzzy
-#~| msgid " character"
-#~| msgid_plural " characters"
 #~ msgctxt "suffix for spinbox >1 wrap words at (value is at 20 or larger)"
 #~ msgid " characters"
 #~ msgstr " tegn"
@@ -10643,7 +10416,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Søge&dybde for konfigurationsfil:"
 
 #, fuzzy
-#~| msgid "&Indentation width:"
 #~ msgid "Indentation width"
 #~ msgstr "&Indrykningsbredde:"
 
@@ -10682,7 +10454,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Kan ikke finde \"%1\""
 
 #, fuzzy
-#~| msgid "Auto Word Completion"
 #~ msgid "A&uto Word Completion HI"
 #~ msgstr "Automatisk ordfuldførelse"
 
@@ -10699,7 +10470,6 @@ msgstr "Mærke ikke sat: %1"
 #~ "tekstvindue i menuen \"Redigér\"."
 
 #, fuzzy
-#~| msgid "Move to Matching Bracket"
 #~ msgid "Matching Bracket"
 #~ msgstr "Gå til modsvarende klamme"
 
@@ -11027,7 +10797,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Vis/skjul JavaScript-konsollen nederst i tekstvinduet."
 
 #, fuzzy
-#~| msgid "Always On"
 #~ msgid "Always on"
 #~ msgstr "Altid til"
 
@@ -11035,25 +10804,18 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Kate er desværre ikke i stand til at erstatte linjeskift, endnu"
 
 #, fuzzy
-#~| msgid "Print the current document."
 #~ msgid "Modify the current snippet"
 #~ msgstr "Udskriv det aktuelle dokument."
 
 #, fuzzy
-#~| msgid "Create New Snippet Repository"
 #~ msgid "Create a new repository file"
 #~ msgstr "Opret nyt tekststumpdepot"
 
 #, fuzzy
-#~| msgid "Create Snippet"
 #~ msgid "Kate Snippets"
 #~ msgstr "Opret tekststump"
 
 #, fuzzy
-#~| msgid ""
-#~| "You have edited a data file not located in your personal data directory; "
-#~| "as such, a renamed clone of the original data file has been created "
-#~| "within your personal data directory."
 #~ msgid ""
 #~ "You have edited a data file not located in your personal data directory, "
 #~ "but a suitable filename could not be generated for storing a clone of the "
@@ -11064,60 +10826,48 @@ msgstr "Mærke ikke sat: %1"
 #~ "oprindelige datafil i din personlige datamappe."
 
 #, fuzzy
-#~| msgid "Get New Snippets"
 #~ msgid "New Snippet"
 #~ msgstr "Hent nye tekststumper"
 
 #, fuzzy
-#~| msgid "&File types:"
 #~ msgid "all file types"
 #~ msgstr "&Filtyper:"
 
 #, fuzzy
-#~| msgid ""
-#~| "Do you really want to delete the repository \"%1\" with all its snippets?"
 #~ msgid ""
 #~ "Do you really want to delete the file '%1' from the repository? This "
 #~ "action is irreversible."
 #~ msgstr "Vil du virkelig slette depotet \"%1\" og alle dets tekststumper?"
 
 #, fuzzy
-#~| msgid "Invalid XML snippet file: %1"
 #~ msgid "Deleting snippet file"
 #~ msgstr "Ugyldig XML-tekststumpfil: %1"
 
 #, fuzzy
-#~| msgid "Name unspecified"
 #~ msgid "No file specified"
 #~ msgstr "Navn er ikke angivet"
 
 #, fuzzy
-#~| msgid "Output file '%1' could not be opened for writing"
 #~ msgid "File could not be copied to repository"
 #~ msgstr "Outputfilen \"%1\" kunne ikke åbnes til skrivning"
 
 #, fuzzy
-#~| msgid "Edit Snippet Repository %1"
 #~ msgid "Snippet Repository:"
 #~ msgstr "Redigér tekststumpdepotet %1"
 
 #, fuzzy
-#~| msgid "Snippets..."
 #~ msgid "New Snippet File..."
 #~ msgstr "Tekststumper..."
 
 #, fuzzy
-#~| msgid "Get New Snippets"
 #~ msgid "Get New Snippets..."
 #~ msgstr "Hent nye tekststumper"
 
 #, fuzzy
-#~| msgid "Invalid XML snippet file: %1"
 #~ msgid "listing by snippet file"
 #~ msgstr "Ugyldig XML-tekststumpfil: %1"
 
 #, fuzzy
-#~| msgid "Create Snippet"
 #~ msgid "Kate Part Snippets"
 #~ msgstr "Opret tekststump"
 
@@ -11168,22 +10918,18 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Plugins"
 
 #, fuzzy
-#~| msgid "Move Word Left"
 #~ msgid "Programmer's Move Word Left"
 #~ msgstr "Flyt ord til venstre"
 
 #, fuzzy
-#~| msgid "Select Word Left"
 #~ msgid "Programmer's Select Word Left"
 #~ msgstr "Markér ord til venstre"
 
 #, fuzzy
-#~| msgid "Move Word Right"
 #~ msgid "Programmer's Move Word Right"
 #~ msgstr "Flyt ord til højre"
 
 #, fuzzy
-#~| msgid "Select Word Right"
 #~ msgid "Programmer's Select Word Right"
 #~ msgstr "Markér ord til højre"
 
@@ -11264,10 +11010,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Fjern &efterstillede mellemrum under redigering"
 
 #, fuzzy
-#~| msgid ""
-#~| "The editor will automatically eliminate extra spaces at the ends of "
-#~| "lines of text while loading/saving the file. This change is only visible "
-#~| "after a save if you reload the file."
 #~ msgid ""
 #~ "The editor will automatically eliminate extra spaces at the ends of lines "
 #~ "of text while saving the file. This change is only visible after a save "
@@ -11333,7 +11075,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Stop"
 
 #, fuzzy
-#~| msgid "Colors"
 #~ msgctxt "@title:column a color button"
 #~ msgid "Color"
 #~ msgstr "Farver"
@@ -11354,97 +11095,78 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Udfold et lokalt niveau"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 1"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 2"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 3"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 4"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 5"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 6"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 7"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 8"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "Collapse Level 9"
 #~ msgstr "Fold topniveau sammen"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 1"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 2"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 3"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 4"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 5"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 6"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 7"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 8"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Expand Toplevel"
 #~ msgid "Expand Level 9"
 #~ msgstr "Udfold topniveau"
 
 #, fuzzy
-#~| msgid "Collapse Toplevel"
 #~ msgid "&Collapse"
 #~ msgstr "Fold topniveau sammen"
 
@@ -11463,7 +11185,6 @@ msgstr "Mærke ikke sat: %1"
 #~ "(markerede) linjer "
 
 #, fuzzy
-#~| msgid "&Format:"
 #~ msgid "Form"
 #~ msgstr "&Format:"
 
@@ -11626,7 +11347,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "&Indsæt mellemrum i stedet for tabulatorer"
 
 #, fuzzy
-#~| msgid "&View Difference"
 #~ msgid "View Differences"
 #~ msgstr "&Vis forskel"
 
@@ -11635,11 +11355,6 @@ msgstr "Mærke ikke sat: %1"
 #~ msgstr "Deaktiveret"
 
 #, fuzzy
-#~| msgid ""
-#~| "The file %1 was opened with UTF-8 encoding but contained invalid "
-#~| "characters. It is set to read-only mode, as saving might destroy its "
-#~| "content. Either reopen the file with the correct encoding chosen or "
-#~| "enable the read-write mode again in the menu to be able to edit it."
 #~ msgid ""
 #~ "The file %1 was opened with 2 encoding but contained invalid characters. "
 #~ "It is set to read-only mode, as saving might destroy its content. Either "
