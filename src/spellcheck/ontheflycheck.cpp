@@ -576,7 +576,11 @@ void KateOnTheFlyChecker::misspelling(const QString &word, int start)
     movingRange->setAttributeOnlyForViews(true);
 
     movingRange->setAttribute(KTextEditor::Attribute::Ptr(attribute));
-    m_misspelledList.push_back(SpellCheckItem(movingRange, m_currentlyCheckedItem.dictionary));
+    // with automatic language detection the background checker switches the language for each
+    // sentence, so remember the language the word was actually checked with; the spelling menu
+    // takes its suggestions from it
+    const QString dictionary = m_backgroundChecker ? m_backgroundChecker->speller().language() : m_currentlyCheckedItem.dictionary;
+    m_misspelledList.push_back(SpellCheckItem(movingRange, dictionary));
 
     if (m_backgroundChecker) {
         m_backgroundChecker->continueChecking();
