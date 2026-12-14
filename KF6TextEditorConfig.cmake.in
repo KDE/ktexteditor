@@ -2,13 +2,19 @@
 
 # KF6 Deps
 include(CMakeFindDependencyMacro)
+find_dependency(KF6Completion "@KF_DEP_VERSION@")
 find_dependency(KF6Parts "@KF_DEP_VERSION@")
 find_dependency(KF6SyntaxHighlighting "@KF_DEP_VERSION@")
 
 if(NOT @BUILD_SHARED_LIBS@)
     find_dependency(Qt6 "@REQUIRED_QT_VERSION@" CONFIG COMPONENTS Qml PrintSupport TextToSpeech)
     find_dependency(KF6Archive "@KF_DEP_VERSION@")
+    find_dependency(KF6Codecs "@KF_DEP_VERSION@")
+    find_dependency(KF6ColorScheme "@KF_DEP_VERSION@")
+    find_dependency(KF6GuiAddons "@KF_DEP_VERSION@")
     find_dependency(KF6I18n "@KF_DEP_VERSION@")
+    find_dependency(KF6ItemViews "@KF_DEP_VERSION@")
+    find_dependency(KF6KIO "@KF_DEP_VERSION@")
     find_dependency(KF6Sonnet "@KF_DEP_VERSION@")
     if(@HAVE_KAUTH@)
         find_dependency(KF6Auth "@KF_DEP_VERSION@")
