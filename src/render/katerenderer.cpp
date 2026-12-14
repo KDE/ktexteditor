@@ -605,7 +605,7 @@ void KateRenderer::paintTextBackground(QPainter &paint, KateLineLayout *layout, 
             for (int l = startViewLine; l <= endViewLine; ++l) {
                 auto kateLayout = layout->viewLine(l);
                 int sx = 0;
-                int width = rtl ? kateLayout.lineLayout().width() : kateLayout.lineLayout().naturalTextWidth();
+                int width = rtl ? kateLayout.lineLayout().width() : qCeil(kateLayout.lineLayout().naturalTextRect().right());
 
                 if (l == startViewLine) {
                     if (rtl) {
