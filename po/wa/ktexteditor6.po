@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"POT-Creation-Date: 2026-12-14 01:04+0000\n"
 "PO-Revision-Date: 2011-07-06 18:12+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux@walon.org>\n"
@@ -625,13 +625,15 @@ msgstr ""
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
 #, kde-format
-msgid "When enabled, triple-clicking a line also selects its trailing newline."
+msgid ""
+"When enabled, selecting whole lines by triple-click or by dragging in the "
+"line number area also selects the trailing newline."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
-msgid "Triple-click selects the trailing newline"
+msgid "Line selection includes the trailing newline"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)

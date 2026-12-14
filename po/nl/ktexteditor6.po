@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"POT-Creation-Date: 2026-12-14 01:04+0000\n"
 "PO-Revision-Date: 2026-12-07 17:51+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -648,16 +648,21 @@ msgstr "Kopieer/knip de huidige regel als er geen geselecteerde tekst is"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, kde-format
-msgid "When enabled, triple-clicking a line also selects its trailing newline."
+#, fuzzy, kde-format
+#| msgid ""
+#| "When enabled, triple-clicking a line also selects its trailing newline."
+msgid ""
+"When enabled, selecting whole lines by triple-click or by dragging in the "
+"line number area also selects the trailing newline."
 msgstr ""
 "Indien ingeschakeld, drievoudig-klikken op een regel selecteert ook de nieuw-"
 "regel aan het eind."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, kde-format
-msgid "Triple-click selects the trailing newline"
+#, fuzzy, kde-format
+#| msgid "Triple-click selects the trailing newline"
+msgid "Line selection includes the trailing newline"
 msgstr "Drievoudig klikken selecteert de nieuwe-regel aan het eind"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)

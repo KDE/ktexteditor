@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:56+0000\n"
+"POT-Creation-Date: 2026-12-14 01:04+0000\n"
 "PO-Revision-Date: 2026-12-07 10:35-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -661,16 +661,21 @@ msgstr "Copiar/recortar a linha atual se invocado sem nenhum texto selecionado"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, kde-format
-msgid "When enabled, triple-clicking a line also selects its trailing newline."
+#, fuzzy, kde-format
+#| msgid ""
+#| "When enabled, triple-clicking a line also selects its trailing newline."
+msgid ""
+"When enabled, selecting whole lines by triple-click or by dragging in the "
+"line number area also selects the trailing newline."
 msgstr ""
 "Quando ativado, o clique triplo em uma linha também seleciona o caractere de "
 "nova linha ao final dela."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, kde-format
-msgid "Triple-click selects the trailing newline"
+#, fuzzy, kde-format
+#| msgid "Triple-click selects the trailing newline"
+msgid "Line selection includes the trailing newline"
 msgstr "Clique triplo seleciona o caractere de nova linha ao final"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
