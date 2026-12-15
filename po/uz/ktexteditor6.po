@@ -641,22 +641,19 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid ""
-#| "When enabled, triple-clicking a line also selects its trailing newline."
+#, kde-format
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
 msgstr ""
-"Yoqilganda, satrga uç marta bosiş uning oxiridagi yangi satr belgisini ham "
-"tanlaydi."
+"Yoqilganda, uç marta bosiş yoki satr raqamlari sohasida suriş orqali butun "
+"satrlarni tanlaş uning oxiridagi yangi satr belgisini ham tanlaydi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, fuzzy, kde-format
-#| msgid "Triple-click selects the trailing newline"
+#, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr "Uç marta bosiş oxiridagi yangi satr belgisini ham tanlaydi"
+msgstr "Satrni tanlaş oxiridagi yangi satr belgisini ham öz içiga oladi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197

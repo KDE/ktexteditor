@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:04+0000\n"
-"PO-Revision-Date: 2026-12-12 13:46+0100\n"
+"PO-Revision-Date: 2026-12-14 10:08+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -655,22 +655,20 @@ msgstr "Copia/retalla la línia actual si s'invoca sense cap text seleccionat"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid ""
-#| "When enabled, triple-clicking a line also selects its trailing newline."
+#, kde-format
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
 msgstr ""
-"Quan està activat, en fer un triple clic a una línia també se selecciona la "
-"seva línia nova final."
+"Quan s'activa, la selecció de línies senceres fent un triple clic o "
+"arrossegant-les a l'àrea de número de línia també selecciona la línia nova "
+"del final."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, fuzzy, kde-format
-#| msgid "Triple-click selects the trailing newline"
+#, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr "Un triple clic selecciona la línia nova final"
+msgstr "La selecció de línia inclou la línia nova final"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
