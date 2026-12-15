@@ -94,6 +94,7 @@ PrintPainter::~PrintPainter()
 void PrintPainter::setTextFont(const QFont &font)
 {
     m_renderer->config()->setFont(font);
+    updateCache();
 }
 
 void PrintPainter::setUseBox(const bool on)
