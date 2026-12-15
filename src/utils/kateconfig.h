@@ -1000,6 +1000,7 @@ public:
      */
     enum ConfigEntryTypes {
         AllowMarkMenu,
+        AnnotationsActivationPolicy,
         AutoBrackets,
         AutoCenterLines,
         AutomaticCompletionInvocation,
@@ -1148,6 +1149,16 @@ public:
     int showScrollbars() const
     {
         return value(ShowScrollbars).toInt();
+    }
+
+    enum AnnotationsActivationPolicy {
+        PlatformDefault = 0,
+        SingleClick
+    };
+
+    int annotationsActivationPolicy() const
+    {
+        return value(AnnotationsActivationPolicy).toInt();
     }
 
     bool showDocWithCompletion() const

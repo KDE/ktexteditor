@@ -809,6 +809,7 @@ KateViewDefaultsConfig::KateViewDefaultsConfig(QWidget *parent)
     observeChanges(bordersUi->rbSortBookmarksByPosition);
     observeChanges(bordersUi->spBoxMiniMapWidth);
     observeChanges(bordersUi->cmbFoldingArrowVisiblity);
+    observeChanges(bordersUi->cmbAnnotationsActivationPolicy);
 
     // statusBarUi
     observeChanges(statusBarUi->cbShowActiveDictionary);
@@ -875,6 +876,7 @@ void KateViewDefaultsConfig::apply()
     KateViewConfig::global()->setValue(KateViewConfig::ShowScrollbars, bordersUi->cmbShowScrollbars->currentIndex());
     bool showOnHoverOnly = bordersUi->cmbFoldingArrowVisiblity->currentIndex() == 0;
     KateViewConfig::global()->setValue(KateViewConfig::ShowFoldingOnHoverOnly, showOnHoverOnly);
+    KateViewConfig::global()->setValue(KateViewConfig::AnnotationsActivationPolicy, bordersUi->cmbAnnotationsActivationPolicy->currentIndex());
 
     // Statusbar stuff
     KateViewConfig::global()->setValue(KateViewConfig::ShowStatusbarDictionary, statusBarUi->cbShowActiveDictionary->isChecked());
@@ -905,6 +907,7 @@ void KateViewDefaultsConfig::reload()
     bordersUi->rbSortBookmarksByPosition->setChecked(KateViewConfig::global()->bookmarkSort() == 0);
     bordersUi->spBoxMiniMapWidth->setValue(KateViewConfig::global()->scrollBarMiniMapWidth());
     bordersUi->cmbFoldingArrowVisiblity->setCurrentIndex(KateViewConfig::global()->showFoldingOnHoverOnly() ? 0 : 1);
+    bordersUi->cmbAnnotationsActivationPolicy->setCurrentIndex(KateViewConfig::global()->annotationsActivationPolicy());
 
     textareaUi->kfontrequester->setFont(KateRendererConfig::global()->baseFont());
 
