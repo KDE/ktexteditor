@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-12-14 14:08+0100\n"
 "Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
@@ -2943,17 +2943,17 @@ msgstr "De marges in de vakken, in pixels"
 msgid "The line color to use for boxes"
 msgstr "De lijnkleur om te gebruiken bij de randen"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(Selectie van) "
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "Typografische conventies voor %1"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, kde-format
 msgid "text"
 msgstr "tekst"

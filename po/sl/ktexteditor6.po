@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-12-14 07:42+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -2914,17 +2914,17 @@ msgstr "Odmik znotraj okvirja, v točkah"
 msgid "The line color to use for boxes"
 msgstr "Barva črte okvirja"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(Izbor) "
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "Tipografski dogovori za %1"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, kde-format
 msgid "text"
 msgstr "besedilo"

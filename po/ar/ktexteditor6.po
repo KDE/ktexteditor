@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-12-10 09:09+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -2862,17 +2862,17 @@ msgstr "الهامش داخل المربّعات، بالبكسل"
 msgid "The line color to use for boxes"
 msgstr "لون الخطّ لاستخدامه للمربّعات"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(اختيار من) "
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "معايير %1 المطبعيّة"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, kde-format
 msgid "text"
 msgstr "نصّ"

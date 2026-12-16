@@ -16,8 +16,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
-"PO-Revision-Date: 2026-12-09 00:17+0900\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
+"PO-Revision-Date: 2026-12-15 21:05+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -618,20 +618,18 @@ msgstr "若未選取文字，則複製/剪下目前這一行"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid ""
-#| "When enabled, triple-clicking a line also selects its trailing newline."
+#, kde-format
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
-msgstr "啟用時，對一行連點三次選取整行時也會選取行末的換行符號。"
+msgstr ""
+"啟用時，連點三次或在行號區域拖曳來選取整行的時候，也會選取行末的換行符號。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, fuzzy, kde-format
-#| msgid "Triple-click selects the trailing newline"
+#, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr "點三下會選取行尾換行符"
+msgstr "選整行時包含行尾換行符"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -2786,17 +2784,17 @@ msgstr "方塊內部的邊界，以像素為單位"
 msgid "The line color to use for boxes"
 msgstr "用於方塊的線條顏色"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(選取區於)"
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "印刷慣例轉換於 %1"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, kde-format
 msgid "text"
 msgstr "文字"

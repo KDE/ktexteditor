@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-12-12 18:01+0100\n"
 "Last-Translator: Peter N Andreasen <oz1ktx@pm.me>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -2917,17 +2917,17 @@ msgstr "Margenen inden i rammer i pixel"
 msgid "The line color to use for boxes"
 msgstr "Linjefarve til rammer"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(Markering af) "
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "Typografiske konventioner for %1"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, kde-format
 msgid "text"
 msgstr "tekst"

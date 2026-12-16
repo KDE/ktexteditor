@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4 stable\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2005-11-25 11:24+0200\n"
 "Last-Translator: Juanita Franz <juanita.franz@vr-web.de>\n"
 "Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>\n"
@@ -3016,17 +3016,17 @@ msgstr "Die kantlyn binne in bokse, in beeld elemente"
 msgid "The line color to use for boxes"
 msgstr "Die lyn kleur na gebruik vir bokse"
 
-#: printing/printpainter.cpp:269
+#: printing/printpainter.cpp:270
 #, kde-format
 msgid "(Selection of) "
 msgstr "(Keuse van) "
 
-#: printing/printpainter.cpp:522
+#: printing/printpainter.cpp:523
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "Tipografiese Gebruike vir %1"
 
-#: printing/printpainter.cpp:555
+#: printing/printpainter.cpp:556
 #, fuzzy, kde-format
 #| msgid "Context"
 msgid "text"
