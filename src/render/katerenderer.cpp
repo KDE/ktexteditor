@@ -1402,7 +1402,11 @@ void KateRenderer::paintSelection(QPaintDevice *d, int startLine, int xStart, in
     paint.scale(scale, scale);
 
     // clip out non selected parts of start / end line
-    {
+    if (m_view && m_view->blockSelection()) {
+        const int left = std::min(xStart, xEnd);
+        const int right = std::max(xStart, xEnd);
+        paint.setClipRect(QRect(left, 0, right - left, d->height()));
+    } else {
         QRect mainRect(0, 0, d->width(), d->height());
         QRegion main(mainRect);
         // start line
