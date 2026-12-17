@@ -1152,8 +1152,8 @@ public:
     }
 
     enum AnnotationsActivationPolicy {
-        PlatformDefault = 0,
-        SingleClick
+        SingleClick = 0,
+        DoubleClick
     };
 
     int annotationsActivationPolicy() const

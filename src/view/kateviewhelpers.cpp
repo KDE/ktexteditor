@@ -2532,8 +2532,7 @@ void KateIconBorder::mouseReleaseEvent(QMouseEvent *e)
 
         if (area == AnnotationBorder) {
             auto activationPolicy = m_view->config()->annotationsActivationPolicy();
-            const bool singleClick = activationPolicy == KateViewConfig::AnnotationsActivationPolicy::SingleClick
-                || (activationPolicy == KateViewConfig::PlatformDefault && style()->styleHint(QStyle::SH_ItemView_ActivateItemOnSingleClick, nullptr, this));
+            const bool singleClick = activationPolicy == KateViewConfig::AnnotationsActivationPolicy::SingleClick;
             if (e->button() == Qt::LeftButton && singleClick) {
                 Q_EMIT m_view->annotationActivated(m_view, cursorOnLine);
             }
@@ -2552,8 +2551,7 @@ void KateIconBorder::mouseDoubleClickEvent(QMouseEvent *e)
     if (cursorOnLine == m_lastClickedLine && cursorOnLine <= m_doc->lastLine()) {
         const BorderArea area = positionToArea(e->pos());
         auto activationPolicy = m_view->config()->annotationsActivationPolicy();
-        const bool singleClick = activationPolicy == KateViewConfig::AnnotationsActivationPolicy::SingleClick
-            || (activationPolicy == KateViewConfig::PlatformDefault && style()->styleHint(QStyle::SH_ItemView_ActivateItemOnSingleClick, nullptr, this));
+        const bool singleClick = activationPolicy == KateViewConfig::AnnotationsActivationPolicy::SingleClick;
         if (area == AnnotationBorder && !singleClick) {
             Q_EMIT m_view->annotationActivated(m_view, cursorOnLine);
         }

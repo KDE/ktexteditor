@@ -340,12 +340,12 @@
          <widget class="QComboBox" name="cmbAnnotationsActivationPolicy">
              <item>
                  <property name="text">
-                    <string>Platform default</string>
+                    <string>Single click</string>
                  </property>
              </item>
              <item>
                  <property name="text">
-                    <string>Single click</string>
+                    <string>Double click</string>
                  </property>
              </item>
          </widget>
