@@ -460,6 +460,57 @@ void CompletionTest::testTabCompletion()
     QCOMPARE(m_doc->text(), QStringLiteral("aaa0"));
 }
 
+void CompletionTest::testTabCompletionKeyEvents()
+{
+    new CodeCompletionTestModel(m_view, QStringLiteral("a"));
+
+    QVERIFY(!KateViewConfig::global()->tabCompletion());
+    m_view->config()->setValue(KateViewConfig::TabCompletion, true);
+    m_view->config()->setValue(KateViewConfig::AutomaticCompletionPreselectFirst, true);
+
+    auto startCompletion = [this]() {
+        m_doc->clear();
+        m_doc->insertText({0, 0}, QStringLiteral("a"));
+        m_view->setCursorPosition(Cursor(0, 1));
+        m_view->completionWidget()->automaticInvocation();
+        verifyCompletionStarted(m_view);
+        QTRY_VERIFY(m_view->completionWidget()->elapsedMSSinceShowing() > m_view->completionWidget()->minRequiredMsToAcceptCompletion());
+    };
+
+    auto sendKey = [this](int key, Qt::KeyboardModifiers mods = Qt::NoModifier) {
+        QKeyEvent event(QEvent::KeyPress, key, mods);
+        QApplication::sendEvent(m_view->focusProxy(), &event);
+        return event.isAccepted();
+    };
+
+    startCompletion();
+    QVERIFY(sendKey(Qt::Key_Tab));
+    QVERIFY(m_view->completionWidget()->isCompletionActive());
+    QVERIFY(sendKey(Qt::Key_Return));
+    QVERIFY(!m_view->completionWidget()->isCompletionActive());
+    QCOMPARE(m_doc->text(), QStringLiteral("aad3"));
+
+    startCompletion();
+    QVERIFY(sendKey(Qt::Key_Backtab, Qt::ShiftModifier));
+    QVERIFY(m_view->completionWidget()->isCompletionActive());
+    QVERIFY(sendKey(Qt::Key_Return));
+    QVERIFY(!m_view->completionWidget()->isCompletionActive());
+    QCOMPARE(m_doc->text(), QStringLiteral("ac\u008738"));
+
+    startCompletion();
+    QVERIFY(sendKey(Qt::Key_Tab, Qt::ShiftModifier));
+    QVERIFY(m_view->completionWidget()->isCompletionActive());
+    QVERIFY(sendKey(Qt::Key_Return));
+    QVERIFY(!m_view->completionWidget()->isCompletionActive());
+    QCOMPARE(m_doc->text(), QStringLiteral("ac\u008738"));
+
+    startCompletion();
+    QVERIFY(!sendKey(Qt::Key_Tab, Qt::ControlModifier));
+    QVERIFY(m_view->completionWidget()->isCompletionActive());
+    QVERIFY(sendKey(Qt::Key_Return));
+    QCOMPARE(m_doc->text(), QStringLiteral("aaa0"));
+}
+
 void CompletionTest::benchAbbreviationEngineGoodCase()
 {
     int s = 0;

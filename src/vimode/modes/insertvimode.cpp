@@ -313,6 +313,20 @@ bool InsertViMode::handleKeypress(const QKeyEvent *e)
     }
 
     if (m_keys.isEmpty() && !m_waitingRegister) {
+        const auto modifiers = e->modifiers();
+        const bool isTab = e->key() == Qt::Key_Tab;
+        const bool isBacktab = e->key() == Qt::Key_Backtab;
+        if ((isTab || isBacktab) && (modifiers == Qt::NoModifier || modifiers == Qt::ShiftModifier || modifiers == Qt::KeypadModifier)
+            && m_view->completionWidget()->isCompletionActive() && m_view->completionWidget()->isVisible() && m_view->config()->tabCompletion()
+            && !m_viInputModeManager->macroRecorder()->isReplaying() && !m_viInputModeManager->lastChangeRecorder()->isReplaying()) {
+            using W = KateCompletionWidget;
+            const bool isShiftTab = isBacktab || (modifiers == Qt::ShiftModifier);
+            const auto direction = isShiftTab ? W::Up : W::Down;
+            m_view->completionWidget()->tabCompletion(direction);
+            m_viInputModeManager->doNotLogCurrentKeypress();
+            return true;
+        }
+
         // on macOS the KeypadModifier is set for arrow keys too
         if (e->modifiers() == Qt::NoModifier || e->modifiers() == Qt::KeypadModifier) {
             switch (e->key()) {

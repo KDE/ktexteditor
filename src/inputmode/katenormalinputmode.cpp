@@ -201,18 +201,21 @@ bool KateNormalInputMode::keyPress(QKeyEvent *e)
     const int key = e->key() | (e->modifiers() & Qt::ShiftModifier);
 
     if (view()->isCompletionActive()) {
-        if (key == Qt::Key_Tab || key == (Qt::SHIFT | Qt::Key_Backtab).toCombined() || key == Qt::Key_Backtab) {
-            if (KateViewConfig::global()->tabCompletion()) {
-                e->accept();
-                using W = KateCompletionWidget;
-                const auto direction = key == Qt::Key_Tab ? W::Down : W::Up;
-                view()->completionWidget()->tabCompletion(direction);
-                return true;
-            }
+        const auto modifiers = e->modifiers();
+        const bool isTab = e->key() == Qt::Key_Tab;
+        const bool isBacktab = e->key() == Qt::Key_Backtab;
+        if ((isTab || isBacktab) && (modifiers == Qt::NoModifier || modifiers == Qt::ShiftModifier) && view()->completionWidget()->isVisible()
+            && view()->config()->tabCompletion()) {
+            e->accept();
+            using W = KateCompletionWidget;
+            const bool isShiftTab = isBacktab || (modifiers == Qt::ShiftModifier);
+            const auto direction = isShiftTab ? W::Up : W::Down;
+            view()->completionWidget()->tabCompletion(direction);
+            return true;
         }
 
         const bool isEnter = key == Qt::Key_Enter || key == Qt::Key_Return;
-        if (isEnter || key == Qt::Key_Tab) {
+        if (isEnter || (isTab && modifiers == Qt::NoModifier)) {
             // Are we allowed to execute a completion on enter press?
             if (isEnter && !view()->config()->value(KateViewConfig::EnterToInsertCompletion).toBool()) {
                 return false;

@@ -54,6 +54,7 @@ private Q_SLOTS:
     void testAbbreviationEngine();
     void testAutoCompletionPreselectFirst();
     void testTabCompletion();
+    void testTabCompletionKeyEvents();
     void benchAbbreviationEngineNormalCase();
     void benchAbbreviationEngineWorstCase();
     void benchAbbreviationEngineGoodCase();

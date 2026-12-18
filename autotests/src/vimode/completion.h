@@ -41,6 +41,7 @@ class CompletionTest : public BaseTest
 private Q_SLOTS:
     void FakeCodeCompletionTests();
     void CompletionTests();
+    void TabCompletionTests();
 
 private:
     void waitForCompletionWidgetToActivate();

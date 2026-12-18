@@ -564,6 +564,56 @@ void CompletionTest::CompletionTests()
     mainWindow->hide();
 }
 
+void CompletionTest::TabCompletionTests()
+{
+    const bool oldStealKeys = KateViewConfig::global()->viInputModeStealKeys();
+    KateViewConfig::global()->setValue(KateViewConfig::ViInputModeStealKeys, true);
+    kate_view->config()->setValue(KateViewConfig::TabCompletion, true);
+    kate_view->config()->setValue(KateViewConfig::AutomaticCompletionPreselectFirst, true);
+    ensureKateViewVisible();
+
+    auto *fakeCodeCompletionModel = new FakeCodeCompletionTestModel(kate_view);
+    kate_view->registerCompletionModel(fakeCodeCompletionModel);
+    fakeCodeCompletionModel->setCompletions({QStringLiteral("completionA"), QStringLiteral("completionB"), QStringLiteral("completionC")});
+
+    auto sendKey = [this](int key, Qt::KeyboardModifiers mods = Qt::NoModifier) {
+        QKeyEvent event(QEvent::KeyPress, key, mods);
+        QApplication::sendEvent(kate_view->focusProxy(), &event);
+    };
+
+    BeginTest(QString());
+    TestPressKey(QStringLiteral("i\\ctrl- "));
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    sendKey(Qt::Key_Tab);
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    TestPressKey(QStringLiteral("\\enter\\esc"));
+    FinishTest("completionB");
+
+    BeginTest(QString());
+    TestPressKey(QStringLiteral("i\\ctrl- "));
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    sendKey(Qt::Key_Backtab, Qt::ShiftModifier);
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    TestPressKey(QStringLiteral("\\enter\\esc"));
+    FinishTest("completionC");
+
+    BeginTest(QString());
+    TestPressKey(QStringLiteral("i\\ctrl- "));
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    sendKey(Qt::Key_Tab, Qt::ShiftModifier);
+    QVERIFY(kate_view->completionWidget()->isCompletionActive());
+    TestPressKey(QStringLiteral("\\enter\\esc"));
+    FinishTest("completionC");
+
+    kate_view->unregisterCompletionModel(fakeCodeCompletionModel);
+    delete fakeCodeCompletionModel;
+    kate_view->config()->setValue(KateViewConfig::TabCompletion, false);
+    KateViewConfig::global()->setValue(KateViewConfig::ViInputModeStealKeys, oldStealKeys);
+
+    kate_view->hide();
+    mainWindow->hide();
+}
+
 void CompletionTest::waitForCompletionWidgetToActivate()
 {
     BaseTest::waitForCompletionWidgetToActivate(kate_view);
