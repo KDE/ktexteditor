@@ -57,7 +57,9 @@ class Registers
 {
 public:
     Registers(GlobalState *global)
-        : m_global(global) { };
+        : m_global(global)
+    {
+    }
 
     void writeConfig(KConfigGroup &config) const;
     void readConfig(const KConfigGroup &config);

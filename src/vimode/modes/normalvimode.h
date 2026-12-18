@@ -303,7 +303,7 @@ protected:
     bool motionWillBeUsedWithCommand() const
     {
         return !m_awaitingMotionOrTextObject.isEmpty();
-    };
+    }
 
     void joinLines(unsigned int from, unsigned int to) const;
     void reformatLines(unsigned int from, unsigned int to) const;

@@ -1113,7 +1113,6 @@ class KateCmdLineEditFlagCompletion : public KCompletion
 public:
     KateCmdLineEditFlagCompletion()
     {
-        ;
     }
 
     QString makeCompletion(const QString & /*s*/) override

@@ -1001,7 +1001,7 @@ void KateRenderer::paintCaret(KTextEditor::Cursor cursor, KateLineLayout *range,
     if (!color.isValid()) {
         // still no color found, fall back to default style
         color = attribute(KSyntaxHighlighting::Theme::TextStyle::Normal)->foreground().color();
-    };
+    }
 
     // Default caret width and heights (character-wide block)
     int caretWidth = spaceWidth();

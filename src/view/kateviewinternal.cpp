@@ -3131,7 +3131,7 @@ static bool isAcceptableInput(const QKeyEvent *e)
 
     if (c.isPrint() || (c.category() == QChar::Other_PrivateUse)) {
         return true;
-    };
+    }
 
     if (c.isHighSurrogate() && text.size() > 1 && text.at(1).isLowSurrogate()) {
         return true;

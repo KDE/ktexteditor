@@ -164,7 +164,7 @@ private:
     bool find(SearchDirection searchDirection = SearchForward)
     {
         return findOrReplace(searchDirection, nullptr);
-    };
+    }
     KTEXTEDITOR_NO_EXPORT
     bool findOrReplace(SearchDirection searchDirection, const QString *replacement);
 
@@ -178,7 +178,7 @@ private:
     void beginFindAll(KTextEditor::Range inputRange)
     {
         beginFindOrReplaceAll(inputRange, QString(), false);
-    };
+    }
 
     KTEXTEDITOR_NO_EXPORT
     bool isPatternValid() const;

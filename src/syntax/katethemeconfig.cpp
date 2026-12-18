@@ -111,7 +111,7 @@ static inline QString defaultStyleName(KSyntaxHighlighting::Theme::TextStyle sty
     case KSyntaxHighlighting::Theme::TextStyle::Error:
         // this one is for marking invalid input
         return i18nc("@item:intable Text context", "Error");
-    };
+    }
     Q_UNREACHABLE();
 }
 

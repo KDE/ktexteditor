@@ -222,7 +222,7 @@ static VirtualText findVirtualText(QStringView str, qsizetype pos, QChar c)
         }
     }
     return res;
-};
+}
 
 /**
  * @return the length of the prefix added by Qt when a file is displayed in a js exception.
@@ -2376,7 +2376,7 @@ void ScriptTester::writeDataTest(bool outputIsOk)
             if (differPos <= it1->pos || it1->pos != it2->pos || it1->kind != it2->kind
                 || it1->virtualTextLen != (m_expected.blockSelection ? it2->virtualTextLen : 0)) {
                 break;
-            };
+            }
 
             carretColumn += it1->virtualTextLen + replacements[it1->kind][1].size() - it1->isCharacter();
             if (alignNL && it1->kind == TextItem::NewLine) {

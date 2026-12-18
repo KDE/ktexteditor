@@ -706,7 +706,7 @@ public:
     KToggleAction *autoReloadToggleAction()
     {
         return m_autoReloadMode;
-    };
+    }
     void delayAutoReload();
 
 private Q_SLOTS:

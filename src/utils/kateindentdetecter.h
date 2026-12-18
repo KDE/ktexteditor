@@ -9,7 +9,7 @@
 namespace KTextEditor
 {
 class DocumentPrivate;
-};
+}
 
 /**
  * File indentation detector. Mostly ported from VSCode to here
