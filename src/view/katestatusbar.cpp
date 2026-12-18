@@ -141,12 +141,11 @@ KateStatusBar::KateStatusBar(KTextEditor::ViewPrivate *view)
     m_dictionaryMenu->addAction(m_view->action(QStringLiteral("tools_spelling")));
     m_dictionaryMenu->addSeparator();
     m_dictionaryGroup = new QActionGroup(m_dictionaryMenu);
-    QMapIterator<QString, QString> i(Sonnet::Speller().preferredDictionaries());
-    while (i.hasNext()) {
-        i.next();
-        QAction *action = m_dictionaryGroup->addAction(i.key());
-        action->setData(i.value());
-        action->setToolTip(i.key());
+    const auto dictionaries = Sonnet::Speller().preferredDictionaries();
+    for (auto [description, code] : dictionaries.asKeyValueRange()) {
+        QAction *action = m_dictionaryGroup->addAction(description);
+        action->setData(code);
+        action->setToolTip(description);
         action->setCheckable(true);
         m_dictionaryMenu->addAction(action);
     }

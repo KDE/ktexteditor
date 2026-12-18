@@ -283,9 +283,7 @@ void PrintPainter::configure(const QPrinter *printer, PageLayout &pl) const
             }
 
             pl.headerTagList = m_headerFormat;
-            QMutableStringListIterator it(pl.headerTagList);
-            while (it.hasNext()) {
-                QString tag = it.next();
+            for (auto &tag : pl.headerTagList) {
                 QRegularExpressionMatch match;
                 int pos = tag.indexOf(reTags, 0, &match);
                 QString rep;
@@ -295,7 +293,6 @@ void PrintPainter::configure(const QPrinter *printer, PageLayout &pl) const
                     pos += rep.length();
                     pos = tag.indexOf(reTags, pos, &match);
                 }
-                it.setValue(tag);
             }
         }
 
@@ -308,9 +305,7 @@ void PrintPainter::configure(const QPrinter *printer, PageLayout &pl) const
             }
 
             pl.footerTagList = m_footerFormat;
-            QMutableStringListIterator it(pl.footerTagList);
-            while (it.hasNext()) {
-                QString tag = it.next();
+            for (auto &tag : pl.footerTagList) {
                 QRegularExpressionMatch match;
                 int pos = tag.indexOf(reTags, 0, &match);
                 QString rep;
@@ -320,7 +315,6 @@ void PrintPainter::configure(const QPrinter *printer, PageLayout &pl) const
                     pos += rep.length();
                     pos = tag.indexOf(reTags, pos, &match);
                 }
-                it.setValue(tag);
             }
 
             pl.maxHeight -= pl.footerHeight;

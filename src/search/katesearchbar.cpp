@@ -1637,12 +1637,10 @@ void KateSearchBar::enterIncrementalMode()
 bool KateSearchBar::clearHighlights()
 {
     // Remove ScrollBarMarks
-    const QHash<int, KTextEditor::Mark *> &marks = m_view->document()->marks();
-    QHashIterator<int, KTextEditor::Mark *> i(marks);
-    while (i.hasNext()) {
-        i.next();
-        if (i.value()->type & KTextEditor::Document::SearchMatch) {
-            m_view->document()->removeMark(i.value()->line, KTextEditor::Document::SearchMatch);
+    const QHash<int, KTextEditor::Mark *> marks = m_view->document()->marks();
+    for (const auto mark : marks) {
+        if (mark->type & KTextEditor::Document::SearchMatch) {
+            m_view->document()->removeMark(mark->line, KTextEditor::Document::SearchMatch);
         }
     }
 

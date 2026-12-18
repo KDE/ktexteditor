@@ -78,11 +78,10 @@ void KateSpellingMenu::createActions(KActionCollection *ac)
     connect(m_addToDictionaryAction, &QAction::triggered, this, &KateSpellingMenu::addCurrentWordToDictionary);
 
     m_dictionaryGroup = new QActionGroup(this);
-    QMapIterator<QString, QString> i(Sonnet::Speller().preferredDictionaries());
-    while (i.hasNext()) {
-        i.next();
-        QAction *action = m_dictionaryGroup->addAction(i.key());
-        action->setData(i.value());
+    const auto dictionaries = Sonnet::Speller().preferredDictionaries();
+    for (auto [description, code] : dictionaries.asKeyValueRange()) {
+        QAction *action = m_dictionaryGroup->addAction(description);
+        action->setData(code);
     }
     connect(m_dictionaryGroup, &QActionGroup::triggered, this, [this](QAction *action) {
         if (m_selectedRange.isValid() && !m_selectedRange.isEmpty()) {

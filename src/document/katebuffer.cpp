@@ -23,6 +23,7 @@
 #include <QFileInfo>
 #include <QStringEncoder>
 #include <QTextStream>
+#include <algorithm>
 
 /**
  * Create an empty buffer. (with one block with one empty line)
@@ -567,15 +568,14 @@ KTextEditor::Range KateBuffer::computeFoldingRangeForStartLine(int startLine)
             }
         }
 
-        // compute first type with offset
-        QHashIterator<int, OffsetAndCount> hashIt(foldingStartToOffsetAndCount);
-        while (hashIt.hasNext()) {
-            hashIt.next();
-            if (openedRegionOffset == -1 || hashIt.value().offset < openedRegionOffset) {
-                openedRegionType = hashIt.key();
-                openedRegionOffset = hashIt.value().offset;
-            }
+        if (foldingStartToOffsetAndCount.empty()) {
+            return KTextEditor::Range::invalid();
         }
+
+        // compute first type with offset
+        auto it = std::ranges::min_element(std::as_const(foldingStartToOffsetAndCount), {}, &OffsetAndCount::offset);
+        openedRegionOffset = it.value().offset;
+        openedRegionType = it.key();
     }
 
     // no opening region found, bad, nothing to do
