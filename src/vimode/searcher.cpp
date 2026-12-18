@@ -249,11 +249,11 @@ void Searcher::connectSignals()
 {
     disconnectSignals();
 
-    m_displayRangeChangedConnection = QObject::connect(m_view, &KTextEditor::View::displayRangeChanged, [this]() {
+    m_displayRangeChangedConnection = QObject::connect(m_view, &KTextEditor::View::displayRangeChanged, m_view, [this]() {
         if (m_hlMode == HighlightMode::Enable)
             highlightVisibleResults(m_lastHlSearchConfig);
     });
-    m_textChangedConnection = QObject::connect(m_view->doc(), &KTextEditor::Document::textChanged, [this]() {
+    m_textChangedConnection = QObject::connect(m_view->doc(), &KTextEditor::Document::textChanged, m_view, [this]() {
         if (m_hlMode == HighlightMode::Enable)
             highlightVisibleResults(m_lastHlSearchConfig, true);
     });

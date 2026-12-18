@@ -45,7 +45,7 @@ int main(int argc, char *argv[])
     }
     doc.setText(l);
 
-    QObject::connect(&bar, &KateSearchBar::findOrReplaceAllFinished, [&w]() {
+    QObject::connect(&bar, &KateSearchBar::findOrReplaceAllFinished, w, [&w]() {
         w->close();
     });
 

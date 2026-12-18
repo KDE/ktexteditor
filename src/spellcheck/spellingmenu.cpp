@@ -84,7 +84,7 @@ void KateSpellingMenu::createActions(KActionCollection *ac)
         QAction *action = m_dictionaryGroup->addAction(i.key());
         action->setData(i.value());
     }
-    connect(m_dictionaryGroup, &QActionGroup::triggered, [this](QAction *action) {
+    connect(m_dictionaryGroup, &QActionGroup::triggered, this, [this](QAction *action) {
         if (m_selectedRange.isValid() && !m_selectedRange.isEmpty()) {
             const bool blockmode = m_view->blockSelection();
             m_view->doc()->setDictionary(action->data().toString(), m_selectedRange, blockmode);

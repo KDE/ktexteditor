@@ -198,6 +198,7 @@ KateVariableExpansionDialog::KateVariableExpansionDialog(QWidget *parent)
     // react to selection changes
     connect(m_listView->selectionModel(),
             &QItemSelectionModel::currentRowChanged,
+            this,
             [this, lblDescription, lblCurrentValue](const QModelIndex &current, const QModelIndex &) {
                 if (current.isValid()) {
                     const auto &var = m_variables[m_filterModel->mapToSource(current).row()];
@@ -220,7 +221,7 @@ KateVariableExpansionDialog::KateVariableExpansionDialog(QWidget *parent)
             });
 
     // insert text on activation
-    connect(m_listView, &QAbstractItemView::activated, [this](const QModelIndex &index) {
+    connect(m_listView, &QAbstractItemView::activated, this, [this](const QModelIndex &index) {
         if (index.isValid()) {
             const auto &var = m_variables[m_filterModel->mapToSource(index).row()];
 
@@ -238,7 +239,7 @@ KateVariableExpansionDialog::KateVariableExpansionDialog(QWidget *parent)
     });
 
     // show dialog whenever the action is clicked
-    connect(m_showAction, &QAction::triggered, [this]() {
+    connect(m_showAction, &QAction::triggered, this, [this]() {
         show();
         activateWindow();
     });
