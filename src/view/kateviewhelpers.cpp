@@ -909,26 +909,22 @@ void KateScrollBar::miniMapPaintEvent(QPaintEvent *e)
     painter.drawLine(0, 0, 0, height());
 
     if (m_showMarks) {
-        QHashIterator<int, QColor> it = m_lines;
         QPen penBg;
         penBg.setWidth(4);
         lightShieldColor.setAlpha(180);
         penBg.setColor(lightShieldColor);
         painter.setPen(penBg);
-        while (it.hasNext()) {
-            it.next();
-            int y = (it.key() - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
+        for (const auto [line, _] : m_lines.asKeyValueRange()) {
+            int y = (line - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
             painter.drawLine(6, y, width() - 6, y);
         }
 
-        it = m_lines;
         QPen pen;
         pen.setWidth(2);
-        while (it.hasNext()) {
-            it.next();
-            pen.setColor(it.value());
+        for (const auto [line, color] : std::as_const(m_lines).asKeyValueRange()) {
+            pen.setColor(color);
             painter.setPen(pen);
-            int y = (it.key() - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
+            int y = (line - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
             painter.drawLine(6, y, width() - 6, y);
         }
     }
@@ -975,15 +971,13 @@ void KateScrollBar::normalPaintEvent(QPaintEvent *e)
     }
     sideMargin /= 2;
 
-    QHashIterator<int, QColor> it = m_lines;
-    while (it.hasNext()) {
-        it.next();
-        painter.setPen(it.value());
-        if (it.key() < rect.top() || it.key() > rect.bottom()) {
-            painter.drawLine(0, it.key(), width(), it.key());
+    for (auto [line, color] : std::as_const(m_lines).asKeyValueRange()) {
+        painter.setPen(color);
+        if (line < rect.top() || line > rect.bottom()) {
+            painter.drawLine(0, line, width(), line);
         } else {
-            painter.drawLine(0, it.key(), sideMargin, it.key());
-            painter.drawLine(width() - sideMargin, it.key(), width(), it.key());
+            painter.drawLine(0, line, sideMargin, line);
+            painter.drawLine(width() - sideMargin, line, width(), line);
         }
     }
 }

@@ -13,6 +13,7 @@
 #include <QTimer>
 
 #include <Sonnet/GuessLanguage>
+#include <ranges>
 
 #include "katebuffer.h"
 #include "kateconfig.h"
@@ -793,14 +794,11 @@ void KateOnTheFlyChecker::queueSpellCheckVisibleRange(KTextEditor::ViewPrivate *
     const QList<KTextEditor::MovingRange *> highlightsList = installedMovingRanges(intersection);
     deleteMovingRanges(highlightsList);
 
-    QList<KateSpellCheckManager::RangeAndDictionary> spellCheckRanges =
+    const QList<KateSpellCheckManager::RangeAndDictionary> spellCheckRanges =
         KTextEditor::EditorPrivate::self()->spellCheckManager()->spellCheckRanges(m_document, intersection, true);
     // we queue them up in reverse
-    QListIterator<KateSpellCheckManager::RangeAndDictionary> i(spellCheckRanges);
-    i.toBack();
-    while (i.hasPrevious()) {
-        KateSpellCheckManager::RangeAndDictionary p = i.previous();
-        queueLineSpellCheck(p.range, p.dictionary);
+    for (const auto &[range, dictionary] : std::views::reverse(spellCheckRanges)) {
+        queueLineSpellCheck(range, dictionary);
     }
 }
 
@@ -813,13 +811,10 @@ void KateOnTheFlyChecker::queueLineSpellCheck(KTextEditor::DocumentPrivate *kate
     const QList<KTextEditor::MovingRange *> highlightsList = installedMovingRanges(range);
     deleteMovingRanges(highlightsList);
 
-    auto spellCheckRanges = KTextEditor::EditorPrivate::self()->spellCheckManager()->spellCheckRanges(kateDocument, range, true);
+    const auto spellCheckRanges = KTextEditor::EditorPrivate::self()->spellCheckManager()->spellCheckRanges(kateDocument, range, true);
     // we queue them up in reverse
-    QListIterator<KateSpellCheckManager::RangeAndDictionary> i(spellCheckRanges);
-    i.toBack();
-    while (i.hasPrevious()) {
-        KateSpellCheckManager::RangeAndDictionary p = i.previous();
-        queueLineSpellCheck(p.range, p.dictionary);
+    for (const auto &[range, dictionary] : std::views::reverse(spellCheckRanges)) {
+        queueLineSpellCheck(range, dictionary);
     }
 }
 
