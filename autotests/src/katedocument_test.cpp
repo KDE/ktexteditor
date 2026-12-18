@@ -1052,7 +1052,7 @@ void KateDocumentTest::testBugTextInsertedRange()
     QCOMPARE(doc.text(), original);
 
     // validate the textInsertedRange signal
-    connect(&doc, &KTextEditor::DocumentPrivate::textInsertedRange, [](KTextEditor::Document *, KTextEditor::Range range) {
+    connect(&doc, &KTextEditor::DocumentPrivate::textInsertedRange, &doc, [](KTextEditor::Document *, KTextEditor::Range range) {
         QCOMPARE(range, KTextEditor::Range(1, 8, 7, 4));
     });
 

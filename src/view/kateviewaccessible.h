@@ -33,7 +33,7 @@ public:
         , m_lastPosition(-1)
     {
         // to invalidate positionFromCursor cache when the document is changed
-        m_conn = QObject::connect(view->view()->document(), &KTextEditor::Document::textChanged, [this]() {
+        m_conn = QObject::connect(view->view()->document(), &KTextEditor::Document::textChanged, view->view()->document(), [this]() {
             m_lastPosition = -1;
         });
     }

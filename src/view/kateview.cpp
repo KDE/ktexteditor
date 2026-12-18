@@ -798,7 +798,7 @@ void KTextEditor::ViewPrivate::setupActions()
     a = toggleAction = new KToggleAction(i18n("Static Word Wrap"), this);
     ac->addAction(QStringLiteral("view_static_word_wrap"), a);
     a->setWhatsThis(i18n("If this option is checked, the text lines will be wrapped at the column defined in the editing properties."));
-    connect(a, &KToggleAction::triggered, [this] {
+    connect(a, &KToggleAction::triggered, this, [this] {
         if (m_doc) {
             m_doc->setWordWrap(!m_doc->wordWrap());
         }
