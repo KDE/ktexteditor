@@ -968,6 +968,10 @@ void KateCompletionWidget::resizeEvent(QResizeEvent *event)
 {
     QFrame::resizeEvent(event);
 
+    if (isVisible()) {
+        updatePosition();
+    }
+
     // keep argument hint geometry in sync
     if (m_argumentHintWidget->isVisible()) {
         updateArgumentHintGeometry();

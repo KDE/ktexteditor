@@ -183,6 +183,13 @@ void ArgumentHintWidget::updateGeometry()
     pos.ry() -= this->height();
     pos.ry() -= fm.height();
     pos.ry() -= 4;
+    if (const auto *parent = parentWidget()) {
+        pos.rx() = std::clamp(pos.x(), 0, std::max(0, parent->width() - width));
+        if (pos.y() < 0) {
+            pos.setY(m_completionWidget->geometry().bottom() + 4);
+        }
+        pos.ry() = std::clamp(pos.y(), 0, std::max(0, parent->height() - this->height()));
+    }
     move(pos);
 }
 
