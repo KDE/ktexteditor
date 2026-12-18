@@ -95,7 +95,7 @@ void SwapDiffCreator::viewDiff()
     m_proc.start(fullDiffPath, QStringList() << QStringLiteral("-u") << m_originalFile.fileName() << m_recoveredFile.fileName());
     if (!m_proc.waitForStarted()) {
         KMessageBox::error(m_swapFile->document()->activeView(),
-                           i18n("The diff command '%1' could not be started.").arg(fullDiffPath),
+                           i18n("The diff command '%1' could not be started.", fullDiffPath),
                            i18n("Error Creating Diff"));
         deleteLater();
         return;
