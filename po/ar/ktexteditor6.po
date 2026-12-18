@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 00:58+0000\n"
-"PO-Revision-Date: 2026-12-10 09:09+0400\n"
+"PO-Revision-Date: 2026-12-17 11:01+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -635,22 +635,19 @@ msgstr "انسخ/قصّ السّطر الحاليّ إن لم يكن هناك م
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid ""
-#| "When enabled, triple-clicking a line also selects its trailing newline."
+#, kde-format
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
 msgstr ""
-"عند تفعيل هذه الميزة، يؤدي النقر ثلاث مرات على سطر ما إلى تحديد حرف نهاية "
-"السطر الموجود في نهايته أيضًا."
+"عند التمكين، يؤدي تحديد الأسطر كاملة بالنقر الثلاثي أو بالسحب في منطقة أرقام "
+"الأسطر إلى تحديد محرف السطر الجديد اللاحق أيضًا."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, fuzzy, kde-format
-#| msgid "Triple-click selects the trailing newline"
+#, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr "النقر ثلاث مرات يؤدي إلى تحديد حرف نهاية السطر"
+msgstr "يتضمن تحديد السطر محرف السطر الجديد اللاحق"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197

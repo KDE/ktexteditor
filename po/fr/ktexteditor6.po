@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 00:58+0000\n"
-"PO-Revision-Date: 2026-10-19 08:50+0200\n"
+"PO-Revision-Date: 2026-12-16 20:27+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -36,7 +36,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Accelerator-Marker: &\n"
 "X-Environment: kde\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Text-Markup: kde4\n"
 
 #: completion/katecompletionmodel.cpp:147
@@ -725,12 +725,15 @@ msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
 msgstr ""
+"Lorsque cette option est activée, la sélection de lignes entières par un "
+"triple-clic ou par un glisser dans la zone du numéro de ligne sélectionne "
+"également la nouvelle ligne."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr ""
+msgstr "La sélection de ligne inclut le saut final de ligne."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
