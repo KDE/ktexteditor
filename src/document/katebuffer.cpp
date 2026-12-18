@@ -471,7 +471,7 @@ std::pair<bool, bool> KateBuffer::isFoldingStartingOnLine(int startLine)
     return {false, false};
 }
 
-KTextEditor::Range KateBuffer::computeFoldingRangeForStartLine(int startLine)
+KTextEditor::Range KateBuffer::computeFoldingRangeForStartLine(int startLine, bool onlyCheckFoldable)
 {
     // check for start, will trigger highlighting, too, and rule out bad lines
     const auto [foldingStart, foldingIndentationSensitive] = isFoldingStartingOnLine(startLine);
@@ -493,6 +493,9 @@ KTextEditor::Range KateBuffer::computeFoldingRangeForStartLine(int startLine)
 
             // indentation higher than our start line? continue
             if (startIndentation < textLine.indentDepth(tabWidth())) {
+                if (onlyCheckFoldable && !m_highlight->isEmptyLine(&textLine)) {
+                    return KTextEditor::Range(KTextEditor::Cursor(startLine, 0), KTextEditor::Cursor(lastLine, textLine.length()));
+                }
                 continue;
             }
 
@@ -586,6 +589,10 @@ KTextEditor::Range KateBuffer::computeFoldingRangeForStartLine(int startLine)
     // second step: search for matching end region marker!
     int countOfOpenRegions = 1;
     for (int line = startLine + 1; line < lines(); ++line) {
+        if (onlyCheckFoldable && line > startLine + 1) {
+            return KTextEditor::Range(KTextEditor::Cursor(startLine, openedRegionOffset), KTextEditor::Cursor(line, 0));
+        }
+
         // search for matching end marker
         const auto lineAttributes = computeFoldings(line);
         for (size_t i = 0; i < lineAttributes.size(); ++i) {

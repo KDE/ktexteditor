@@ -2247,7 +2247,7 @@ void KateIconBorder::paintBorder(uint firstY, uint lastY)
                         }
                     }
                     if (!m_view->config()->showFoldingOnHoverOnly() || m_mouseOver) {
-                        if (!startingRanges.isEmpty() || m_doc->buffer().isFoldingStartingOnLine(realLine).first) {
+                        if (!startingRanges.isEmpty() || m_doc->buffer().computeFoldingRangeForStartLine(realLine, /*onlyCheckFoldable=*/true).isValid()) {
                             if (anyFolded) {
                                 paintTriangle(p, foldingColor, lnX, y, m_foldingAreaWidth, h, false);
                             } else {

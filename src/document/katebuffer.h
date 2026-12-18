@@ -237,10 +237,12 @@ public:
      * For a given line, compute the folding range that starts there
      * to be used to fold e.g. from the icon border
      * @param startLine start line
+     * @param onlyCheckFoldable if true, stop scanning as soon as it is known
+     *        that the range spans more than one line
      * @return folding range starting at the given line or invalid range when
      *         there is no folding start or @p startLine is not valid
      */
-    KTextEditor::Range computeFoldingRangeForStartLine(int startLine);
+    KTextEditor::Range computeFoldingRangeForStartLine(int startLine, bool onlyCheckFoldable = false);
 
     KTextEditor::Range
     findMatchingFoldingMarker(const KTextEditor::Cursor current_cursor_pos, const KSyntaxHighlighting::FoldingRegion foldingRegion, const int maxLines);
