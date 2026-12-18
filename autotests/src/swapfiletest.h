@@ -23,6 +23,8 @@ public Q_SLOTS:
 private Q_SLOTS:
     void testSwapFileIsCreatedAndDestroyed();
     void testInvalidHeader();
+    void testRecovery_data();
+    void testRecovery();
 
 private:
     QString createFile(const QByteArray &content);

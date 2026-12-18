@@ -21,6 +21,8 @@
 #include <KLocalizedString>
 #include <KStandardGuiItem>
 
+#include <limits>
+
 #include <QApplication>
 #include <QCryptographicHash>
 #include <QDir>
@@ -257,24 +259,28 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
         return false;
     }
 
-    // disconnect current signals
+    // Do not record replayed edits in the swap file.
     setTrackingEnabled(false);
 
-    // needed to set undo/redo cursors in a sane way
     bool firstEditInGroup = false;
     KTextEditor::Cursor undoCursor = KTextEditor::Cursor::invalid();
     KTextEditor::Cursor redoCursor = KTextEditor::Cursor::invalid();
 
-    // replay swapfile
+    // Even a small swap file can contain many edit records.
+    int remainingRecords = 1'000'000;
+    const auto validPosition = [this](int line, int column) {
+        return line >= 0 && line < m_document->lines() && column >= 0 && column <= m_document->lineLength(line);
+    };
     bool editRunning = false;
-    bool brokenSwapFile = false;
-    while (!stream.atEnd()) {
-        if (brokenSwapFile) {
+    bool incompleteRecovery = false;
+    while (!incompleteRecovery && !stream.atEnd()) {
+        qint8 type = 0;
+        stream >> type;
+        const bool validGroup = editRunning ? type != EA_StartEditing : type == EA_StartEditing;
+        if (stream.status() != QDataStream::Ok || !validGroup || --remainingRecords < 0) {
+            incompleteRecovery = true;
             break;
         }
-
-        qint8 type;
-        stream >> type;
         switch (type) {
         case EA_StartEditing: {
             m_document->editStart();
@@ -298,19 +304,15 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
             break;
         }
         case EA_WrapLine: {
-            if (!editRunning) {
-                brokenSwapFile = true;
-                break;
-            }
-
             int line = 0;
             int column = 0;
             stream >> line >> column;
 
-            // emulate buffer unwrapLine with document
-            m_document->editWrapLine(line, column, true);
+            if (stream.status() != QDataStream::Ok || !validPosition(line, column) || !m_document->editWrapLine(line, column, true)) {
+                incompleteRecovery = true;
+                break;
+            }
 
-            // track undo/redo cursor
             if (firstEditInGroup) {
                 firstEditInGroup = false;
                 undoCursor = KTextEditor::Cursor(line, column);
@@ -320,23 +322,21 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
             break;
         }
         case EA_UnwrapLine: {
-            if (!editRunning) {
-                brokenSwapFile = true;
-                break;
-            }
-
             int line = 0;
             stream >> line;
 
-            // assert valid line
-            Q_ASSERT(line > 0);
+            if (stream.status() != QDataStream::Ok || line <= 0 || line >= m_document->lines()) {
+                incompleteRecovery = true;
+                break;
+            }
 
             const int undoColumn = m_document->lineLength(line - 1);
 
-            // emulate buffer unwrapLine with document
-            m_document->editUnWrapLine(line - 1, true, 0);
+            if (m_document->lineLength(line) > std::numeric_limits<int>::max() - undoColumn || !m_document->editUnWrapLine(line - 1, true, 0)) {
+                incompleteRecovery = true;
+                break;
+            }
 
-            // track undo/redo cursor
             if (firstEditInGroup) {
                 firstEditInGroup = false;
                 undoCursor = KTextEditor::Cursor(line, 0);
@@ -346,19 +346,22 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
             break;
         }
         case EA_InsertText: {
-            if (!editRunning) {
-                brokenSwapFile = true;
-                break;
-            }
-
             int line;
             int column;
             QByteArray text;
             stream >> line >> column >> text;
-            QString textStr = QString::fromUtf8(text.data(), text.size());
-            m_document->insertText(KTextEditor::Cursor(line, column), textStr);
+            if (stream.status() != QDataStream::Ok || !validPosition(line, column)) {
+                incompleteRecovery = true;
+                break;
+            }
+            // Line breaks have dedicated wrap records.
+            const QString textStr = QString::fromUtf8(text);
+            if (textStr.isEmpty() || textStr.contains(QLatin1Char('\n')) || textStr.size() > std::numeric_limits<int>::max() - m_document->lineLength(line)
+                || !m_document->insertText(KTextEditor::Cursor(line, column), textStr)) {
+                incompleteRecovery = true;
+                break;
+            }
 
-            // track undo/redo cursor
             if (firstEditInGroup) {
                 firstEditInGroup = false;
                 undoCursor = KTextEditor::Cursor(line, column);
@@ -368,18 +371,16 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
             break;
         }
         case EA_RemoveText: {
-            if (!editRunning) {
-                brokenSwapFile = true;
-                break;
-            }
-
             int line;
             int startColumn;
             int endColumn;
             stream >> line >> startColumn >> endColumn;
-            m_document->removeText(KTextEditor::Range(KTextEditor::Cursor(line, startColumn), KTextEditor::Cursor(line, endColumn)));
+            if (stream.status() != QDataStream::Ok || startColumn < 0 || startColumn >= endColumn || !validPosition(line, endColumn)
+                || !m_document->removeText(KTextEditor::Range(line, startColumn, line, endColumn))) {
+                incompleteRecovery = true;
+                break;
+            }
 
-            // track undo/redo cursor
             if (firstEditInGroup) {
                 firstEditInGroup = false;
                 undoCursor = KTextEditor::Cursor(line, endColumn);
@@ -389,20 +390,24 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
             break;
         }
         default: {
-            qCWarning(LOG_KTE) << "Unknown type:" << type;
+            incompleteRecovery = true;
         }
         }
     }
 
-    // balanced editStart and editEnd?
+    // Keep partial edits undoable if replay stopped inside an edit group.
     if (editRunning) {
-        brokenSwapFile = true;
+        incompleteRecovery = true;
         m_document->editEnd();
     }
 
-    // warn the user if the swap file is not complete
-    if (brokenSwapFile) {
-        qCWarning(LOG_KTE) << "Some data might be lost";
+    if (incompleteRecovery) {
+        qCWarning(LOG_KTE) << "Incomplete swap file recovery";
+        if (checkDigest) {
+            m_document->postMessage(
+                new KTextEditor::Message(i18n("Recovery stopped because the swap file is damaged or exceeds recovery limits. Some changes may be missing."),
+                                         KTextEditor::Message::Warning));
+        }
     } else {
         // set sane final cursor, if possible
         KTextEditor::View *view = m_document->activeView();
@@ -412,7 +417,6 @@ bool SwapFile::recover(QDataStream &stream, bool checkDigest)
         }
     }
 
-    // reconnect the signals
     setTrackingEnabled(true);
 
     return true;
