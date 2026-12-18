@@ -10,6 +10,7 @@
 #include <kateundomanager.h>
 #include <kateview.h>
 
+#include <QDataStream>
 #include <QFileInfo>
 #include <QProcess>
 #include <QTest>
@@ -53,6 +54,25 @@ void SwapFileTest::testSwapFileIsCreatedAndDestroyed()
     doc->undo();
     delete doc;
     QTRY_VERIFY(!fi.absoluteDir().exists(swapFileName));
+}
+
+void SwapFileTest::testInvalidHeader()
+{
+    const QString path = createFile("abc");
+    QVERIFY(!path.isEmpty());
+    QFile swap(m_testDir->filePath(QStringLiteral(".file.kate-swp")));
+    QVERIFY(swap.open(QIODevice::WriteOnly));
+    QDataStream out(&swap);
+    out.setVersion(QDataStream::Qt_4_6);
+    // The checksum length is present, but its data is missing.
+    out << QByteArray("Kate Swap File 2.0") << quint32(32);
+    QCOMPARE(out.status(), QDataStream::Ok);
+    swap.close();
+
+    KTextEditor::DocumentPrivate doc;
+    QVERIFY(doc.openUrl(QUrl::fromLocalFile(path)));
+    QVERIFY(!doc.isDataRecoveryAvailable());
+    QCOMPARE(doc.text(), QStringLiteral("abc"));
 }
 
 #include "moc_swapfiletest.cpp"

@@ -36,6 +36,7 @@ public:
     explicit SwapFile(KTextEditor::DocumentPrivate *document);
     ~SwapFile() override;
     bool shouldRecover() const;
+    static bool openForReading(QFile &file);
 
     void fileClosed();
     QString fileName();
@@ -45,6 +46,7 @@ public:
 private:
     void setTrackingEnabled(bool trackingEnabled);
     void removeSwapFile();
+    void disableRecovery();
     bool updateFileName();
     bool isValidSwapFile(QDataStream &stream, bool checkDigest) const;
 

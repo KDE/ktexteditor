@@ -32,7 +32,7 @@ void SwapDiffCreator::viewDiff()
     }
 
     QFile swp(path);
-    if (!swp.open(QIODevice::ReadOnly)) {
+    if (!Kate::SwapFile::openForReading(swp)) {
         qCWarning(LOG_KTE) << "Can't open swap file";
         return;
     }

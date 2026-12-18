@@ -128,21 +128,34 @@ KTextEditor::DocumentPrivate *SwapFile::document()
     return m_document;
 }
 
+bool SwapFile::openForReading(QFile &file)
+{
+    // Limit the swap file size to avoid excessive memory consumption during recovery.
+    constexpr qint64 maxSwapFileSize = 256 * 1024 * 1024;
+    if (!QFileInfo(file).isFile() || !file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    if (file.size() > maxSwapFileSize) {
+        file.close();
+        return false;
+    }
+    return true;
+}
+
 bool SwapFile::isValidSwapFile(QDataStream &stream, bool checkDigest) const
 {
-    // read and check header
     QByteArray header;
     stream >> header;
-
-    if (header != swapFileVersionString) {
+    if (stream.status() != QDataStream::Ok || header != swapFileVersionString) {
         qCWarning(LOG_KTE) << "Can't open swap file, wrong version";
         return false;
     }
 
-    // read checksum
     QByteArray checksum;
     stream >> checksum;
-    // qCDebug(LOG_KTE) << "DIGEST:" << checksum << m_document->checksum();
+    if (stream.status() != QDataStream::Ok) {
+        return false;
+    }
     if (checkDigest && checksum != m_document->checksum()) {
         qCWarning(LOG_KTE) << "Can't recover from swap file, checksum of document has changed";
         return false;
@@ -151,34 +164,40 @@ bool SwapFile::isValidSwapFile(QDataStream &stream, bool checkDigest) const
     return true;
 }
 
+void SwapFile::disableRecovery()
+{
+    // Clearing the path prevents later edits or cleanup from modifying this file.
+    m_swapfile.setFileName(QString());
+    if (m_swapMessage) {
+        m_swapMessage->deleteLater();
+    }
+    m_document->postMessage(
+        new KTextEditor::Message(i18n("The swap file cannot be read or exceeds 256 MiB. Recovery and swap file recording are disabled for this document."),
+                                 KTextEditor::Message::Warning));
+}
+
 void SwapFile::fileLoaded(const QString &)
 {
-    // look for swap file
     if (!updateFileName()) {
         return;
     }
 
     if (!m_swapfile.exists()) {
-        // qCDebug(LOG_KTE) << "No swap file";
         return;
     }
 
-    if (!QFileInfo(m_swapfile).isReadable()) {
-        qCWarning(LOG_KTE) << "Can't open swap file (missing permissions)";
+    QFile peekFile(m_swapfile.fileName());
+    if (!openForReading(peekFile)) {
+        disableRecovery();
         return;
     }
 
-    // sanity check
-    QFile peekFile(fileName());
-    if (peekFile.open(QIODevice::ReadOnly)) {
-        QDataStream stream(&peekFile);
-        if (!isValidSwapFile(stream, true)) {
-            removeSwapFile();
-            return;
-        }
-        peekFile.close();
-    } else {
-        qCWarning(LOG_KTE) << "Can't open swap file:" << fileName();
+    QDataStream stream(&peekFile);
+    const bool valid = isValidSwapFile(stream, true);
+    // Windows may refuse to remove the file while it is still open.
+    peekFile.close();
+    if (!valid) {
+        removeSwapFile();
         return;
     }
 
@@ -199,32 +218,25 @@ void SwapFile::recover()
 {
     m_document->setReadWrite(true);
 
-    // if isOpen() returns true, the swap file likely changed already (appended data)
-    // Example: The document was falsely marked as writable and the user changed
-    // text even though the recover bar was visible. In this case, a replay of
-    // the swap file across wrong document content would happen -> certainly wrong
+    // Edits made while the recovery prompt was visible may already be in the swap file.
     if (m_swapfile.isOpen()) {
         qCWarning(LOG_KTE) << "Attempt to recover an already modified document. Aborting";
         removeSwapFile();
         return;
     }
 
-    // if the file doesn't exist, abort (user might have deleted it, or use two editor instances)
-    if (!m_swapfile.open(QIODevice::ReadOnly)) {
-        qCWarning(LOG_KTE) << "Can't open swap file";
+    // The file may have changed since the recovery prompt appeared.
+    if (!openForReading(m_swapfile)) {
+        if (m_swapfile.exists()) {
+            disableRecovery();
+        }
         return;
     }
 
-    // remember that the file has recovered
     m_recovered = true;
-
-    // open data stream
     m_stream.setDevice(&m_swapfile);
+    const bool success = recover(m_stream);
 
-    // replay the swap file
-    bool success = recover(m_stream);
-
-    // close swap file
     m_stream.setDevice(nullptr);
     m_swapfile.close();
 
@@ -411,8 +423,10 @@ void SwapFile::fileSaved(const QString &)
     // remove old swap file (e.g. if a file A was "saved as" B)
     removeSwapFile();
 
-    // set the name for the new swap file
-    updateFileName();
+    // Saving must not resume recording into a swap file we left untouched.
+    if (updateFileName() && m_swapfile.exists()) {
+        m_swapfile.setFileName(QString());
+    }
 }
 
 void SwapFile::startEditing()
