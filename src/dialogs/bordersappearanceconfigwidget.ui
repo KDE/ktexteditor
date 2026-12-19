@@ -229,6 +229,20 @@
       </widget>
      </item>
      <item row="15" column="1">
+      <widget class="QCheckBox" name="chkMiniMapShowAnnotations">
+       <property name="text">
+        <string>Highlight annotations</string>
+       </property>
+      </widget>
+     </item>
+     <item row="16" column="1">
+      <widget class="QCheckBox" name="chkMiniMapShowChangedLines">
+       <property name="text">
+        <string>Highlight changed and unsaved lines</string>
+       </property>
+      </widget>
+     </item>
+     <item row="17" column="1">
       <widget class="QSpinBox" name="spBoxMiniMapWidth">
        <property name="minimum">
         <number>40</number>
@@ -244,7 +258,7 @@
        </property>
       </widget>
      </item>
-     <item row="15" column="0">
+     <item row="17" column="0">
       <widget class="QLabel" name="labelMiniMapWidth">
        <property name="text">
         <string>Minim&amp;ap width:</string>
@@ -254,7 +268,7 @@
        </property>
       </widget>
      </item>
-     <item row="16" column="1">
+     <item row="18" column="1">
       <widget class="QCheckBox" name="chkScrollbarMiniMapAll">
        <property name="enabled">
         <bool>false</bool>
@@ -270,7 +284,7 @@
        </property>
       </widget>
      </item>
-     <item row="18" column="1">
+     <item row="20" column="1">
       <widget class="QRadioButton" name="rbSortBookmarksByCreation">
        <property name="whatsThis">
         <string>Each new bookmark will be added to the bottom, independently from where it is placed in the document.</string>
@@ -280,7 +294,7 @@
        </property>
       </widget>
      </item>
-     <item row="19" column="1">
+     <item row="21" column="1">
       <widget class="QRadioButton" name="rbSortBookmarksByPosition">
        <property name="whatsThis">
         <string>The bookmarks will be ordered by the line numbers they are placed at.</string>
@@ -290,14 +304,14 @@
        </property>
       </widget>
      </item>
-     <item row="18" column="0">
+     <item row="20" column="0">
       <widget class="QLabel" name="label_5">
        <property name="text">
         <string>Sort bookmarks menu:</string>
        </property>
       </widget>
      </item>
-     <item row="17" column="1">
+     <item row="19" column="1">
       <spacer name="verticalSpacer_5">
        <property name="orientation">
         <enum>Qt::Vertical</enum>
@@ -313,7 +327,7 @@
        </property>
       </spacer>
      </item>
-     <item row="20" column="0">
+     <item row="22" column="0">
          <spacer name="verticalSpacer_6">
              <property name="orientation">
                  <enum>Qt::Vertical</enum>
@@ -329,14 +343,14 @@
              </property>
          </spacer>
      </item>
-     <item row="21" column="0">
+     <item row="23" column="0">
          <widget class="QLabel" name="label_7">
              <property name="text">
                  <string>Annotations activation:</string>
              </property>
          </widget>
      </item>
-     <item row="21" column="1">
+     <item row="23" column="1">
          <widget class="QComboBox" name="cmbAnnotationsActivationPolicy">
              <item>
                  <property name="text">

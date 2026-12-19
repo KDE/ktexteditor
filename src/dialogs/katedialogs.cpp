@@ -810,6 +810,8 @@ KateViewDefaultsConfig::KateViewDefaultsConfig(QWidget *parent)
     observeChanges(bordersUi->spBoxMiniMapWidth);
     observeChanges(bordersUi->cmbFoldingArrowVisiblity);
     observeChanges(bordersUi->cmbAnnotationsActivationPolicy);
+    observeChanges(bordersUi->chkMiniMapShowAnnotations);
+    observeChanges(bordersUi->chkMiniMapShowChangedLines);
 
     // statusBarUi
     observeChanges(statusBarUi->cbShowActiveDictionary);
@@ -877,6 +879,8 @@ void KateViewDefaultsConfig::apply()
     bool showOnHoverOnly = bordersUi->cmbFoldingArrowVisiblity->currentIndex() == 0;
     KateViewConfig::global()->setValue(KateViewConfig::ShowFoldingOnHoverOnly, showOnHoverOnly);
     KateViewConfig::global()->setValue(KateViewConfig::AnnotationsActivationPolicy, bordersUi->cmbAnnotationsActivationPolicy->currentIndex());
+    KateViewConfig::global()->setValue(KateViewConfig::MiniMapShowAnnotations, bordersUi->chkMiniMapShowAnnotations->isChecked());
+    KateViewConfig::global()->setValue(KateViewConfig::MiniMapShowChangedLines, bordersUi->chkMiniMapShowChangedLines->isChecked());
 
     // Statusbar stuff
     KateViewConfig::global()->setValue(KateViewConfig::ShowStatusbarDictionary, statusBarUi->cbShowActiveDictionary->isChecked());
@@ -908,6 +912,8 @@ void KateViewDefaultsConfig::reload()
     bordersUi->spBoxMiniMapWidth->setValue(KateViewConfig::global()->scrollBarMiniMapWidth());
     bordersUi->cmbFoldingArrowVisiblity->setCurrentIndex(KateViewConfig::global()->showFoldingOnHoverOnly() ? 0 : 1);
     bordersUi->cmbAnnotationsActivationPolicy->setCurrentIndex(KateViewConfig::global()->annotationsActivationPolicy());
+    bordersUi->chkMiniMapShowAnnotations->setChecked(KateViewConfig::global()->miniMapShowAnnotations());
+    bordersUi->chkMiniMapShowChangedLines->setChecked(KateViewConfig::global()->miniMapShowChangedLines());
 
     textareaUi->kfontrequester->setFont(KateRendererConfig::global()->baseFont());
 

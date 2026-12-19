@@ -149,6 +149,24 @@ public:
         update();
     }
 
+    inline bool miniMapShowAnnotations() const
+    {
+        return m_miniMapShowAnnotations;
+    }
+    inline void setMiniMapShowAnnotations(bool value)
+    {
+        m_miniMapShowAnnotations = value;
+    }
+
+    inline bool miniMapShowChangedLines() const
+    {
+        return m_miniMapShowChangedLines;
+    }
+    inline void setMiniMapShowChangedLines(bool value)
+    {
+        m_miniMapShowChangedLines = value;
+    }
+
     inline void queuePixmapUpdate()
     {
         m_updateTimer.start();
@@ -216,6 +234,8 @@ private:
     bool m_showMarks;
     bool m_showMiniMap;
     bool m_miniMapAll;
+    bool m_miniMapShowAnnotations;
+    bool m_miniMapShowChangedLines;
     bool m_needsUpdateOnShow;
     int m_miniMapWidth;
 

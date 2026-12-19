@@ -521,6 +521,8 @@ KateViewConfig::KateViewConfig()
     addConfigEntry(ConfigEntry(MaxHistorySize, "Maximum Search History Size", QString(), 100, [](const QVariant &value) {
         return inBounds(0, value, 999);
     }));
+    addConfigEntry(ConfigEntry(MiniMapShowAnnotations, "MiniMap Show Annotations", QStringLiteral("minimap-show-annotations"), false));
+    addConfigEntry(ConfigEntry(MiniMapShowChangedLines, "MiniMap Show Changed Lines", QStringLiteral("minimap-show-changed-lines"), true));
     addConfigEntry(ConfigEntry(MousePasteAtCursorPosition, "Mouse Paste At Cursor Position", QString(), false));
     addConfigEntry(ConfigEntry(PersistentSelection, "Persistent Selection", QStringLiteral("persistent-selectionq"), false));
     addConfigEntry(ConfigEntry(ScrollBarMiniMapWidth, "Scroll Bar Mini Map Width", QString(), 60, [](const QVariant &value) {

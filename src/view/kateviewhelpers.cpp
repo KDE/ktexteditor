@@ -150,9 +150,28 @@ void KateMessageLayout::add(QLayoutItem *item, KTextEditor::Message::MessagePosi
 // END KateMessageLayout
 
 // BEGIN KateScrollBar
+namespace
+{
 static const int s_lineWidth = 100;
-static const int s_pixelMargin = 8;
+static const int s_vLinesWidth = 3;
+static const int s_vLinesSpacing = 2;
+static const int s_markersOffset = 2;
 static const int s_linePixelIncLimit = 6;
+
+static int linesPixelMargin(bool showAnnotations, bool showChangedLines)
+{
+    int vLinesCount = 0;
+    if (showAnnotations) {
+        vLinesCount++;
+    }
+    if (showChangedLines) {
+        vLinesCount++;
+    }
+
+    // One spacer at start and one additional spacer at end
+    return 2 * s_vLinesSpacing + vLinesCount * (s_vLinesWidth + s_vLinesSpacing) + s_markersOffset;
+}
+}
 
 KateScrollBar::KateScrollBar(Qt::Orientation orientation, KateViewInternal *parent)
     : QScrollBar(orientation, parent->m_view)
@@ -165,6 +184,8 @@ KateScrollBar::KateScrollBar(Qt::Orientation orientation, KateViewInternal *pare
     , m_showMarks(false)
     , m_showMiniMap(false)
     , m_miniMapAll(true)
+    , m_miniMapShowAnnotations(false)
+    , m_miniMapShowChangedLines(true)
     , m_needsUpdateOnShow(false)
     , m_miniMapWidth(40)
     , m_grooveHeight(height())
@@ -584,7 +605,8 @@ void KateScrollBar::updatePixmap()
         pixmapLineCount /= charIncrement;
     }
 
-    int pixmapLineWidth = s_pixelMargin + s_lineWidth / charIncrement;
+    const int pixelMargin = linesPixelMargin(m_miniMapShowAnnotations, m_miniMapShowChangedLines);
+    int pixmapLineWidth = pixelMargin + s_lineWidth / charIncrement;
 
     // qCDebug(LOG_KTE) << "l" << lineIncrement << "c" << charIncrement << "d";
     // qCDebug(LOG_KTE) << "pixmap" << pixmapLineCount << pixmapLineWidth << "docLines" << m_view->textFolding().visibleLines() << "height" << m_grooveHeight;
@@ -601,6 +623,7 @@ void KateScrollBar::updatePixmap()
 
     const QBrush modifiedLineBrush = modifiedLineColor;
     const QBrush savedLineBrush = savedLineColor;
+    const QBrush annotatedLineBrush = m_view->palette().brush(QPalette::Active, QPalette::Accent);
 
     // increase dimensions by ratio
     m_pixmap = QPixmap(pixmapLineWidth * m_view->devicePixelRatioF(), pixmapLineCount * m_view->devicePixelRatioF());
@@ -647,20 +670,20 @@ void KateScrollBar::updatePixmap()
 
             // Draw selection if it is on an empty line
 
-            int pixelX = s_pixelMargin; // use this to control the offset of the text from the left
+            int pixelX = pixelMargin; // use this to control the offset of the text from the left
 
             if (hasSelection) {
                 if (selection.contains(KTextEditor::Cursor(realLineNumber, 0)) && lineText.size() == 0) {
                     if (selectionBgColor != painter.pen().brush()) {
                         painter.setPen(QPen(selectionBgColor, 1));
                     }
-                    painter.drawLine(s_pixelMargin, pixelY, s_pixelMargin + s_lineWidth - 1, pixelY);
+                    painter.drawLine(pixelMargin, pixelY, pixelMargin + s_lineWidth - 1, pixelY);
                 }
                 // Iterate over the line to draw the background
                 int selStartX = -1;
                 int selEndX = -1;
                 for (int x = 0; (x < lineText.size() && x < s_lineWidth); x += charIncrement) {
-                    if (pixelX >= s_lineWidth + s_pixelMargin) {
+                    if (pixelX >= s_lineWidth + pixelMargin) {
                         break;
                     }
                     // Query the selection and draw it behind the character
@@ -670,7 +693,7 @@ void KateScrollBar::updatePixmap()
                         }
                         selEndX = pixelX;
                         if (lineText.size() - 1 == x) {
-                            selEndX = s_lineWidth + s_pixelMargin - 1;
+                            selEndX = s_lineWidth + pixelMargin - 1;
                         }
                     }
 
@@ -691,9 +714,9 @@ void KateScrollBar::updatePixmap()
 
             // Iterate over all the characters in the current line
             getCharColorRanges(attributes, decorations, lineText, colorRangesForLine, penCache);
-            pixelX = s_pixelMargin;
+            pixelX = pixelMargin;
             for (int x = 0; (x < lineText.size() && x < s_lineWidth); x += charIncrement) {
-                if (pixelX >= s_lineWidth + s_pixelMargin) {
+                if (pixelX >= s_lineWidth + pixelMargin) {
                     break;
                 }
 
@@ -723,7 +746,7 @@ void KateScrollBar::updatePixmap()
                     // Actually draw the pixels with the color queried from the renderer.
                     QVarLengthArray<QPoint, 100> points;
                     for (; x < rangeEnd; x += charIncrement) {
-                        if (pixelX >= s_lineWidth + s_pixelMargin) {
+                        if (pixelX >= s_lineWidth + pixelMargin) {
                             break;
                         }
                         points.append({pixelX++, pixelY});
@@ -740,14 +763,29 @@ void KateScrollBar::updatePixmap()
         // Draw line modification marker map.
         // Disable this if the document is really huge,
         // since it requires querying every line.
-        if (m_doc->lines() < 50000) {
+        if (m_doc->lines() < 50000 && (m_miniMapShowAnnotations || m_miniMapShowChangedLines)) {
+            int annotationsOffset = s_vLinesSpacing;
+            int changedLinesOffset = s_vLinesSpacing + (m_miniMapShowAnnotations ? s_vLinesWidth + s_vLinesSpacing : 0);
+
             for (int lineno = 0; lineno < docLineCount; lineno++) {
                 int realLineNo = m_view->textFolding().visibleLineToLine(lineno);
-                const auto line = m_doc->plainKateTextLine(realLineNo);
-                const QBrush &col = line.markedAsModified() ? modifiedLineBrush : savedLineBrush;
-                if (line.markedAsModified() || line.markedAsSavedOnDisk()) {
-                    int pos = (lineno * pixmapLineCount) / pixmapLinesUnscaled;
-                    painter.fillRect(2, pos, 3, 1, col);
+                int pos = (lineno * pixmapLineCount) / pixmapLinesUnscaled;
+
+                // Draw annotation markers
+                if (m_miniMapShowAnnotations && m_doc->annotationModel()) {
+                    QVariant data = m_doc->annotationModel()->data(realLineNo, Qt::DisplayRole);
+                    if (data.isValid()) {
+                        painter.fillRect(annotationsOffset, pos, s_vLinesWidth, 1, annotatedLineBrush);
+                    }
+                }
+
+                // Draw saved/unsaved changed lines
+                if (m_miniMapShowChangedLines) {
+                    const auto line = m_doc->plainKateTextLine(realLineNo);
+                    const QBrush &color = line.markedAsModified() ? modifiedLineBrush : savedLineBrush;
+                    if (line.markedAsModified() || line.markedAsSavedOnDisk()) {
+                        painter.fillRect(changedLinesOffset, pos, s_vLinesWidth, 1, color);
+                    }
                 }
             }
         }
@@ -865,15 +903,17 @@ void KateScrollBar::miniMapPaintEvent(QPaintEvent *e)
         painter.setRenderHint(QPainter::SmoothPixmapTransform);
     }
 
+    const int pixelMargin = linesPixelMargin(m_miniMapShowAnnotations, m_miniMapShowChangedLines);
+
     // draw the modified lines margin
-    QRect pixmapMarginRect(QPoint(0, 0), QSize(s_pixelMargin, m_pixmap.height() / m_pixmap.devicePixelRatio()));
-    QRect docPixmapMarginRect(QPoint(0, docRect.top()), QSize(s_pixelMargin, docRect.height()));
+    QRect pixmapMarginRect(QPoint(0, 0), QSize(pixelMargin, m_pixmap.height() / m_pixmap.devicePixelRatio()));
+    QRect docPixmapMarginRect(QPoint(0, docRect.top()), QSize(pixelMargin, docRect.height()));
     painter.drawPixmap(docPixmapMarginRect, m_pixmap, pixmapMarginRect);
 
     // calculate the stretch and draw the stretched lines (scrollbar marks)
-    QRect pixmapRect(QPoint(s_pixelMargin, 0),
-                     QSize(m_pixmap.width() / m_pixmap.devicePixelRatio() - s_pixelMargin, m_pixmap.height() / m_pixmap.devicePixelRatio()));
-    QRect docPixmapRect(QPoint(s_pixelMargin, docRect.top()), QSize(docRect.width() - s_pixelMargin, docRect.height()));
+    QRect pixmapRect(QPoint(pixelMargin, 0),
+                     QSize(m_pixmap.width() / m_pixmap.devicePixelRatio() - pixelMargin, m_pixmap.height() / m_pixmap.devicePixelRatio()));
+    QRect docPixmapRect(QPoint(pixelMargin, docRect.top()), QSize(docRect.width() - pixelMargin, docRect.height()));
     painter.drawPixmap(docPixmapRect, m_pixmap, pixmapRect);
 
     // delimit the end of the document
@@ -916,7 +956,7 @@ void KateScrollBar::miniMapPaintEvent(QPaintEvent *e)
         painter.setPen(penBg);
         for (const auto [line, _] : m_lines.asKeyValueRange()) {
             int y = (line - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
-            painter.drawLine(6, y, width() - 6, y);
+            painter.drawLine(pixelMargin - s_markersOffset, y, width() - 6, y);
         }
 
         QPen pen;
@@ -925,7 +965,7 @@ void KateScrollBar::miniMapPaintEvent(QPaintEvent *e)
             pen.setColor(color);
             painter.setPen(pen);
             int y = (line - grooveRect.top()) * docHeight / grooveRect.height() + docRect.top();
-            painter.drawLine(6, y, width() - 6, y);
+            painter.drawLine(pixelMargin - s_markersOffset, y, width() - 6, y);
         }
     }
 

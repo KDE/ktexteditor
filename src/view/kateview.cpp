@@ -2476,6 +2476,10 @@ void KTextEditor::ViewPrivate::updateConfig()
     // scrollbar mini-map.width
     m_viewInternal->m_lineScroll->setMiniMapWidth(config()->scrollBarMiniMapWidth());
 
+    // mini map annotations and changed lines
+    m_viewInternal->m_lineScroll->setMiniMapShowAnnotations(config()->miniMapShowAnnotations());
+    m_viewInternal->m_lineScroll->setMiniMapShowChangedLines(config()->miniMapShowChangedLines());
+
     // misc edit
     m_toggleBlockSelection->setChecked(blockSelection());
     m_toggleInsert->setChecked(isOverwriteMode());

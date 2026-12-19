@@ -1020,6 +1020,8 @@ public:
         InputMode,
         KeywordCompletion,
         MaxHistorySize,
+        MiniMapShowAnnotations,
+        MiniMapShowChangedLines,
         MousePasteAtCursorPosition,
         PersistentSelection,
         ScrollBarMiniMapWidth,
@@ -1159,6 +1161,16 @@ public:
     int annotationsActivationPolicy() const
     {
         return value(AnnotationsActivationPolicy).toInt();
+    }
+
+    bool miniMapShowAnnotations() const
+    {
+        return value(MiniMapShowAnnotations).toBool();
+    }
+
+    bool miniMapShowChangedLines() const
+    {
+        return value(MiniMapShowChangedLines).toBool();
     }
 
     bool showDocWithCompletion() const
