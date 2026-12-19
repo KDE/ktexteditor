@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:58+0000\n"
+"POT-Creation-Date: 2026-12-19 00:56+0000\n"
 "PO-Revision-Date: 2026-11-05 14:36+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -422,6 +422,25 @@ msgstr "Rivinumeron mukaan"
 msgid "Sort bookmarks menu:"
 msgstr "Lajittele kirjanmerkkivalikko:"
 
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: dialogs/bordersappearanceconfigwidget.ui:335
+#, fuzzy, kde-format
+#| msgid "Indentation Actions"
+msgid "Annotations activation:"
+msgstr "Sisennystoiminnot"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
+#: dialogs/bordersappearanceconfigwidget.ui:343
+#, kde-format
+msgid "Single click"
+msgstr ""
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
+#: dialogs/bordersappearanceconfigwidget.ui:348
+#, kde-format
+msgid "Double click"
+msgstr ""
+
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
 msgid "Select text to paste."
@@ -435,7 +454,7 @@ msgstr "Ei kohteita leikepöytähistoriassa"
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
 #: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
-#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1029
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1032
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
@@ -1225,12 +1244,12 @@ msgstr "Ei käytössä"
 msgid "Follow Line Numbers"
 msgstr "Seuraavat rivinumeroita"
 
-#: dialogs/katedialogs.cpp:948 dialogs/katedialogs.cpp:953
+#: dialogs/katedialogs.cpp:951 dialogs/katedialogs.cpp:956
 #, kde-format
 msgid "Appearance"
 msgstr "Ulkoasu"
 
-#: dialogs/katedialogs.cpp:989
+#: dialogs/katedialogs.cpp:992
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
@@ -1241,12 +1260,12 @@ msgstr ""
 "ansiosta %1 voi palauttaa työsi järjestelmän kaaduttua. Sivutustiedostojen "
 "poistaminen käytöstä voi johtaa tietojen menettämiseen."
 
-#: dialogs/katedialogs.cpp:1030
+#: dialogs/katedialogs.cpp:1033
 #, kde-format
 msgid "Advanced"
 msgstr "Lisäasetukset"
 
-#: dialogs/katedialogs.cpp:1095
+#: dialogs/katedialogs.cpp:1098
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
@@ -1254,52 +1273,52 @@ msgstr ""
 "Et määritellyt varmuuskopioiden päätettä tai etuliitettä. Käytetään "
 "oletusta: ~"
 
-#: dialogs/katedialogs.cpp:1095
+#: dialogs/katedialogs.cpp:1098
 #, kde-format
 msgid "No Backup Suffix or Prefix"
 msgstr "Ei varmuuskopion päätettä tai etuliitettä"
 
-#: dialogs/katedialogs.cpp:1230
+#: dialogs/katedialogs.cpp:1233
 #, kde-format
 msgid "Open/Save"
 msgstr "Avaus ja tallennus"
 
-#: dialogs/katedialogs.cpp:1235
+#: dialogs/katedialogs.cpp:1238
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Tiedoston avaus ja tallennus"
 
-#: dialogs/katedialogs.cpp:1258
+#: dialogs/katedialogs.cpp:1261
 #, kde-format
 msgid "&Line:"
 msgstr "&Rivi:"
 
-#: dialogs/katedialogs.cpp:1259
+#: dialogs/katedialogs.cpp:1262
 #, kde-format
 msgid "Go to line number from clipboard"
 msgstr "Siirry leikepöydän kertomalle riville"
 
-#: dialogs/katedialogs.cpp:1270
+#: dialogs/katedialogs.cpp:1273
 #, kde-format
 msgid "Go to"
 msgstr "Siirry"
 
-#: dialogs/katedialogs.cpp:1350
+#: dialogs/katedialogs.cpp:1353
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr "Leikepöydältä ei löytynyt rivinumeroa"
 
-#: dialogs/katedialogs.cpp:1414
+#: dialogs/katedialogs.cpp:1417
 #, kde-format
 msgid "Dictionary:"
 msgstr "Sanasto:"
 
-#: dialogs/katedialogs.cpp:1466
+#: dialogs/katedialogs.cpp:1469
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Käytä automaattista uudelleenlatausta"
 
-#: dialogs/katedialogs.cpp:1469
+#: dialogs/katedialogs.cpp:1472
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1308,61 +1327,61 @@ msgstr ""
 "Lataa uudelleen automaattisesti ja varoituksetta tiedoston muututtua, kunnes "
 "joko välilehti tai ikkuna suljetaan."
 
-#: dialogs/katedialogs.cpp:1474
+#: dialogs/katedialogs.cpp:1477
 #, kde-format
 msgid "View &Difference"
 msgstr "&Näytä erot"
 
-#: dialogs/katedialogs.cpp:1476
+#: dialogs/katedialogs.cpp:1479
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Näytä muutosten väliset erot."
 
-#: dialogs/katedialogs.cpp:1481
+#: dialogs/katedialogs.cpp:1484
 #, kde-format
 msgid "&Reload"
 msgstr "&Lataa uudelleen"
 
-#: dialogs/katedialogs.cpp:1483
+#: dialogs/katedialogs.cpp:1486
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr ""
 "Lataa tiedosto uudelleen levyltä. Tallentamattomat muutokset menetetään."
 
-#: dialogs/katedialogs.cpp:1487
+#: dialogs/katedialogs.cpp:1490
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "Sul&je tiedosto"
 
-#: dialogs/katedialogs.cpp:1489
+#: dialogs/katedialogs.cpp:1492
 #, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Sulkee tiedoston hyläten sen sisällön."
 
-#: dialogs/katedialogs.cpp:1493
+#: dialogs/katedialogs.cpp:1496
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "&Tallenna nimellä…"
 
-#: dialogs/katedialogs.cpp:1495
+#: dialogs/katedialogs.cpp:1498
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Sallii sinun valita sijainnin ja tallentaa tiedosto uudelleen."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1500 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1503 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Hylkää"
 
-#: dialogs/katedialogs.cpp:1501
+#: dialogs/katedialogs.cpp:1504
 #, kde-format
 msgid "Ignores the changes on disk without any action."
 msgstr "Hylkää levyllä olevat muutokset toimenpiteittä."
 
-#: dialogs/katedialogs.cpp:1570 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1573 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
@@ -1371,18 +1390,18 @@ msgstr ""
 "Komento diff epäonnistui. Tarkista, että olet asentanut ohjelman diff, ja se "
 "löytyy polun varrelta."
 
-#: dialogs/katedialogs.cpp:1572 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1575 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Virhe tiedostojen eroa (diff) luotaessa"
 
-#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Tiedostot ovat identtisiä."
 
-#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "Diff-tuloste"
@@ -4864,7 +4883,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Merkkien värit"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1535
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
 #, kde-format
 msgid "Bookmark"
 msgstr "Kirjanmerkki"
@@ -7993,12 +8012,12 @@ msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1210
 #, kde-format
 msgid "Available Commands"
 msgstr "Käytettävissä olevat komennot"
 
-#: view/kateviewhelpers.cpp:1212
+#: view/kateviewhelpers.cpp:1211
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8007,17 +8026,17 @@ msgstr ""
 "<p>Yksittäisestä komennosta saa lisätietoa komennolla <code>help &lt;"
 "komento&gt;</code></p>"
 
-#: view/kateviewhelpers.cpp:1219
+#: view/kateviewhelpers.cpp:1218
 #, kde-format
 msgid "No help for '%1'"
 msgstr "Ei ohjetta aiheeseen ”%1”"
 
-#: view/kateviewhelpers.cpp:1222
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Komentoa <b>%1</b> ei ole"
 
-#: view/kateviewhelpers.cpp:1228
+#: view/kateviewhelpers.cpp:1227
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8030,37 +8049,37 @@ msgstr ""
 "<code><b>help list</b></code><br />Saat lisätietoja yksittäisistä "
 "komennoista komennolla <code><b>help &lt;command&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1316 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Ei komentoa: ”%1”"
 
-#: view/kateviewhelpers.cpp:1319 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Virhe: Komennolle ”%1” ei sallita lukualuetta."
 
-#: view/kateviewhelpers.cpp:1329 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Onnistui: "
 
-#: view/kateviewhelpers.cpp:1343 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "Komento ”%1” epäonnistui."
 
-#: view/kateviewhelpers.cpp:2645 view/kateviewhelpers.cpp:2646
+#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Merkin tyyppi %1"
 
-#: view/kateviewhelpers.cpp:2669
+#: view/kateviewhelpers.cpp:2670
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Aseta oletustyyppi"
 
-#: view/kateviewhelpers.cpp:2814
+#: view/kateviewhelpers.cpp:2815
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Piilota merkintäpalkki"
