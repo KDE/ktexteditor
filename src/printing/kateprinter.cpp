@@ -153,6 +153,7 @@ bool KatePrinter::printPreview(KTextEditor::DocumentPrivate *doc, KTextEditor::V
     QObject::connect(&preview, &QPrintPreviewDialog::paintRequested, &preview, [doc, view](QPrinter *printer) {
         PrintPainter p(doc, view);
         p.setColorScheme(QStringLiteral("Printing"));
+        p.setUseBackground(true); // ensure it works in dark mode, no black on black, bug 528499
         p.paint(printer);
     });
     return preview.exec();
