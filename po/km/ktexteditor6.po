@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:56+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2012-06-13 09:26+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -137,7 +137,7 @@ msgstr "ការ​បំពេញ​ពាក្យ"
 
 #. i18n: ectx: Menu (spelling)
 #: data/katepart5ui.rc:145 spellcheck/spellingmenu.cpp:69
-#: spellcheck/spellingmenu.cpp:193
+#: spellcheck/spellingmenu.cpp:192
 #, kde-format
 msgid "Spelling"
 msgstr "អក្ខរាវិរុទ្ធ"
@@ -2154,7 +2154,7 @@ msgid "Show/hide word count in status bar"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowWordCount)
-#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:258
+#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:257
 #, fuzzy, kde-format
 #| msgid "Not word boundary"
 msgid "Show word count"
@@ -2167,7 +2167,7 @@ msgid "Show/hide line count in status bar"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
-#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:255
+#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
 #, fuzzy, kde-format
 #| msgid "Show &Line Numbers"
 msgid "Show line count"
@@ -2276,7 +2276,7 @@ msgid ""
 "indent lines."
 msgstr "ប្រសិន​បើ​បាន​បើក នោះ​កម្មវិធី​និពន្ធ​នឹង​បង្ហាញ​បន្ទាត់​បញ្ឈរ​ដើម្បី​ជួយ​កំណត់​អត្តសញ្ញាណ​បន្ទាត់​ចូល ។"
 
-#: document/katebuffer.cpp:135
+#: document/katebuffer.cpp:136
 #, fuzzy, kde-format
 #| msgid "New Filetype"
 msgctxt "short translation, user created new file"
@@ -3014,12 +3014,12 @@ msgstr "ពណ៌​បន្ទាត់​ដែល​ត្រូវ​ប្
 msgid "(Selection of) "
 msgstr "(ជម្រើស) "
 
-#: printing/printpainter.cpp:523
+#: printing/printpainter.cpp:517
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "ការ​សន្មត​ទូទៅ​នៃ​មុទ្ទវិទ្យា​សម្រាប់ %1"
 
-#: printing/printpainter.cpp:556
+#: printing/printpainter.cpp:550
 #, kde-format
 msgid "text"
 msgstr "អត្ថបទ"
@@ -3842,7 +3842,7 @@ msgstr "ការ​ស្វែងរក​ដោយ​ប្រកាន់​
 msgid "SearchHighLight"
 msgstr "ស្វែងរក​ផ្នែក​សំខាន់"
 
-#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
+#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
 #, fuzzy, kde-format
 #| msgid "Clear Dictionary Ranges"
 msgid "Clear history"
@@ -4405,7 +4405,7 @@ msgstr "មិន​អើពើ​ពាក្យ​"
 msgid "Add to Dictionary"
 msgstr "បន្ថែម​ទៅ​វចនានុក្រម"
 
-#: spellcheck/spellingmenu.cpp:170
+#: spellcheck/spellingmenu.cpp:169
 #, fuzzy, kde-format
 #| msgid "Spelling"
 msgid "Spelling '%1'"
@@ -5016,7 +5016,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "ពណ៌​ឧបករណ៍​សម្គាល់"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
 #, kde-format
 msgid "Bookmark"
 msgstr "ចំណាំ"
@@ -6199,18 +6199,18 @@ msgid "Filter"
 msgstr "ការ​ត្រង"
 
 #: utils/katevariableexpansionhelpers.cpp:188
-#: utils/katevariableexpansionhelpers.cpp:217
+#: utils/katevariableexpansionhelpers.cpp:218
 #, kde-format
 msgid "Please select a variable."
 msgstr ""
 
-#: utils/katevariableexpansionhelpers.cpp:206
+#: utils/katevariableexpansionhelpers.cpp:207
 #, fuzzy, kde-format
 #| msgid "Missing argument. Usage: %1 <value>"
 msgid "Current value: %1<value>"
 msgstr "បាត់​អាគុយម៉ង់ ។ ការ​ប្រើ ៖ %1 <value>"
 
-#: utils/katevariableexpansionhelpers.cpp:214
+#: utils/katevariableexpansionhelpers.cpp:215
 #, fuzzy, kde-format
 #| msgid "Current line:"
 msgid "Current value: %1"
@@ -6701,61 +6701,61 @@ msgstr ""
 msgid "Change dictionary"
 msgstr "ផ្លាស់ប្ដូរ​វចនានុក្រម..."
 
-#: view/katestatusbar.cpp:161 view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:160 view/katestatusbar.cpp:488
 #, fuzzy, kde-format
 #| msgid "Tab wi&dth:"
 msgid "Tab Width"
 msgstr "ទទឹង​ថេប ៖"
 
-#: view/katestatusbar.cpp:169 view/katestatusbar.cpp:504
+#: view/katestatusbar.cpp:168 view/katestatusbar.cpp:503
 #, fuzzy, kde-format
 #| msgid "&Indentation width:"
 msgid "Indentation Width"
 msgstr "ទំហំ​នៃ​ការ​ចូល​បន្ទាត់ ៖"
 
-#: view/katestatusbar.cpp:177
+#: view/katestatusbar.cpp:176
 #, fuzzy, kde-format
 #| msgid "&Indentation Mode:"
 msgid "Indentation Mode"
 msgstr "ការ​ចូល​បន្ទាត់ ៖"
 
-#: view/katestatusbar.cpp:179
+#: view/katestatusbar.cpp:178
 #, fuzzy, kde-format
 #| msgid "Tabulators &and Spaces"
 msgid "Tabulators && Spaces"
 msgstr "ថេប និង​ចន្លោះ"
 
-#: view/katestatusbar.cpp:182
+#: view/katestatusbar.cpp:181
 #, fuzzy, kde-format
 #| msgid "&Tabulators"
 msgid "Tabulators"
 msgstr "ថេប"
 
-#: view/katestatusbar.cpp:185
+#: view/katestatusbar.cpp:184
 #, fuzzy, kde-format
 #| msgid "&Spaces"
 msgid "Spaces"
 msgstr "ចន្លោះ"
 
-#: view/katestatusbar.cpp:197
+#: view/katestatusbar.cpp:196
 #, fuzzy, kde-format
 #| msgid "E&ncoding"
 msgid "Encoding"
 msgstr "ការ​អ៊ិនកូដ"
 
-#: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
+#: view/katestatusbar.cpp:199 view/katestatusbar.cpp:200
 #, fuzzy, kde-format
 #| msgid "End of line"
 msgid "End of line type"
 msgstr "ចុង​បន្ទាត់"
 
-#: view/katestatusbar.cpp:207
+#: view/katestatusbar.cpp:206
 #, fuzzy, kde-format
 #| msgid "&Mode"
 msgid "Mode"
 msgstr "របៀប"
 
-#: view/katestatusbar.cpp:209 view/kateview.cpp:703
+#: view/katestatusbar.cpp:208 view/kateview.cpp:703
 #, kde-format
 msgid ""
 "Here you can choose which mode should be used for the current document. This "
@@ -6764,65 +6764,65 @@ msgstr ""
 "ទីនេះ អ្នក​អាច​ជ្រើស​របៀប​ដែល​គួរ​ប្រើ​សម្រាប់​ឯកសារ​បច្ចុប្បន្ន ។ វា​នឹង​ប៉ះពាល់​ដល់​ការ​បន្លិច និង​​ការ​បត់​បាន​"
 "ប្រើ ។"
 
-#: view/katestatusbar.cpp:216
+#: view/katestatusbar.cpp:215
 #, fuzzy, kde-format
 #| msgctxt "short translation please"
 #| msgid "Set the syntax highlighting."
 msgid "Syntax highlighting"
 msgstr "កំណត់​ការ​រំលេច​​វាក្យសម្ពន្ធ ។"
 
-#: view/katestatusbar.cpp:261
+#: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
 msgstr ""
 
-#: view/katestatusbar.cpp:308
+#: view/katestatusbar.cpp:307
 #, kde-format
 msgid "[BLOCK] %1"
 msgstr ""
 
-#: view/katestatusbar.cpp:324
+#: view/katestatusbar.cpp:323
 #, kde-format
 msgid "%1/%2:%3"
 msgstr ""
 
-#: view/katestatusbar.cpp:326
+#: view/katestatusbar.cpp:325
 #, kde-format
 msgid "%1:%2"
 msgstr ""
 
-#: view/katestatusbar.cpp:330
+#: view/katestatusbar.cpp:329
 #, kde-format
 msgid "Line %1 of %2, Column %3"
 msgstr ""
 
-#: view/katestatusbar.cpp:332
+#: view/katestatusbar.cpp:331
 #, kde-format
 msgid "Line %1, Column %2"
 msgstr ""
 
-#: view/katestatusbar.cpp:406
+#: view/katestatusbar.cpp:405
 #, kde-format
 msgid "Soft Tabs: %1"
 msgstr ""
 
-#: view/katestatusbar.cpp:407
+#: view/katestatusbar.cpp:406
 #, kde-format
 msgid "Soft Tabs: %1 (%2)"
 msgstr ""
 
-#: view/katestatusbar.cpp:408
+#: view/katestatusbar.cpp:407
 #, fuzzy, kde-format
 #| msgid "Snippet: %1"
 msgid "Tab Size: %1"
 msgstr "Snippet: %1"
 
-#: view/katestatusbar.cpp:409
+#: view/katestatusbar.cpp:408
 #, kde-format
 msgid "Indent/Tab: %1/%2"
 msgstr ""
 
-#: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
+#: view/katestatusbar.cpp:448 view/katestatusbar.cpp:474
 #, fuzzy, kde-format
 #| msgctxt "Language Section"
 #| msgid "Other"
@@ -6830,7 +6830,7 @@ msgctxt "@item:inmenu"
 msgid "Other…"
 msgstr "ផ្សេងៗ"
 
-#: view/katestatusbar.cpp:477
+#: view/katestatusbar.cpp:476
 #, fuzzy, kde-format
 #| msgctxt "Language Section"
 #| msgid "Other"
@@ -6838,17 +6838,17 @@ msgid "Other (%1)"
 msgid_plural "Other (%1)"
 msgstr[0] "ផ្សេងៗ"
 
-#: view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:488
 #, kde-format
 msgid "Please specify the wanted tab width:"
 msgstr ""
 
-#: view/katestatusbar.cpp:505
+#: view/katestatusbar.cpp:504
 #, kde-format
 msgid "Please specify the wanted indentation width:"
 msgstr ""
 
-#: view/katestatusbar.cpp:568
+#: view/katestatusbar.cpp:567
 #, kde-format
 msgctxt ""
 "%1 and %3 are the selected words/chars count, %2 and %4 are the total words/"
@@ -6856,13 +6856,13 @@ msgctxt ""
 msgid "Words %1/%2, Chars %3/%4"
 msgstr ""
 
-#: view/katestatusbar.cpp:574
+#: view/katestatusbar.cpp:573
 #, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
 msgstr ""
 
-#: view/katestatusbar.cpp:589
+#: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
 msgstr ""
@@ -8189,7 +8189,7 @@ msgid "Export File as HTML"
 msgstr ""
 
 #: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1013
+#: view/kateviewhelpers.cpp:1007
 #, fuzzy, kde-format
 #| msgctxt "from line - to line"
 #| msgid "<center>%1<br>&mdash;<br/>%2</center>"
@@ -8197,12 +8197,12 @@ msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br>&mdash;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1210
+#: view/kateviewhelpers.cpp:1204
 #, kde-format
 msgid "Available Commands"
 msgstr "ពាក្យ​បញ្ជា​ដែល​អាច​ប្រើ​បាន"
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1205
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8210,17 +8210,17 @@ msgid ""
 msgstr ""
 "<p>សម្រាប់​ជំនួយ​អំពី​ពាក្យ​បញ្ជា​នីមួយៗ សូម​ធ្វើ <code>'help &lt;command&gt;'</code></p>"
 
-#: view/kateviewhelpers.cpp:1218
+#: view/kateviewhelpers.cpp:1212
 #, kde-format
 msgid "No help for '%1'"
 msgstr "គ្មាន​ជំនួយ​សម្រាប់ '%1' ឡើយ"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1215
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "គ្មាន​ពាក្យ​បញ្ជា <b>%1</b> ​បែប​នេះទេ"
 
-#: view/kateviewhelpers.cpp:1227
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8233,37 +8233,37 @@ msgstr ""
 "<code><b>help list</b></code><br />ចំពោះ​ជំនួយ​អំពី​ពាក្យ​បញ្ជី​នីមួយៗ សូម​បញ្ចូល <code><b>help "
 "&lt;ពាក្យ​បញ្ជា&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "គ្មាន​ពាក្យ​បញ្ជា​បែប​នេះទេ ៖ \"%1\""
 
-#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "កំហុស ៖ គ្មាន​ជួរ​បាន​អនុញ្ញាត​សម្រាប់​ពាក្យ​បញ្ជា \"%1\" ។"
 
-#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "ជោគជ័យ ៖ "
 
-#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "ពាក្យ​បញ្ជា \"%1\" បាន​បរាជ័យ ។"
 
-#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
+#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
 #, kde-format
 msgid "Mark Type %1"
 msgstr "សម្គាល់​ប្រភេទ %1"
 
-#: view/kateviewhelpers.cpp:2670
+#: view/kateviewhelpers.cpp:2664
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "កំណត់​ប្រភេទ​សម្គាល់​លំនាំដើម"
 
-#: view/kateviewhelpers.cpp:2815
+#: view/kateviewhelpers.cpp:2809
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "បិទ​របារ​ចំណារ"

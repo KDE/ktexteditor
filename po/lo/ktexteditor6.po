@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:56+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2025-12-08 12:25+0700\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
@@ -134,7 +134,7 @@ msgstr "ການເຕີມຄຳ"
 
 #. i18n: ectx: Menu (spelling)
 #: data/katepart5ui.rc:145 spellcheck/spellingmenu.cpp:69
-#: spellcheck/spellingmenu.cpp:193
+#: spellcheck/spellingmenu.cpp:192
 #, kde-format
 msgid "Spelling"
 msgstr "ການສະກົດຄຳ"
@@ -2013,7 +2013,7 @@ msgid "Show/hide word count in status bar"
 msgstr "ສະແດງ/ເຊື່ອງ ຈຳນວນຄຳໃນແຖບສະຖານະ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowWordCount)
-#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:258
+#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:257
 #, kde-format
 msgid "Show word count"
 msgstr "ສະແດງຈຳນວນຄຳ"
@@ -2025,7 +2025,7 @@ msgid "Show/hide line count in status bar"
 msgstr "ສະແດງ/ເຊື່ອງ ຈຳນວນແຖວໃນແຖບສະຖານະ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
-#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:255
+#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
 #, kde-format
 msgid "Show line count"
 msgstr "ສະແດງຈຳນວນແຖວ"
@@ -2131,7 +2131,7 @@ msgid ""
 "indent lines."
 msgstr "ຖ້າເປີດໃຊ້ງານ, ຕົວແກ້ໄຂຈະສະແດງເສັ້ນຕັ້ງເພື່ອຊ່ວຍລະບຸແຖວຫຍໍ້ໜ້າ."
 
-#: document/katebuffer.cpp:135
+#: document/katebuffer.cpp:136
 #, kde-format
 msgctxt "short translation, user created new file"
 msgid "New file"
@@ -2822,12 +2822,12 @@ msgstr "ສີເສັ້ນທີ່ຈະໃຊ້ສຳລັບກ່ອງ
 msgid "(Selection of) "
 msgstr "(ການເລືອກຂອງ) "
 
-#: printing/printpainter.cpp:523
+#: printing/printpainter.cpp:517
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "ຂໍ້ຕົກລົງທາງການພິມສຳລັບ %1"
 
-#: printing/printpainter.cpp:556
+#: printing/printpainter.cpp:550
 #, kde-format
 msgid "text"
 msgstr "ຂໍ້ຄວາມ"
@@ -3572,7 +3572,7 @@ msgstr "ສືບຕໍ່ຄົ້ນຫາບໍ່?"
 msgid "SearchHighLight"
 msgstr "ການເນັ້ນສີການຄົ້ນຫາ"
 
-#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
+#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
 #, fuzzy, kde-format
 #| msgid "Clear Dictionary Ranges"
 msgid "Clear history"
@@ -4155,7 +4155,7 @@ msgstr "ຂ້າມຄຳສັບ"
 msgid "Add to Dictionary"
 msgstr "ເພີ່ມເຂົ້າວັດຈະນານຸກົມ"
 
-#: spellcheck/spellingmenu.cpp:170
+#: spellcheck/spellingmenu.cpp:169
 #, kde-format
 msgid "Spelling '%1'"
 msgstr "ການສະກົດຄຳ '%1'"
@@ -4729,7 +4729,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "ສີເຄື່ອງໝາຍ"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
 #, kde-format
 msgid "Bookmark"
 msgstr "ຂັ້ນໜ້າ"
@@ -5884,17 +5884,17 @@ msgid "Filter"
 msgstr "ຕົວຕອງ"
 
 #: utils/katevariableexpansionhelpers.cpp:188
-#: utils/katevariableexpansionhelpers.cpp:217
+#: utils/katevariableexpansionhelpers.cpp:218
 #, kde-format
 msgid "Please select a variable."
 msgstr "ກະລຸນາເລືອກຕົວປ່ຽນ."
 
-#: utils/katevariableexpansionhelpers.cpp:206
+#: utils/katevariableexpansionhelpers.cpp:207
 #, kde-format
 msgid "Current value: %1<value>"
 msgstr "ຄ່າປັດຈຸບັນ: %1<value>"
 
-#: utils/katevariableexpansionhelpers.cpp:214
+#: utils/katevariableexpansionhelpers.cpp:215
 #, kde-format
 msgid "Current value: %1"
 msgstr "ຄ່າປັດຈຸບັນ: %1"
@@ -6359,52 +6359,52 @@ msgstr "ຕົວຊີ້ບອກໂໝດແຊກ ແລະ ໂໝດປ້�
 msgid "Change dictionary"
 msgstr "ປ່ຽນວັດຈະນານຸກົມ"
 
-#: view/katestatusbar.cpp:161 view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:160 view/katestatusbar.cpp:488
 #, kde-format
 msgid "Tab Width"
 msgstr "ຄວາມກວ້າງແຖບ (Tab)"
 
-#: view/katestatusbar.cpp:169 view/katestatusbar.cpp:504
+#: view/katestatusbar.cpp:168 view/katestatusbar.cpp:503
 #, kde-format
 msgid "Indentation Width"
 msgstr "ຄວາມກວ້າງການຫຍໍ້ໜ້າ"
 
-#: view/katestatusbar.cpp:177
+#: view/katestatusbar.cpp:176
 #, kde-format
 msgid "Indentation Mode"
 msgstr "ໂໝດການຫຍໍ້ໜ້າ"
 
-#: view/katestatusbar.cpp:179
+#: view/katestatusbar.cpp:178
 #, kde-format
 msgid "Tabulators && Spaces"
 msgstr "ແຖບ (Tab) && ຍະຫວ່າງ"
 
-#: view/katestatusbar.cpp:182
+#: view/katestatusbar.cpp:181
 #, kde-format
 msgid "Tabulators"
 msgstr "ແຖບ (Tab)"
 
-#: view/katestatusbar.cpp:185
+#: view/katestatusbar.cpp:184
 #, kde-format
 msgid "Spaces"
 msgstr "ຍະຫວ່າງ"
 
-#: view/katestatusbar.cpp:197
+#: view/katestatusbar.cpp:196
 #, kde-format
 msgid "Encoding"
 msgstr "ການເຂົ້າລະຫັດ"
 
-#: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
+#: view/katestatusbar.cpp:199 view/katestatusbar.cpp:200
 #, kde-format
 msgid "End of line type"
 msgstr "ປະເພດທ້າຍແຖວ"
 
-#: view/katestatusbar.cpp:207
+#: view/katestatusbar.cpp:206
 #, kde-format
 msgid "Mode"
 msgstr "ໂໝດ"
 
-#: view/katestatusbar.cpp:209 view/kateview.cpp:703
+#: view/katestatusbar.cpp:208 view/kateview.cpp:703
 #, kde-format
 msgid ""
 "Here you can choose which mode should be used for the current document. This "
@@ -6413,84 +6413,84 @@ msgstr ""
 "ຢູ່ນີ້ທ່ານສາມາດເລືອກໂໝດທີ່ຈະໃຊ້ສຳລັບເອກະສານປັດຈຸບັນ. ສິ່ງນີ້ຈະມີຜົນຕໍ່ການເນັ້ນສີ ແລະ ການຫຍໍ້ທີ່ຈະໃຊ້, "
 "ເປັນຕົ້ນ."
 
-#: view/katestatusbar.cpp:216
+#: view/katestatusbar.cpp:215
 #, kde-format
 msgid "Syntax highlighting"
 msgstr "ການເນັ້ນສີໄວຍາກອນ"
 
-#: view/katestatusbar.cpp:261
+#: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
 msgstr "ໂໝດຫຍໍ້ ແຖວ/ຖັນ"
 
-#: view/katestatusbar.cpp:308
+#: view/katestatusbar.cpp:307
 #, kde-format
 msgid "[BLOCK] %1"
 msgstr "[BLOCK] %1"
 
-#: view/katestatusbar.cpp:324
+#: view/katestatusbar.cpp:323
 #, kde-format
 msgid "%1/%2:%3"
 msgstr "%1/%2:%3"
 
-#: view/katestatusbar.cpp:326
+#: view/katestatusbar.cpp:325
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: view/katestatusbar.cpp:330
+#: view/katestatusbar.cpp:329
 #, kde-format
 msgid "Line %1 of %2, Column %3"
 msgstr "ແຖວ %1 ຈາກ %2, ຖັນ %3"
 
-#: view/katestatusbar.cpp:332
+#: view/katestatusbar.cpp:331
 #, kde-format
 msgid "Line %1, Column %2"
 msgstr "ແຖວ %1, ຖັນ %2"
 
-#: view/katestatusbar.cpp:406
+#: view/katestatusbar.cpp:405
 #, kde-format
 msgid "Soft Tabs: %1"
 msgstr "Soft Tabs: %1"
 
-#: view/katestatusbar.cpp:407
+#: view/katestatusbar.cpp:406
 #, kde-format
 msgid "Soft Tabs: %1 (%2)"
 msgstr "Soft Tabs: %1 (%2)"
 
-#: view/katestatusbar.cpp:408
+#: view/katestatusbar.cpp:407
 #, kde-format
 msgid "Tab Size: %1"
 msgstr "ຂະໜາດແຖບ: %1"
 
-#: view/katestatusbar.cpp:409
+#: view/katestatusbar.cpp:408
 #, kde-format
 msgid "Indent/Tab: %1/%2"
 msgstr "ຫຍໍ້ໜ້າ/ແຖບ: %1/%2"
 
-#: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
+#: view/katestatusbar.cpp:448 view/katestatusbar.cpp:474
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other…"
 msgstr "ອື່ນໆ…"
 
-#: view/katestatusbar.cpp:477
+#: view/katestatusbar.cpp:476
 #, kde-format
 msgid "Other (%1)"
 msgid_plural "Other (%1)"
 msgstr[0] "ອື່ນໆ (%1)"
 
-#: view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:488
 #, kde-format
 msgid "Please specify the wanted tab width:"
 msgstr "ກະລຸນາລະບຸຄວາມກວ້າງແຖບທີ່ຕ້ອງການ:"
 
-#: view/katestatusbar.cpp:505
+#: view/katestatusbar.cpp:504
 #, kde-format
 msgid "Please specify the wanted indentation width:"
 msgstr "ກະລຸນາລະບຸຄວາມກວ້າງການຫຍໍ້ໜ້າທີ່ຕ້ອງການ:"
 
-#: view/katestatusbar.cpp:568
+#: view/katestatusbar.cpp:567
 #, kde-format
 msgctxt ""
 "%1 and %3 are the selected words/chars count, %2 and %4 are the total words/"
@@ -6498,13 +6498,13 @@ msgctxt ""
 msgid "Words %1/%2, Chars %3/%4"
 msgstr "ຄຳ %1/%2, ອັກສອນ %3/%4"
 
-#: view/katestatusbar.cpp:574
+#: view/katestatusbar.cpp:573
 #, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
 msgstr "ຄຳ %1, ອັກສອນ %2"
 
-#: view/katestatusbar.cpp:589
+#: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
 msgstr "ຊູມ: %1%"
@@ -7764,18 +7764,18 @@ msgid "Export File as HTML"
 msgstr "ສົ່ງອອກໄຟລ໌ເປັນ HTML"
 
 #: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1013
+#: view/kateviewhelpers.cpp:1007
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1210
+#: view/kateviewhelpers.cpp:1204
 #, kde-format
 msgid "Available Commands"
 msgstr "ຄຳສັ່ງທີ່ມີຢູ່"
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1205
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -7783,17 +7783,17 @@ msgid ""
 msgstr ""
 "<p>ສຳລັບການຊ່ວຍເຫຼືອກ່ຽວກັບຄຳສັ່ງແຕ່ລະອັນ, ໃຫ້ພິມ <code>'help &lt;command&gt;'</code></p>"
 
-#: view/kateviewhelpers.cpp:1218
+#: view/kateviewhelpers.cpp:1212
 #, kde-format
 msgid "No help for '%1'"
 msgstr "ບໍ່ມີການຊ່ວຍເຫຼືອສຳລັບ '%1'"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1215
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "ບໍ່ມີຄຳສັ່ງ <b>%1</b>"
 
-#: view/kateviewhelpers.cpp:1227
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -7806,37 +7806,37 @@ msgstr ""
 "b></code><br />ສຳລັບການຊ່ວຍເຫຼືອກ່ຽວກັບຄຳສັ່ງແຕ່ລະອັນ, ໃຫ້ພິມ <code><b>help &lt;"
 "command&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "ບໍ່ມີຄຳສັ່ງ: \"%1\""
 
-#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "ຂໍ້ຜິດພາດ: ບໍ່ອະນຸຍາດໃຫ້ໃຊ້ range ສຳລັບຄຳສັ່ງ \"%1\"."
 
-#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "ສຳເລັດ: "
 
-#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "ຄຳສັ່ງ \"%1\" ລົ້ມເຫຼວ."
 
-#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
+#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
 #, kde-format
 msgid "Mark Type %1"
 msgstr "ປະເພດເຄື່ອງໝາຍ %1"
 
-#: view/kateviewhelpers.cpp:2670
+#: view/kateviewhelpers.cpp:2664
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "ຕັ້ງຄ່າປະເພດເຄື່ອງໝາຍເລີ່ມຕົ້ນ"
 
-#: view/kateviewhelpers.cpp:2815
+#: view/kateviewhelpers.cpp:2809
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "ປິດໃຊ້ງານແຖບຄຳອະທິບາຍປະກອບ"

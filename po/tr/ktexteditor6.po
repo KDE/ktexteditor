@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:56+0000\n"
-"PO-Revision-Date: 2026-12-15 20:07+0300\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
+"PO-Revision-Date: 2026-12-19 17:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -141,7 +141,7 @@ msgstr "Sözcük Tamamlama"
 
 #. i18n: ectx: Menu (spelling)
 #: data/katepart5ui.rc:145 spellcheck/spellingmenu.cpp:69
-#: spellcheck/spellingmenu.cpp:193
+#: spellcheck/spellingmenu.cpp:192
 #, kde-format
 msgid "Spelling"
 msgstr "Yazım Denetimi"
@@ -414,22 +414,21 @@ msgstr "Yer imleri menüsünü sırala:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:335
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Girintileme Eylemleri"
+msgstr "Ek açıklama etkinleştirme:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:343
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "Tek tık"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:348
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "Çift tık"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
@@ -2101,7 +2100,7 @@ msgid "Show/hide word count in status bar"
 msgstr "Sözcük sayısını durum çubuğunda göster/gizle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowWordCount)
-#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:258
+#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:257
 #, kde-format
 msgid "Show word count"
 msgstr "Sözcük sayısını göster"
@@ -2113,7 +2112,7 @@ msgid "Show/hide line count in status bar"
 msgstr "Sözcük sayısını durum çubuğunda göster/gizle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
-#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:255
+#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
 #, kde-format
 msgid "Show line count"
 msgstr "Satır sayısını göster"
@@ -2224,7 +2223,7 @@ msgstr ""
 "Bu etkinleştirilirse düzenleyici, girintili çizgileri tanımlamaya yardımcı "
 "olmak için dikey çizgiler görüntüleyecektir."
 
-#: document/katebuffer.cpp:135
+#: document/katebuffer.cpp:136
 #, kde-format
 msgctxt "short translation, user created new file"
 msgid "New file"
@@ -2938,12 +2937,12 @@ msgstr "Kutular için kullanılacak çizgi rengi"
 msgid "(Selection of) "
 msgstr "(Seçim) "
 
-#: printing/printpainter.cpp:523
+#: printing/printpainter.cpp:517
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "%1 için Baskı Düzeni Kuralları"
 
-#: printing/printpainter.cpp:556
+#: printing/printpainter.cpp:550
 #, kde-format
 msgid "text"
 msgstr "metin"
@@ -3705,7 +3704,7 @@ msgstr "Arama sürdürülsün mü?"
 msgid "SearchHighLight"
 msgstr "Arama Vurgulaması"
 
-#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
+#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
 #, kde-format
 msgid "Clear history"
 msgstr "Geçmişi temizle"
@@ -4298,7 +4297,7 @@ msgstr "Sözcüğü Yok Say"
 msgid "Add to Dictionary"
 msgstr "Sözlüğe Ekle"
 
-#: spellcheck/spellingmenu.cpp:170
+#: spellcheck/spellingmenu.cpp:169
 #, kde-format
 msgid "Spelling '%1'"
 msgstr "Yazım “%1”"
@@ -4891,7 +4890,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "İmleyici Renkleri"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
 #, kde-format
 msgid "Bookmark"
 msgstr "Yer İmi"
@@ -6082,17 +6081,17 @@ msgid "Filter"
 msgstr "Süzgeç"
 
 #: utils/katevariableexpansionhelpers.cpp:188
-#: utils/katevariableexpansionhelpers.cpp:217
+#: utils/katevariableexpansionhelpers.cpp:218
 #, kde-format
 msgid "Please select a variable."
 msgstr "Lütfen bir değişken seçin."
 
-#: utils/katevariableexpansionhelpers.cpp:206
+#: utils/katevariableexpansionhelpers.cpp:207
 #, kde-format
 msgid "Current value: %1<value>"
 msgstr "Geçerle değer: %1 <value>"
 
-#: utils/katevariableexpansionhelpers.cpp:214
+#: utils/katevariableexpansionhelpers.cpp:215
 #, kde-format
 msgid "Current value: %1"
 msgstr "Geçerli satır: %1"
@@ -6561,52 +6560,52 @@ msgstr ""
 msgid "Change dictionary"
 msgstr "Sözlüğü değiştir"
 
-#: view/katestatusbar.cpp:161 view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:160 view/katestatusbar.cpp:488
 #, kde-format
 msgid "Tab Width"
 msgstr "Sekme Genişliği"
 
-#: view/katestatusbar.cpp:169 view/katestatusbar.cpp:504
+#: view/katestatusbar.cpp:168 view/katestatusbar.cpp:503
 #, kde-format
 msgid "Indentation Width"
 msgstr "Girintileme Genişliği"
 
-#: view/katestatusbar.cpp:177
+#: view/katestatusbar.cpp:176
 #, kde-format
 msgid "Indentation Mode"
 msgstr "Girintileme Kipi"
 
-#: view/katestatusbar.cpp:179
+#: view/katestatusbar.cpp:178
 #, kde-format
 msgid "Tabulators && Spaces"
 msgstr "Sekmeler ve Boşluklar"
 
-#: view/katestatusbar.cpp:182
+#: view/katestatusbar.cpp:181
 #, kde-format
 msgid "Tabulators"
 msgstr "Sekmeler"
 
-#: view/katestatusbar.cpp:185
+#: view/katestatusbar.cpp:184
 #, kde-format
 msgid "Spaces"
 msgstr "Boşluklar"
 
-#: view/katestatusbar.cpp:197
+#: view/katestatusbar.cpp:196
 #, kde-format
 msgid "Encoding"
 msgstr "Kodlama"
 
-#: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
+#: view/katestatusbar.cpp:199 view/katestatusbar.cpp:200
 #, kde-format
 msgid "End of line type"
 msgstr "Satır sonu türü"
 
-#: view/katestatusbar.cpp:207
+#: view/katestatusbar.cpp:206
 #, kde-format
 msgid "Mode"
 msgstr "Kip"
 
-#: view/katestatusbar.cpp:209 view/kateview.cpp:703
+#: view/katestatusbar.cpp:208 view/kateview.cpp:703
 #, kde-format
 msgid ""
 "Here you can choose which mode should be used for the current document. This "
@@ -6616,85 +6615,85 @@ msgstr ""
 "seçim, vurgulama ve metin bloklarını katlama/vurgulama gibi özellikleri "
 "etkileyecektir."
 
-#: view/katestatusbar.cpp:216
+#: view/katestatusbar.cpp:215
 #, kde-format
 msgid "Syntax highlighting"
 msgstr "Söz dizimi vurgulaması"
 
-#: view/katestatusbar.cpp:261
+#: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
 msgstr "Satır/Sütun sıkışık kip"
 
-#: view/katestatusbar.cpp:308
+#: view/katestatusbar.cpp:307
 #, kde-format
 msgid "[BLOCK] %1"
 msgstr "[BLOK] %1"
 
-#: view/katestatusbar.cpp:324
+#: view/katestatusbar.cpp:323
 #, kde-format
 msgid "%1/%2:%3"
 msgstr "%1/%2:%3"
 
-#: view/katestatusbar.cpp:326
+#: view/katestatusbar.cpp:325
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: view/katestatusbar.cpp:330
+#: view/katestatusbar.cpp:329
 #, kde-format
 msgid "Line %1 of %2, Column %3"
 msgstr "%1/%2. satır, %3. sütun"
 
-#: view/katestatusbar.cpp:332
+#: view/katestatusbar.cpp:331
 #, kde-format
 msgid "Line %1, Column %2"
 msgstr "%1. satır, %2. sütun"
 
-#: view/katestatusbar.cpp:406
+#: view/katestatusbar.cpp:405
 #, kde-format
 msgid "Soft Tabs: %1"
 msgstr "Sekmeler: %1"
 
-#: view/katestatusbar.cpp:407
+#: view/katestatusbar.cpp:406
 #, kde-format
 msgid "Soft Tabs: %1 (%2)"
 msgstr "Sekmeler: %1 (%2)"
 
-#: view/katestatusbar.cpp:408
+#: view/katestatusbar.cpp:407
 #, kde-format
 msgid "Tab Size: %1"
 msgstr "Sekme boyutu: %1"
 
-#: view/katestatusbar.cpp:409
+#: view/katestatusbar.cpp:408
 #, kde-format
 msgid "Indent/Tab: %1/%2"
 msgstr "Girinti/Sekme: %1/%2"
 
-#: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
+#: view/katestatusbar.cpp:448 view/katestatusbar.cpp:474
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other…"
 msgstr "Diğer…"
 
-#: view/katestatusbar.cpp:477
+#: view/katestatusbar.cpp:476
 #, kde-format
 msgid "Other (%1)"
 msgid_plural "Other (%1)"
 msgstr[0] "Diğer ( %1 )"
 msgstr[1] "Diğer ( %1 )"
 
-#: view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:488
 #, kde-format
 msgid "Please specify the wanted tab width:"
 msgstr "Lütfen istediğiniz sekme genişliğini girin:"
 
-#: view/katestatusbar.cpp:505
+#: view/katestatusbar.cpp:504
 #, kde-format
 msgid "Please specify the wanted indentation width:"
 msgstr "Lütfen istediğiniz girinti genişliğini girin:"
 
-#: view/katestatusbar.cpp:568
+#: view/katestatusbar.cpp:567
 #, kde-format
 msgctxt ""
 "%1 and %3 are the selected words/chars count, %2 and %4 are the total words/"
@@ -6702,13 +6701,13 @@ msgctxt ""
 msgid "Words %1/%2, Chars %3/%4"
 msgstr "%1/%2 sözcük, %3/%4 karakter"
 
-#: view/katestatusbar.cpp:574
+#: view/katestatusbar.cpp:573
 #, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
 msgstr "%1 sözcük, %2 karakter"
 
-#: view/katestatusbar.cpp:589
+#: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
 msgstr "Yakınlaştırma: %​%1"
@@ -8021,18 +8020,18 @@ msgid "Export File as HTML"
 msgstr "Dosyayı HTML Olarak Dışa Aktar"
 
 #: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1013
+#: view/kateviewhelpers.cpp:1007
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1210
+#: view/kateviewhelpers.cpp:1204
 #, kde-format
 msgid "Available Commands"
 msgstr "Uygun komutlar"
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1205
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8041,17 +8040,17 @@ msgstr ""
 "<p>Kişiye özel komutlar hakkında yardım için: “<code>help &lt;command&gt;</"
 "code>”</p>"
 
-#: view/kateviewhelpers.cpp:1218
+#: view/kateviewhelpers.cpp:1212
 #, kde-format
 msgid "No help for '%1'"
 msgstr "“%1” için yardım yok"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1215
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "<b>%1</b> adlı bir komut yok"
 
-#: view/kateviewhelpers.cpp:1227
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8064,37 +8063,37 @@ msgstr ""
 "<code><b>help list</b>girin</code><br />Kişiye özel komutlar hakkında yardım "
 "için: <code><b>help &lt;komut&gt;</b> girin</code></p>"
 
-#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Bu adda bir komut yok: “%1”"
 
-#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Hata: “%1” komutu için bir erime izin verilmiyor."
 
-#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Başarılı: "
 
-#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "“%1” komutu başarısız oldu"
 
-#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
+#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
 #, kde-format
 msgid "Mark Type %1"
 msgstr "%1 İm Türü"
 
-#: view/kateviewhelpers.cpp:2670
+#: view/kateviewhelpers.cpp:2664
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Varsayılan İm Türünü Ayarla"
 
-#: view/kateviewhelpers.cpp:2815
+#: view/kateviewhelpers.cpp:2809
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Ek Açıklama Çubuğunu Devre Dışı Bırak"

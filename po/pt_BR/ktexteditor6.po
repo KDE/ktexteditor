@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:56+0000\n"
-"PO-Revision-Date: 2026-12-14 14:39-0300\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
+"PO-Revision-Date: 2026-12-19 07:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -144,7 +144,7 @@ msgstr "Complementação de palavra"
 
 #. i18n: ectx: Menu (spelling)
 #: data/katepart5ui.rc:145 spellcheck/spellingmenu.cpp:69
-#: spellcheck/spellingmenu.cpp:193
+#: spellcheck/spellingmenu.cpp:192
 #, kde-format
 msgid "Spelling"
 msgstr "Ortografia"
@@ -420,22 +420,21 @@ msgstr "Ordenar menu de favoritos:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:335
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Ações de recuo"
+msgstr "Ativação de anotações:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:343
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "Clique simples"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:348
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "Clique duplo"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
@@ -2134,7 +2133,7 @@ msgid "Show/hide word count in status bar"
 msgstr "Mostra/oculta a quantidade de palavras na barra de status"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowWordCount)
-#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:258
+#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:257
 #, kde-format
 msgid "Show word count"
 msgstr "Mostrar quantidade de palavras"
@@ -2146,7 +2145,7 @@ msgid "Show/hide line count in status bar"
 msgstr "Mostra/oculta o número de linhas na barra de status"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
-#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:255
+#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
 #, kde-format
 msgid "Show line count"
 msgstr "Mostrar número de linhas"
@@ -2258,7 +2257,7 @@ msgstr ""
 "Se isto estiver habilitado, o editor exibirá linhas verticais para ajudar a "
 "identificar as linhas de recuo."
 
-#: document/katebuffer.cpp:135
+#: document/katebuffer.cpp:136
 #, kde-format
 msgctxt "short translation, user created new file"
 msgid "New file"
@@ -2974,12 +2973,12 @@ msgstr "A cor da linha a ser usada para as caixas"
 msgid "(Selection of) "
 msgstr "(Seleção de) "
 
-#: printing/printpainter.cpp:523
+#: printing/printpainter.cpp:517
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr "Convenções tipográficas para %1"
 
-#: printing/printpainter.cpp:556
+#: printing/printpainter.cpp:550
 #, kde-format
 msgid "text"
 msgstr "texto"
@@ -3753,7 +3752,7 @@ msgstr "Continuar a pesquisa?"
 msgid "SearchHighLight"
 msgstr "Realce da pesquisa"
 
-#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
+#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
 #, kde-format
 msgid "Clear history"
 msgstr "Limpar histórico"
@@ -4347,7 +4346,7 @@ msgstr "Ignorar palavra"
 msgid "Add to Dictionary"
 msgstr "Adicionar ao dicionário"
 
-#: spellcheck/spellingmenu.cpp:170
+#: spellcheck/spellingmenu.cpp:169
 #, kde-format
 msgid "Spelling '%1'"
 msgstr "Ortografia '%1'"
@@ -4949,7 +4948,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Cores dos marcadores"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
 #, kde-format
 msgid "Bookmark"
 msgstr "Favoritos"
@@ -6150,17 +6149,17 @@ msgid "Filter"
 msgstr "Filtro"
 
 #: utils/katevariableexpansionhelpers.cpp:188
-#: utils/katevariableexpansionhelpers.cpp:217
+#: utils/katevariableexpansionhelpers.cpp:218
 #, kde-format
 msgid "Please select a variable."
 msgstr "Selecione uma variável."
 
-#: utils/katevariableexpansionhelpers.cpp:206
+#: utils/katevariableexpansionhelpers.cpp:207
 #, kde-format
 msgid "Current value: %1<value>"
 msgstr "Valor atual: %1<valor>"
 
-#: utils/katevariableexpansionhelpers.cpp:214
+#: utils/katevariableexpansionhelpers.cpp:215
 #, kde-format
 msgid "Current value: %1"
 msgstr "Valor atual: %1"
@@ -6640,52 +6639,52 @@ msgstr ""
 msgid "Change dictionary"
 msgstr "Alterar dicionário"
 
-#: view/katestatusbar.cpp:161 view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:160 view/katestatusbar.cpp:488
 #, kde-format
 msgid "Tab Width"
 msgstr "Largura da tabulação"
 
-#: view/katestatusbar.cpp:169 view/katestatusbar.cpp:504
+#: view/katestatusbar.cpp:168 view/katestatusbar.cpp:503
 #, kde-format
 msgid "Indentation Width"
 msgstr "Largura do recuo"
 
-#: view/katestatusbar.cpp:177
+#: view/katestatusbar.cpp:176
 #, kde-format
 msgid "Indentation Mode"
 msgstr "Modo de recuo"
 
-#: view/katestatusbar.cpp:179
+#: view/katestatusbar.cpp:178
 #, kde-format
 msgid "Tabulators && Spaces"
 msgstr "Tabulações e Espaços"
 
-#: view/katestatusbar.cpp:182
+#: view/katestatusbar.cpp:181
 #, kde-format
 msgid "Tabulators"
 msgstr "Tabulações"
 
-#: view/katestatusbar.cpp:185
+#: view/katestatusbar.cpp:184
 #, kde-format
 msgid "Spaces"
 msgstr "Espaços"
 
-#: view/katestatusbar.cpp:197
+#: view/katestatusbar.cpp:196
 #, kde-format
 msgid "Encoding"
 msgstr "Codificação"
 
-#: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
+#: view/katestatusbar.cpp:199 view/katestatusbar.cpp:200
 #, kde-format
 msgid "End of line type"
 msgstr "Estilo de fim da linha"
 
-#: view/katestatusbar.cpp:207
+#: view/katestatusbar.cpp:206
 #, kde-format
 msgid "Mode"
 msgstr "Modo"
 
-#: view/katestatusbar.cpp:209 view/kateview.cpp:703
+#: view/katestatusbar.cpp:208 view/kateview.cpp:703
 #, kde-format
 msgid ""
 "Here you can choose which mode should be used for the current document. This "
@@ -6694,85 +6693,85 @@ msgstr ""
 "Aqui você pode escolher qual modo deve ser usado para o documento atual. "
 "Isto influenciará, por exemplo, o uso do realce e a dobradura."
 
-#: view/katestatusbar.cpp:216
+#: view/katestatusbar.cpp:215
 #, kde-format
 msgid "Syntax highlighting"
 msgstr "Realce de sintaxe"
 
-#: view/katestatusbar.cpp:261
+#: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
 msgstr "Modo compacto de Linha/Coluna"
 
-#: view/katestatusbar.cpp:308
+#: view/katestatusbar.cpp:307
 #, kde-format
 msgid "[BLOCK] %1"
 msgstr "[BLOCO] %1"
 
-#: view/katestatusbar.cpp:324
+#: view/katestatusbar.cpp:323
 #, kde-format
 msgid "%1/%2:%3"
 msgstr "%1/%2:%3"
 
-#: view/katestatusbar.cpp:326
+#: view/katestatusbar.cpp:325
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: view/katestatusbar.cpp:330
+#: view/katestatusbar.cpp:329
 #, kde-format
 msgid "Line %1 of %2, Column %3"
 msgstr "Linha %1 de %2, Coluna %3"
 
-#: view/katestatusbar.cpp:332
+#: view/katestatusbar.cpp:331
 #, kde-format
 msgid "Line %1, Column %2"
 msgstr "Linha %1, Coluna %2"
 
-#: view/katestatusbar.cpp:406
+#: view/katestatusbar.cpp:405
 #, kde-format
 msgid "Soft Tabs: %1"
 msgstr "Tabulações emuladas: %1"
 
-#: view/katestatusbar.cpp:407
+#: view/katestatusbar.cpp:406
 #, kde-format
 msgid "Soft Tabs: %1 (%2)"
 msgstr "Tabulações emuladas: %1 (%2)"
 
-#: view/katestatusbar.cpp:408
+#: view/katestatusbar.cpp:407
 #, kde-format
 msgid "Tab Size: %1"
 msgstr "Tamanho da tabulação: %1"
 
-#: view/katestatusbar.cpp:409
+#: view/katestatusbar.cpp:408
 #, kde-format
 msgid "Indent/Tab: %1/%2"
 msgstr "Recuo/Tabulação: %1/%2"
 
-#: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
+#: view/katestatusbar.cpp:448 view/katestatusbar.cpp:474
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Other…"
 msgstr "Outro…"
 
-#: view/katestatusbar.cpp:477
+#: view/katestatusbar.cpp:476
 #, kde-format
 msgid "Other (%1)"
 msgid_plural "Other (%1)"
 msgstr[0] "Outro (%1)"
 msgstr[1] "Outros (%1)"
 
-#: view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:488
 #, kde-format
 msgid "Please specify the wanted tab width:"
 msgstr "Indique a largura da tabulação:"
 
-#: view/katestatusbar.cpp:505
+#: view/katestatusbar.cpp:504
 #, kde-format
 msgid "Please specify the wanted indentation width:"
 msgstr "Indique a largura do recuo:"
 
-#: view/katestatusbar.cpp:568
+#: view/katestatusbar.cpp:567
 #, kde-format
 msgctxt ""
 "%1 and %3 are the selected words/chars count, %2 and %4 are the total words/"
@@ -6780,13 +6779,13 @@ msgctxt ""
 msgid "Words %1/%2, Chars %3/%4"
 msgstr "Palavras %1/%2, Caracteres %3/%4"
 
-#: view/katestatusbar.cpp:574
+#: view/katestatusbar.cpp:573
 #, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
 msgstr "%1 Palavras, %2 Caracteres"
 
-#: view/katestatusbar.cpp:589
+#: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
 msgstr "Zoom: %1%"
@@ -8110,18 +8109,18 @@ msgid "Export File as HTML"
 msgstr "Exportar arquivo como HTML"
 
 #: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1013
+#: view/kateviewhelpers.cpp:1007
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1210
+#: view/kateviewhelpers.cpp:1204
 #, kde-format
 msgid "Available Commands"
 msgstr "Comandos disponíveis"
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1205
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8130,17 +8129,17 @@ msgstr ""
 "<p>Para ajuda em comandos individuais, execute <code>'help &lt;comando&gt;'</"
 "code></p>"
 
-#: view/kateviewhelpers.cpp:1218
+#: view/kateviewhelpers.cpp:1212
 #, kde-format
 msgid "No help for '%1'"
 msgstr "Nenhuma ajuda para '%1'"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1215
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Não existe o comando <b>%1</b>"
 
-#: view/kateviewhelpers.cpp:1227
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8153,37 +8152,37 @@ msgstr ""
 "comandos disponíveis, digite <code><b>help list</b></code><br />Para ajuda "
 "em comandos individuais, digite <code><b>help &lt;comando&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Não existe o comando: \"%1\""
 
-#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Erro: Não é permitido intervalo para o comando \"%1\"."
 
-#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Sucesso: "
 
-#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "O comando \"%1\" falhou."
 
-#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
+#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Tipo de marca %1"
 
-#: view/kateviewhelpers.cpp:2670
+#: view/kateviewhelpers.cpp:2664
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Configurar tipo de marca padrão"
 
-#: view/kateviewhelpers.cpp:2815
+#: view/kateviewhelpers.cpp:2809
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Desativar a barra de anotações"

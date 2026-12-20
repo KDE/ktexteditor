@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:56+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2006-10-01 21:04+0000\n"
 "Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
@@ -136,7 +136,7 @@ msgstr ""
 
 #. i18n: ectx: Menu (spelling)
 #: data/katepart5ui.rc:145 spellcheck/spellingmenu.cpp:69
-#: spellcheck/spellingmenu.cpp:193
+#: spellcheck/spellingmenu.cpp:192
 #, kde-format
 msgid "Spelling"
 msgstr ""
@@ -2006,7 +2006,7 @@ msgid "Show/hide word count in status bar"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowWordCount)
-#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:258
+#: dialogs/textareaappearanceconfigwidget.ui:271 view/katestatusbar.cpp:257
 #, kde-format
 msgid "Show word count"
 msgstr ""
@@ -2018,7 +2018,7 @@ msgid "Show/hide line count in status bar"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
-#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:255
+#: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
 #, fuzzy, kde-format
 #| msgid "Show &Line Numbers"
 msgid "Show line count"
@@ -2121,7 +2121,7 @@ msgid ""
 "indent lines."
 msgstr ""
 
-#: document/katebuffer.cpp:135
+#: document/katebuffer.cpp:136
 #, fuzzy, kde-format
 #| msgid "New Filetype"
 msgctxt "short translation, user created new file"
@@ -2787,12 +2787,12 @@ msgstr ""
 msgid "(Selection of) "
 msgstr ""
 
-#: printing/printpainter.cpp:523
+#: printing/printpainter.cpp:517
 #, kde-format
 msgid "Typographical Conventions for %1"
 msgstr ""
 
-#: printing/printpainter.cpp:556
+#: printing/printpainter.cpp:550
 #, fuzzy, kde-format
 #| msgid "Latest"
 msgid "text"
@@ -3563,7 +3563,7 @@ msgstr "Охиридан давом этайми?"
 msgid "SearchHighLight"
 msgstr "Табларни &кўрсатиш"
 
-#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1760
+#: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
 #, kde-format
 msgid "Clear history"
 msgstr ""
@@ -4131,7 +4131,7 @@ msgstr ""
 msgid "Add to Dictionary"
 msgstr "&Бўлим:"
 
-#: spellcheck/spellingmenu.cpp:170
+#: spellcheck/spellingmenu.cpp:169
 #, kde-format
 msgid "Spelling '%1'"
 msgstr ""
@@ -4748,7 +4748,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Ранглар"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1534
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
 #, kde-format
 msgid "Bookmark"
 msgstr "Хатчўп"
@@ -5852,18 +5852,18 @@ msgid "Filter"
 msgstr "Таҳрирлаш"
 
 #: utils/katevariableexpansionhelpers.cpp:188
-#: utils/katevariableexpansionhelpers.cpp:217
+#: utils/katevariableexpansionhelpers.cpp:218
 #, kde-format
 msgid "Please select a variable."
 msgstr ""
 
-#: utils/katevariableexpansionhelpers.cpp:206
+#: utils/katevariableexpansionhelpers.cpp:207
 #, fuzzy, kde-format
 #| msgid "Missing argument. Usage: %1 <value>"
 msgid "Current value: %1<value>"
 msgstr "Аргумент етишмайди. Фойдаланиш: %1 <қиймат>"
 
-#: utils/katevariableexpansionhelpers.cpp:214
+#: utils/katevariableexpansionhelpers.cpp:215
 #, fuzzy, kde-format
 #| msgid "Current line:"
 msgid "Current value: %1"
@@ -6352,146 +6352,146 @@ msgstr ""
 msgid "Change dictionary"
 msgstr "&Таҳрирчини мослаш"
 
-#: view/katestatusbar.cpp:161 view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:160 view/katestatusbar.cpp:488
 #, fuzzy, kde-format
 #| msgid "Tab width:"
 msgid "Tab Width"
 msgstr "Табнинг эни:"
 
-#: view/katestatusbar.cpp:169 view/katestatusbar.cpp:504
+#: view/katestatusbar.cpp:168 view/katestatusbar.cpp:503
 #, fuzzy, kde-format
 #| msgid "Header Properties"
 msgid "Indentation Width"
 msgstr "Сарлавҳанинг хоссалари"
 
-#: view/katestatusbar.cpp:177
+#: view/katestatusbar.cpp:176
 #, fuzzy, kde-format
 #| msgid "Header Properties"
 msgid "Indentation Mode"
 msgstr "Сарлавҳанинг хоссалари"
 
-#: view/katestatusbar.cpp:179
+#: view/katestatusbar.cpp:178
 #, fuzzy, kde-format
 #| msgid "&Show tabulators"
 msgid "Tabulators && Spaces"
 msgstr "Табларни &кўрсатиш"
 
-#: view/katestatusbar.cpp:182
+#: view/katestatusbar.cpp:181
 #, fuzzy, kde-format
 #| msgid "&Show tabulators"
 msgid "Tabulators"
 msgstr "Табларни &кўрсатиш"
 
-#: view/katestatusbar.cpp:185
+#: view/katestatusbar.cpp:184
 #, fuzzy, kde-format
 #| msgid "&Replace"
 msgid "Spaces"
 msgstr "&Алмаштириш"
 
-#: view/katestatusbar.cpp:197
+#: view/katestatusbar.cpp:196
 #, fuzzy, kde-format
 #| msgid "E&ncoding"
 msgid "Encoding"
 msgstr "&Кодлаш усули"
 
-#: view/katestatusbar.cpp:200 view/katestatusbar.cpp:201
+#: view/katestatusbar.cpp:199 view/katestatusbar.cpp:200
 #, fuzzy, kde-format
 #| msgid "End &of line:"
 msgid "End of line type"
 msgstr "&Сатрнинг охири:"
 
-#: view/katestatusbar.cpp:207
+#: view/katestatusbar.cpp:206
 #, fuzzy, kde-format
 #| msgid "&Bold"
 msgid "Mode"
 msgstr "Қал&ин"
 
-#: view/katestatusbar.cpp:209 view/kateview.cpp:703
+#: view/katestatusbar.cpp:208 view/kateview.cpp:703
 #, kde-format
 msgid ""
 "Here you can choose which mode should be used for the current document. This "
 "will influence the highlighting and folding being used, for example."
 msgstr ""
 
-#: view/katestatusbar.cpp:216
+#: view/katestatusbar.cpp:215
 #, fuzzy, kde-format
 #| msgid "Replace &All"
 msgid "Syntax highlighting"
 msgstr "Ҳа&ммасини алмаштириш"
 
-#: view/katestatusbar.cpp:261
+#: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
 msgstr ""
 
-#: view/katestatusbar.cpp:308
+#: view/katestatusbar.cpp:307
 #, kde-format
 msgid "[BLOCK] %1"
 msgstr ""
 
-#: view/katestatusbar.cpp:324
+#: view/katestatusbar.cpp:323
 #, kde-format
 msgid "%1/%2:%3"
 msgstr ""
 
-#: view/katestatusbar.cpp:326
+#: view/katestatusbar.cpp:325
 #, kde-format
 msgid "%1:%2"
 msgstr ""
 
-#: view/katestatusbar.cpp:330
+#: view/katestatusbar.cpp:329
 #, fuzzy, kde-format
 msgid "Line %1 of %2, Column %3"
 msgstr " Сатр: %1"
 
-#: view/katestatusbar.cpp:332
+#: view/katestatusbar.cpp:331
 #, fuzzy, kde-format
 msgid "Line %1, Column %2"
 msgstr " Сатр: %1"
 
-#: view/katestatusbar.cpp:406
+#: view/katestatusbar.cpp:405
 #, kde-format
 msgid "Soft Tabs: %1"
 msgstr ""
 
-#: view/katestatusbar.cpp:407
+#: view/katestatusbar.cpp:406
 #, kde-format
 msgid "Soft Tabs: %1 (%2)"
 msgstr ""
 
-#: view/katestatusbar.cpp:408
+#: view/katestatusbar.cpp:407
 #, kde-format
 msgid "Tab Size: %1"
 msgstr ""
 
-#: view/katestatusbar.cpp:409
+#: view/katestatusbar.cpp:408
 #, kde-format
 msgid "Indent/Tab: %1/%2"
 msgstr ""
 
-#: view/katestatusbar.cpp:449 view/katestatusbar.cpp:475
+#: view/katestatusbar.cpp:448 view/katestatusbar.cpp:474
 #, fuzzy, kde-format
 msgctxt "@item:inmenu"
 msgid "Other…"
 msgstr "Бошқа"
 
-#: view/katestatusbar.cpp:477
+#: view/katestatusbar.cpp:476
 #, fuzzy, kde-format
 msgid "Other (%1)"
 msgid_plural "Other (%1)"
 msgstr[0] "Бошқа"
 
-#: view/katestatusbar.cpp:489
+#: view/katestatusbar.cpp:488
 #, kde-format
 msgid "Please specify the wanted tab width:"
 msgstr ""
 
-#: view/katestatusbar.cpp:505
+#: view/katestatusbar.cpp:504
 #, kde-format
 msgid "Please specify the wanted indentation width:"
 msgstr ""
 
-#: view/katestatusbar.cpp:568
+#: view/katestatusbar.cpp:567
 #, kde-format
 msgctxt ""
 "%1 and %3 are the selected words/chars count, %2 and %4 are the total words/"
@@ -6499,13 +6499,13 @@ msgctxt ""
 msgid "Words %1/%2, Chars %3/%4"
 msgstr ""
 
-#: view/katestatusbar.cpp:574
+#: view/katestatusbar.cpp:573
 #, kde-format
 msgctxt "%1 and %2 are the total words/chars count."
 msgid "Words %1, Chars %2"
 msgstr ""
 
-#: view/katestatusbar.cpp:589
+#: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
 msgstr ""
@@ -7801,35 +7801,35 @@ msgid "Export File as HTML"
 msgstr "Файлни HTML сифатида экспорт қилиш"
 
 #: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1013
+#: view/kateviewhelpers.cpp:1007
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1210
+#: view/kateviewhelpers.cpp:1204
 #, kde-format
 msgid "Available Commands"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1211
+#: view/kateviewhelpers.cpp:1205
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
 "p>"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1218
+#: view/kateviewhelpers.cpp:1212
 #, kde-format
 msgid "No help for '%1'"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1215
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Бундай буйруқ <b>%1</b>мавжуд эмас"
 
-#: view/kateviewhelpers.cpp:1227
+#: view/kateviewhelpers.cpp:1221
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -7838,37 +7838,37 @@ msgid ""
 "<code><b>help &lt;command&gt;</b></code></p>"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1315 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Бундай буйруқ мавжуд эмас: \"%1\""
 
-#: view/kateviewhelpers.cpp:1318 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr ""
 
-#: view/kateviewhelpers.cpp:1328 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Муваффақият: "
 
-#: view/kateviewhelpers.cpp:1342 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "\"%1\" буйруғини бажариш муваффақиятсиз туради."
 
-#: view/kateviewhelpers.cpp:2646 view/kateviewhelpers.cpp:2647
+#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
 #, kde-format
 msgid "Mark Type %1"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:2670
+#: view/kateviewhelpers.cpp:2664
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr ""
 
-#: view/kateviewhelpers.cpp:2815
+#: view/kateviewhelpers.cpp:2809
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr ""
