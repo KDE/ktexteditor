@@ -406,22 +406,21 @@ msgstr "Xatçöplar menyusini saralaş:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:335
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Xatboşi amallari"
+msgstr "Izohlarni faollaştiriş:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:343
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "Bir marta bosiş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:348
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "Ikki marta bosiş"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
