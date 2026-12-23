@@ -208,10 +208,13 @@ function moveLinesDown()
         // Move a block to one line down:
         // 0) take one line after the block
         var text = document.line(blockRange.end.line);
+        var marks = document.mark(blockRange.end.line);
         // 1) remove the line after the block
         document.removeLine(blockRange.end.line);
         // 2) insert a line before the block
         document.insertLine(blockRange.start.line, text);
+        if (marks)
+            document.setMark(blockRange.start.line, marks);
         document.editEnd();
         if (view.hasSelection())
             _adjustSelection(selection, 1);
@@ -229,8 +232,11 @@ function moveLinesUp()
         // Move a block to one line up:
         // 0) take one line before the block,
         var text = document.line(blockRange.start.line - 1);
+        var marks = document.mark(blockRange.start.line - 1);
         // 1) and insert it after the block
         document.insertLine(blockRange.end.line, text);
+        if (marks)
+            document.setMark(blockRange.end.line, marks);
         // 2) remove the original line
         document.removeLine(blockRange.start.line - 1);
         view.setCursorPosition(cursor.line - 1, cursor.column);

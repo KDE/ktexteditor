@@ -77,6 +77,8 @@ public:
     Q_INVOKABLE bool removeText(const QJSValue &jsfrom, const QJSValue &jsto);
     Q_INVOKABLE bool insertLine(int line, const QString &s);
     Q_INVOKABLE bool removeLine(int line);
+    Q_INVOKABLE uint mark(int line);
+    Q_INVOKABLE void setMark(int line, uint markType);
     Q_INVOKABLE bool wrapLine(int line, int column);
     Q_INVOKABLE bool wrapLine(const QJSValue &cursor);
     Q_INVOKABLE void joinLines(int startLine, int endLine);

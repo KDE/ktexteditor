@@ -556,6 +556,16 @@ bool KateScriptDocument::removeLine(int line)
     return m_document->removeLine(line);
 }
 
+uint KateScriptDocument::mark(int line)
+{
+    return m_document->mark(line);
+}
+
+void KateScriptDocument::setMark(int line, uint markType)
+{
+    m_document->setMark(line, markType);
+}
+
 bool KateScriptDocument::wrapLine(int line, int column)
 {
     return m_document->editWrapLine(line, column);
