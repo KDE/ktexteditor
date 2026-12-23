@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-23 01:01+0000\n"
 "PO-Revision-Date: 2026-12-19 07:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -275,7 +275,9 @@ msgstr ""
 "e salvas será mostrado no lado esquerdo."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineModification)
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowChangedLines)
 #: dialogs/bordersappearanceconfigwidget.ui:122
+#: dialogs/bordersappearanceconfigwidget.ui:241
 #, kde-format
 msgid "Highlight changed and unsaved lines"
 msgstr "Realçar linhas alteradas e não salvas"
@@ -361,14 +363,21 @@ msgstr ""
 msgid "Show minimap"
 msgstr "Mostrar minimapa"
 
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
+#: dialogs/bordersappearanceconfigwidget.ui:234
+#, fuzzy, kde-format
+#| msgid "Highlight tabulators"
+msgid "Highlight annotations"
+msgstr "Realçar tabulações"
+
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
-#: dialogs/bordersappearanceconfigwidget.ui:250
+#: dialogs/bordersappearanceconfigwidget.ui:264
 #, kde-format
 msgid "Minim&ap width:"
 msgstr "L&argura do minimapa:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:263
+#: dialogs/bordersappearanceconfigwidget.ui:277
 #, kde-format
 msgid ""
 "If this option is checked, every new view will show a mini map of the whole "
@@ -378,13 +387,13 @@ msgstr ""
 "todo o documento na barra de rolagem vertical."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:266
+#: dialogs/bordersappearanceconfigwidget.ui:280
 #, kde-format
 msgid "Map the whole document"
 msgstr "Criar um mapa de todo o documento"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:276
+#: dialogs/bordersappearanceconfigwidget.ui:290
 #, kde-format
 msgid ""
 "Each new bookmark will be added to the bottom, independently from where it "
@@ -394,44 +403,44 @@ msgstr ""
 "está colocado no documento."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:279
+#: dialogs/bordersappearanceconfigwidget.ui:293
 #, kde-format
 msgid "By date created"
 msgstr "Pela data de criação"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:286
+#: dialogs/bordersappearanceconfigwidget.ui:300
 #, kde-format
 msgid "The bookmarks will be ordered by the line numbers they are placed at."
 msgstr ""
 "Os favoritos serão ordenados pelos números de linhas onde estão colocados."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:289
+#: dialogs/bordersappearanceconfigwidget.ui:303
 #, kde-format
 msgid "By line number"
 msgstr "Pelo número da linha"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: dialogs/bordersappearanceconfigwidget.ui:296
+#: dialogs/bordersappearanceconfigwidget.ui:310
 #, kde-format
 msgid "Sort bookmarks menu:"
 msgstr "Ordenar menu de favoritos:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: dialogs/bordersappearanceconfigwidget.ui:335
+#: dialogs/bordersappearanceconfigwidget.ui:349
 #, kde-format
 msgid "Annotations activation:"
 msgstr "Ativação de anotações:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:343
+#: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
 msgstr "Clique simples"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:348
+#: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
 msgstr "Clique duplo"
@@ -449,7 +458,7 @@ msgstr "Nenhuma entrada no histórico da área de transferência"
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
 #: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
-#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1032
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1038
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
@@ -1257,12 +1266,12 @@ msgstr "Desligado"
 msgid "Follow Line Numbers"
 msgstr "Seguir número de linhas"
 
-#: dialogs/katedialogs.cpp:951 dialogs/katedialogs.cpp:956
+#: dialogs/katedialogs.cpp:957 dialogs/katedialogs.cpp:962
 #, kde-format
 msgid "Appearance"
 msgstr "Aparência"
 
-#: dialogs/katedialogs.cpp:992
+#: dialogs/katedialogs.cpp:998
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
@@ -1274,12 +1283,12 @@ msgstr ""
 "Desativar os arquivos de troca pode causar perda de dados em caso de falha "
 "do sistema."
 
-#: dialogs/katedialogs.cpp:1033
+#: dialogs/katedialogs.cpp:1039
 #, kde-format
 msgid "Advanced"
 msgstr "Avançado"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
@@ -1287,53 +1296,53 @@ msgstr ""
 "Você não forneceu um sufixo ou prefixo para o backup. Usando o sufixo "
 "padrão: '~'"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid "No Backup Suffix or Prefix"
 msgstr "Sem sufixo ou prefixo de cópia de segurança"
 
-#: dialogs/katedialogs.cpp:1233
+#: dialogs/katedialogs.cpp:1239
 #, kde-format
 msgid "Open/Save"
 msgstr "Abrir/Salvar"
 
-#: dialogs/katedialogs.cpp:1238
+#: dialogs/katedialogs.cpp:1244
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Abrindo e salvando arquivo"
 
-#: dialogs/katedialogs.cpp:1261
+#: dialogs/katedialogs.cpp:1267
 #, kde-format
 msgid "&Line:"
 msgstr "&Linha:"
 
-#: dialogs/katedialogs.cpp:1262
+#: dialogs/katedialogs.cpp:1268
 #, kde-format
 msgid "Go to line number from clipboard"
 msgstr "Ir para o número de linha na área de transferência"
 
-#: dialogs/katedialogs.cpp:1273
+#: dialogs/katedialogs.cpp:1279
 #, kde-format
 msgid "Go to"
 msgstr "Ir para"
 
-#: dialogs/katedialogs.cpp:1353
+#: dialogs/katedialogs.cpp:1359
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr ""
 "Não foi encontrado nenhum número de linha válido na área de transferência"
 
-#: dialogs/katedialogs.cpp:1417
+#: dialogs/katedialogs.cpp:1423
 #, kde-format
 msgid "Dictionary:"
 msgstr "Dicionário:"
 
-#: dialogs/katedialogs.cpp:1469
+#: dialogs/katedialogs.cpp:1475
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Ativar o recarregamento automático"
 
-#: dialogs/katedialogs.cpp:1472
+#: dialogs/katedialogs.cpp:1478
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1342,62 +1351,62 @@ msgstr ""
 "Recarrega e será recarregado automaticamente sem aviso sobre alterações no "
 "disco a partir de agora até você fechar a aba ou janela."
 
-#: dialogs/katedialogs.cpp:1477
+#: dialogs/katedialogs.cpp:1483
 #, kde-format
 msgid "View &Difference"
 msgstr "Visualizar &diferença"
 
-#: dialogs/katedialogs.cpp:1479
+#: dialogs/katedialogs.cpp:1485
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Mostra as diferenças das modificações."
 
-#: dialogs/katedialogs.cpp:1484
+#: dialogs/katedialogs.cpp:1490
 #, kde-format
 msgid "&Reload"
 msgstr "&Recarregar"
 
-#: dialogs/katedialogs.cpp:1486
+#: dialogs/katedialogs.cpp:1492
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr ""
 "Recarrega o arquivo do disco. As modificações que não foram salvas serão "
 "perdidas."
 
-#: dialogs/katedialogs.cpp:1490
+#: dialogs/katedialogs.cpp:1496
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "&Fechar arquivo"
 
-#: dialogs/katedialogs.cpp:1492
+#: dialogs/katedialogs.cpp:1498
 #, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Fecha o arquivo descartando o seu conteúdo."
 
-#: dialogs/katedialogs.cpp:1496
+#: dialogs/katedialogs.cpp:1502
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "&Salvar como…"
 
-#: dialogs/katedialogs.cpp:1498
+#: dialogs/katedialogs.cpp:1504
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Deixa você selecionar uma localização e salvar o arquivo novamente."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1503 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1509 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Ignorar"
 
-#: dialogs/katedialogs.cpp:1504
+#: dialogs/katedialogs.cpp:1510
 #, kde-format
 msgid "Ignores the changes on disk without any action."
 msgstr "Ignora as alterações no disco sem qualquer ação."
 
-#: dialogs/katedialogs.cpp:1573 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
@@ -1406,18 +1415,18 @@ msgstr ""
 "O comando diff falhou. Certifique-se de que o diff(1) está instalado e em "
 "seu PATH."
 
-#: dialogs/katedialogs.cpp:1575 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1581 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Erro ao criar o Diff"
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Os arquivos são idênticos."
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "Saída do Diff"
@@ -4948,7 +4957,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Cores dos marcadores"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1568
 #, kde-format
 msgid "Bookmark"
 msgstr "Favoritos"
@@ -8088,39 +8097,39 @@ msgstr "Movimento de Camel Case ativado"
 msgid "Search wrapped"
 msgstr "Pesquisa voltou ao início"
 
-#: view/kateview.cpp:3052
+#: view/kateview.cpp:3056
 #, kde-format
 msgid "Open File"
 msgstr "Abrir arquivo"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Align On"
 msgstr "Alinhar em"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Alignment pattern:"
 msgstr "Padrão de alinhamento:"
 
-#: view/kateview.cpp:5079
+#: view/kateview.cpp:5083
 #, kde-format
 msgid "Export File as HTML"
 msgstr "Exportar arquivo como HTML"
 
-#: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1007
+#: view/kateviewhelpers.cpp:323 view/kateviewhelpers.cpp:372
+#: view/kateviewhelpers.cpp:1047
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1204
+#: view/kateviewhelpers.cpp:1244
 #, kde-format
 msgid "Available Commands"
 msgstr "Comandos disponíveis"
 
-#: view/kateviewhelpers.cpp:1205
+#: view/kateviewhelpers.cpp:1245
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8129,17 +8138,17 @@ msgstr ""
 "<p>Para ajuda em comandos individuais, execute <code>'help &lt;comando&gt;'</"
 "code></p>"
 
-#: view/kateviewhelpers.cpp:1212
+#: view/kateviewhelpers.cpp:1252
 #, kde-format
 msgid "No help for '%1'"
 msgstr "Nenhuma ajuda para '%1'"
 
-#: view/kateviewhelpers.cpp:1215
+#: view/kateviewhelpers.cpp:1255
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Não existe o comando <b>%1</b>"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1261
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8152,37 +8161,37 @@ msgstr ""
 "comandos disponíveis, digite <code><b>help list</b></code><br />Para ajuda "
 "em comandos individuais, digite <code><b>help &lt;comando&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1349 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Não existe o comando: \"%1\""
 
-#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1352 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Erro: Não é permitido intervalo para o comando \"%1\"."
 
-#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1362 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Sucesso: "
 
-#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1376 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "O comando \"%1\" falhou."
 
-#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
+#: view/kateviewhelpers.cpp:2680 view/kateviewhelpers.cpp:2681
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Tipo de marca %1"
 
-#: view/kateviewhelpers.cpp:2664
+#: view/kateviewhelpers.cpp:2704
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Configurar tipo de marca padrão"
 
-#: view/kateviewhelpers.cpp:2809
+#: view/kateviewhelpers.cpp:2849
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Desativar a barra de anotações"
@@ -8910,9 +8919,6 @@ msgstr "Marca não definida: %1"
 
 #~ msgid "Highlight marker size:"
 #~ msgstr "Tamanho do marcador de realce:"
-
-#~ msgid "Highlight tabulators"
-#~ msgstr "Realçar tabulações"
 
 #~ msgid "Prefix"
 #~ msgstr "Prefixo"

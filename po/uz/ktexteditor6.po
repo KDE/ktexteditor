@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-23 01:01+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -264,7 +264,9 @@ msgstr ""
 "uçun kiçik körsatkiç körsatiladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineModification)
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowChangedLines)
 #: dialogs/bordersappearanceconfigwidget.ui:122
+#: dialogs/bordersappearanceconfigwidget.ui:241
 #, kde-format
 msgid "Highlight changed and unsaved lines"
 msgstr "Özgartirilgan va saqlanmagan satrlarni ajratib körsatiş"
@@ -348,14 +350,21 @@ msgstr ""
 msgid "Show minimap"
 msgstr "Minixaritani körsatiş"
 
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
+#: dialogs/bordersappearanceconfigwidget.ui:234
+#, fuzzy, kde-format
+#| msgid "&Highlighting"
+msgid "Highlight annotations"
+msgstr "&Yoritiş"
+
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
-#: dialogs/bordersappearanceconfigwidget.ui:250
+#: dialogs/bordersappearanceconfigwidget.ui:264
 #, kde-format
 msgid "Minim&ap width:"
 msgstr "Minix&arita kengligi:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:263
+#: dialogs/bordersappearanceconfigwidget.ui:277
 #, kde-format
 msgid ""
 "If this option is checked, every new view will show a mini map of the whole "
@@ -365,13 +374,13 @@ msgstr ""
 "tasmasida butun hujjatning minixaritasi körsatiladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:266
+#: dialogs/bordersappearanceconfigwidget.ui:280
 #, kde-format
 msgid "Map the whole document"
 msgstr "Butun hujjat xaritasini körsatiş"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:276
+#: dialogs/bordersappearanceconfigwidget.ui:290
 #, kde-format
 msgid ""
 "Each new bookmark will be added to the bottom, independently from where it "
@@ -381,43 +390,43 @@ msgstr ""
 "qöşiladi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:279
+#: dialogs/bordersappearanceconfigwidget.ui:293
 #, kde-format
 msgid "By date created"
 msgstr "Yaratilgan sanasi böyiça"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:286
+#: dialogs/bordersappearanceconfigwidget.ui:300
 #, kde-format
 msgid "The bookmarks will be ordered by the line numbers they are placed at."
 msgstr "Xatçöplar ular joylaşgan satr raqamlari böyiça tartiblanadi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:289
+#: dialogs/bordersappearanceconfigwidget.ui:303
 #, kde-format
 msgid "By line number"
 msgstr "Satr raqami böyiça"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: dialogs/bordersappearanceconfigwidget.ui:296
+#: dialogs/bordersappearanceconfigwidget.ui:310
 #, kde-format
 msgid "Sort bookmarks menu:"
 msgstr "Xatçöplar menyusini saralaş:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: dialogs/bordersappearanceconfigwidget.ui:335
+#: dialogs/bordersappearanceconfigwidget.ui:349
 #, kde-format
 msgid "Annotations activation:"
 msgstr "Izohlarni faollaştiriş:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:343
+#: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
 msgstr "Bir marta bosiş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:348
+#: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
 msgstr "Ikki marta bosiş"
@@ -435,7 +444,7 @@ msgstr "Almaşuv buferi tarixida yozuvlar yöq"
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
 #: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
-#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1032
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1038
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
@@ -1228,12 +1237,12 @@ msgstr "Öçirilgan"
 msgid "Follow Line Numbers"
 msgstr "Satr raqamlariga ergaşiş"
 
-#: dialogs/katedialogs.cpp:951 dialogs/katedialogs.cpp:956
+#: dialogs/katedialogs.cpp:957 dialogs/katedialogs.cpp:962
 #, kde-format
 msgid "Appearance"
 msgstr "Taşqi köriniş"
 
-#: dialogs/katedialogs.cpp:992
+#: dialogs/katedialogs.cpp:998
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
@@ -1244,12 +1253,12 @@ msgstr ""
 "işdan çiqsa, %1 ga işingizni tiklaş imkonini beradi. Swap fayllarni öçiriş "
 "tizim işdan çiqqanda maʼlumotlar yöqolişiga olib kelişi mumkin."
 
-#: dialogs/katedialogs.cpp:1033
+#: dialogs/katedialogs.cpp:1039
 #, kde-format
 msgid "Advanced"
 msgstr "Qöşimça"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
@@ -1257,52 +1266,52 @@ msgstr ""
 "Zaxira nusxa qöşimçasi yoki prefiksini kiritmadingiz. Standart qöşimça "
 "işlatilmoqda: '~'"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid "No Backup Suffix or Prefix"
 msgstr "Zaxira nusxa qöşimçasi yoki prefiksi yöq"
 
-#: dialogs/katedialogs.cpp:1233
+#: dialogs/katedialogs.cpp:1239
 #, kde-format
 msgid "Open/Save"
 msgstr "Oçiş/Saqlaş"
 
-#: dialogs/katedialogs.cpp:1238
+#: dialogs/katedialogs.cpp:1244
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Faylni oçiş va saqlaş"
 
-#: dialogs/katedialogs.cpp:1261
+#: dialogs/katedialogs.cpp:1267
 #, kde-format
 msgid "&Line:"
 msgstr "&Satr:"
 
-#: dialogs/katedialogs.cpp:1262
+#: dialogs/katedialogs.cpp:1268
 #, kde-format
 msgid "Go to line number from clipboard"
 msgstr "Almaşuv buferidagi satr raqamiga ötiş"
 
-#: dialogs/katedialogs.cpp:1273
+#: dialogs/katedialogs.cpp:1279
 #, kde-format
 msgid "Go to"
 msgstr "Ötiş"
 
-#: dialogs/katedialogs.cpp:1353
+#: dialogs/katedialogs.cpp:1359
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr "Almaşuv buferida töğri satr raqami topilmadi"
 
-#: dialogs/katedialogs.cpp:1417
+#: dialogs/katedialogs.cpp:1423
 #, kde-format
 msgid "Dictionary:"
 msgstr "Luğat:"
 
-#: dialogs/katedialogs.cpp:1469
+#: dialogs/katedialogs.cpp:1475
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Avtomatik qayta yuklaşni yoqiş"
 
-#: dialogs/katedialogs.cpp:1472
+#: dialogs/katedialogs.cpp:1478
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1311,61 +1320,61 @@ msgstr ""
 "Qayta yuklaydi va endi varaq yoki oynani yopguningizça diskdagi özgarişlar "
 "haqida ogohlantirmasdan avtomatik qayta yuklaydi."
 
-#: dialogs/katedialogs.cpp:1477
+#: dialogs/katedialogs.cpp:1483
 #, kde-format
 msgid "View &Difference"
 msgstr "&Farqni köriş"
 
-#: dialogs/katedialogs.cpp:1479
+#: dialogs/katedialogs.cpp:1485
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Özgarişlar farqini körsatadi."
 
-#: dialogs/katedialogs.cpp:1484
+#: dialogs/katedialogs.cpp:1490
 #, kde-format
 msgid "&Reload"
 msgstr "&Qayta yuklaş"
 
-#: dialogs/katedialogs.cpp:1486
+#: dialogs/katedialogs.cpp:1492
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr "Faylni diskdan qayta yuklaydi. Saqlanmagan özgarişlar yöqoladi."
 
-#: dialogs/katedialogs.cpp:1490
+#: dialogs/katedialogs.cpp:1496
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "&Faylni yopiş"
 
-#: dialogs/katedialogs.cpp:1492
+#: dialogs/katedialogs.cpp:1498
 #, kde-format
 msgid "Closes the file, discarding its content."
 msgstr "Fayl tarkibini bekor qilib, uni yopadi."
 
-#: dialogs/katedialogs.cpp:1496
+#: dialogs/katedialogs.cpp:1502
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "Boşqa nom bilan &saqlaş…"
 
-#: dialogs/katedialogs.cpp:1498
+#: dialogs/katedialogs.cpp:1504
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Joy tanlaş va faylni qayta saqlaş imkonini beradi."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1503 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1509 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Eʼtiborsiz qoldiriş"
 
-#: dialogs/katedialogs.cpp:1504
+#: dialogs/katedialogs.cpp:1510
 #, kde-format
 msgid "Ignores the changes on disk without any action."
 msgstr ""
 "Heç qanday amal bajarmasdan diskdagi özgarişlarni eʼtiborsiz qoldiradi."
 
-#: dialogs/katedialogs.cpp:1573 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
@@ -1374,18 +1383,18 @@ msgstr ""
 "diff buyruği bajarilmadi. diff(1) örnatilganligiga va PATH da mavjudligiga "
 "işonç hosil qiling."
 
-#: dialogs/katedialogs.cpp:1575 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1581 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Farqni yaratişda xatolik"
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Fayllar bir xil."
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "Farq (Diff) natijasi"
@@ -4883,7 +4892,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Belgi ranglari"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1568
 #, kde-format
 msgid "Bookmark"
 msgstr "Xatçöp"
@@ -8000,39 +8009,39 @@ msgstr "CamelCase harakati yoqildi"
 msgid "Search wrapped"
 msgstr "Qidiriş aylandi"
 
-#: view/kateview.cpp:3052
+#: view/kateview.cpp:3056
 #, kde-format
 msgid "Open File"
 msgstr "Faylni oçiş"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Align On"
 msgstr "Tekislaş"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Alignment pattern:"
 msgstr "Tekislaş şabloni:"
 
-#: view/kateview.cpp:5079
+#: view/kateview.cpp:5083
 #, kde-format
 msgid "Export File as HTML"
 msgstr "Faylni HTML sifatida eksport qiliş"
 
-#: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1007
+#: view/kateviewhelpers.cpp:323 view/kateviewhelpers.cpp:372
+#: view/kateviewhelpers.cpp:1047
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1204
+#: view/kateviewhelpers.cpp:1244
 #, kde-format
 msgid "Available Commands"
 msgstr "Mavjud buyruqlar"
 
-#: view/kateviewhelpers.cpp:1205
+#: view/kateviewhelpers.cpp:1245
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8041,17 +8050,17 @@ msgstr ""
 "<p>Alohida buyruqlar böyiça yordam oliş uçun <code>'help &lt;buyruq&gt;'</"
 "code> deb kiriting</p>"
 
-#: view/kateviewhelpers.cpp:1212
+#: view/kateviewhelpers.cpp:1252
 #, kde-format
 msgid "No help for '%1'"
 msgstr "'%1' uçun yordam yöq"
 
-#: view/kateviewhelpers.cpp:1215
+#: view/kateviewhelpers.cpp:1255
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Bunday buyruq yöq: <b>%1</b>"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1261
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8064,37 +8073,37 @@ msgstr ""
 "list</b></code> deb kiriting<br />Alohida buyruqlar böyiça yordam oliş uçun "
 "<code><b>help &lt;buyruq&gt;</b></code> deb kiriting</p>"
 
-#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1349 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Bunday buyruq yöq: \"%1\""
 
-#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1352 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Xato: \"%1\" buyruği uçun diapazon ruxsat etilmagan."
 
-#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1362 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
 msgstr "Muvaffaqiyat: "
 
-#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1376 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
 msgstr "\"%1\" buyruği bajarilmadi."
 
-#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
+#: view/kateviewhelpers.cpp:2680 view/kateviewhelpers.cpp:2681
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Belgi turi %1"
 
-#: view/kateviewhelpers.cpp:2664
+#: view/kateviewhelpers.cpp:2704
 #, kde-format
 msgid "Set Default Mark Type"
 msgstr "Standart belgi turini belgilaş"
 
-#: view/kateviewhelpers.cpp:2809
+#: view/kateviewhelpers.cpp:2849
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Izohlar panelini öçiriş"

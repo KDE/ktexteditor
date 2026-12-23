@@ -8,13 +8,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2009, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:56+0000\n"
-"PO-Revision-Date: 2025-11-11 18:47+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -81,7 +82,7 @@ msgstr "&Rediģēt"
 #: data/katepart5ui.rc:36
 #, kde-format
 msgid "Find Variants"
-msgstr "Atrast variantus"
+msgstr "Meklēšanas varianti"
 
 #. i18n: ectx: Menu (selection)
 #: data/katepart5ui.rc:46
@@ -190,8 +191,8 @@ msgid ""
 "If checked, hovering over a folded region shows a preview of the folded text "
 "in a popup."
 msgstr ""
-"Ja ir atzīmēta šī opcija, peles pārlikšana pāri reģionam uzlecošā lodziņā "
-"parādīts sakļautā teksta priekšskatījumu."
+"Ja ir atzīmēta šī opcija, pārliekot peli pāri sakļautam apgabalam, uzlecošā "
+"lodziņā tiek parādīts sakļautā teksta priekšskatījums."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowFoldingPreview)
 #: dialogs/bordersappearanceconfigwidget.ui:45
@@ -269,7 +270,9 @@ msgstr ""
 "rediģētajām un saglabātajām rindām."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineModification)
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowChangedLines)
 #: dialogs/bordersappearanceconfigwidget.ui:122
+#: dialogs/bordersappearanceconfigwidget.ui:241
 #, kde-format
 msgid "Highlight changed and unsaved lines"
 msgstr "Izcelt mainītās un nesaglabātās rindas"
@@ -278,7 +281,7 @@ msgstr "Izcelt mainītās un nesaglabātās rindas"
 #: dialogs/bordersappearanceconfigwidget.ui:145
 #, kde-format
 msgid "Scrollbars:"
-msgstr "&Ritjoslas:"
+msgstr "Ritjoslas:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMarks)
 #: dialogs/bordersappearanceconfigwidget.ui:152
@@ -350,14 +353,21 @@ msgstr "Ja šī opcija ir ieslēgta, visi jaunie skati ritjoslā rādīs minikar
 msgid "Show minimap"
 msgstr "Rādīt minikarti"
 
+#. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
+#: dialogs/bordersappearanceconfigwidget.ui:234
+#, fuzzy, kde-format
+#| msgid "&Highlight tabulators"
+msgid "Highlight annotations"
+msgstr "&Izcelt tabulatorus"
+
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
-#: dialogs/bordersappearanceconfigwidget.ui:250
+#: dialogs/bordersappearanceconfigwidget.ui:264
 #, kde-format
 msgid "Minim&ap width:"
 msgstr "Minik&artes platums:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:263
+#: dialogs/bordersappearanceconfigwidget.ui:277
 #, kde-format
 msgid ""
 "If this option is checked, every new view will show a mini map of the whole "
@@ -367,13 +377,13 @@ msgstr ""
 "dokumenta minikarti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScrollbarMiniMapAll)
-#: dialogs/bordersappearanceconfigwidget.ui:266
+#: dialogs/bordersappearanceconfigwidget.ui:280
 #, kde-format
 msgid "Map the whole document"
 msgstr "Kartēt visu dokumentu"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:276
+#: dialogs/bordersappearanceconfigwidget.ui:290
 #, kde-format
 msgid ""
 "Each new bookmark will be added to the bottom, independently from where it "
@@ -383,48 +393,47 @@ msgstr ""
 "novietota dokumentā."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByCreation)
-#: dialogs/bordersappearanceconfigwidget.ui:279
+#: dialogs/bordersappearanceconfigwidget.ui:293
 #, kde-format
 msgid "By date created"
 msgstr "Pēc izveidošanas datuma"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:286
+#: dialogs/bordersappearanceconfigwidget.ui:300
 #, kde-format
 msgid "The bookmarks will be ordered by the line numbers they are placed at."
 msgstr ""
 "Grāmatzīmes tiks sakārtotas pēc rindas numuriem, kurās tās ir novietotas."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSortBookmarksByPosition)
-#: dialogs/bordersappearanceconfigwidget.ui:289
+#: dialogs/bordersappearanceconfigwidget.ui:303
 #, kde-format
 msgid "By line number"
-msgstr "Rādīt rindu numurus"
+msgstr "Pēc rindas numura"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: dialogs/bordersappearanceconfigwidget.ui:296
+#: dialogs/bordersappearanceconfigwidget.ui:310
 #, kde-format
 msgid "Sort bookmarks menu:"
 msgstr "Kārtot grāmatzīmju izvēlni:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: dialogs/bordersappearanceconfigwidget.ui:335
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#: dialogs/bordersappearanceconfigwidget.ui:349
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Atkāpju opcijas"
+msgstr "Anotāciju aktivizēšana:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:343
+#: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "Viens klikšķis"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
-#: dialogs/bordersappearanceconfigwidget.ui:348
+#: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "Dubultklikšķis"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
@@ -439,17 +448,17 @@ msgstr "Starpliktuves vēsture nesatur ierakstus"
 #. i18n: ectx: property (title), widget (QGroupBox, gbGeneral)
 #. i18n: ectx: property (title), widget (QGroupBox, gbViInputMode)
 #: dialogs/completionconfigtab.ui:29 dialogs/katedialogs.cpp:612
-#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1032
+#: dialogs/katedialogs.cpp:746 dialogs/katedialogs.cpp:1038
 #: vimode/config/configwidget.ui:29
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoCompletionEnabled)
 #: dialogs/completionconfigtab.ui:35
 #, kde-format
 msgid "Enable &auto completion"
-msgstr "Aktivēt &automātisko pabeigšanu"
+msgstr "Ieslēgt &automātisko pabeigšanu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoSelectFirstEntry)
 #: dialogs/completionconfigtab.ui:42
@@ -497,14 +506,13 @@ msgstr "Minimālais vārda garums pabeigšanai:"
 #, kde-format
 msgid "Remove tail of a previous word when completion item chosen from a list"
 msgstr ""
-"Noņemt iepriekšējā vārda atstarpi, kad sarakstā ir izvēlēts pabeigšanas "
-"vienums"
+"Noņemt iepriekšējā vārda galu, kad no saraksta izvēlēts pabeigšanas vienums"
 
 #. i18n: ectx: property (text), widget (QCheckBox, removeTail)
 #: dialogs/completionconfigtab.ui:114
 #, kde-format
 msgid "Remove tail on complete"
-msgstr "Pabeidzot noņemt beigu atstarpes"
+msgstr "Pabeidzot noņemt vārda galu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/completionconfigtab.ui:121
@@ -534,7 +542,7 @@ msgstr ""
 #: dialogs/completionconfigtab.ui:156
 #, kde-format
 msgid "Documentation with completion"
-msgstr "Dokumentācijas ar pabeigšanu"
+msgstr "Dokumentācija ar pabeigšanu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/completionconfigtab.ui:165
@@ -565,7 +573,7 @@ msgid ""
 msgstr ""
 "<p>Automātiski sākt jaunu teksta rindu, kad aktīvās rindas garums pārsniedz "
 "<b>Aplauzt tekstu pie:</b> norādīto.</p><p>Šī opcija neaplauž eksistējošas "
-"teksta rindas — lai to izdarītu izmantojiet<b>Pielietot statisko teksta "
+"teksta rindas — lai to izdarītu izmantojiet <b>Lietot statisko teksta "
 "aplaušanu</b> izvēlnē <b>Rīki</b>.</p><p>Ja vēlaties, lai rindas ir tikai "
 "<i>vizuāli aplauztas</i>, atbilstoši skata platumam, ieslēdziet <b>Dinamiskā "
 "teksta aplaušana</b> konfigurācijas lapā <b>Izskats</b>.</p>"
@@ -583,8 +591,8 @@ msgid ""
 "<p>If this option is checked, a vertical line will be drawn at the word wrap "
 "column as defined in the <strong>Editing</strong> properties.</p>"
 msgstr ""
-"<p>Ja šī opcija ir atzīmēta, „KWrite“ ievilks vertikālu līniju pie teksta "
-"aplaušanas kolonnas, kā norādīts <strong>Rediģēšanas</strong> īpašībās.</p>"
+"<p>Ja šī opcija ir atzīmēta, pie teksta aplaušanas kolonnas tiks zīmēta "
+"vertikāla līnija, kā norādīts <strong>Rediģēšanas</strong> īpašībās.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowStaticWordWrapMarker)
 #: dialogs/editconfigwidget.ui:42
@@ -612,7 +620,7 @@ msgstr ""
 #: dialogs/editconfigwidget.ui:91
 #, kde-format
 msgid "Default input mode:"
-msgstr "Noklusētais ievades režīms:"
+msgstr "Noklusējuma ievades režīms:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/editconfigwidget.ui:120
@@ -624,7 +632,7 @@ msgstr "Iekavas:"
 #: dialogs/editconfigwidget.ui:127
 #, kde-format
 msgid "Automatically close brackets when opening bracket is typed"
-msgstr "Automātiski aizvērt iekavas, rakstot jaunas"
+msgstr "Automātiski aizvērt iekavas, kad tiek ierakstīta atverošā iekava"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbEncloseSelection)
 #: dialogs/editconfigwidget.ui:140
@@ -633,14 +641,14 @@ msgid ""
 "When some text is selected these chars will be added on both its sides in a "
 "way \"Auto Bracket\" do"
 msgstr ""
-"Ierakstot kādu tekstu, šīs rakstzīmes tiks pievienotas abās pusēs līdzīgi "
-"tam, kā darbojas „Automātiskās iekavas“"
+"Ja ir atlasīts teksts, šīs rakstzīmes tiks pievienotas abās tā pusēs līdzīgi "
+"kā „Automātiskās iekavas“"
 
 #. i18n: ectx: property (text), widget (QLabel, lbEncloseSelection)
 #: dialogs/editconfigwidget.ui:143
 #, kde-format
 msgid "Enclosing characters:"
-msgstr "Aizverošās rakstzīmes:"
+msgstr "Aptverošās rakstzīmes:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/editconfigwidget.ui:166
@@ -658,7 +666,7 @@ msgstr "Pārvietot atlasīto tekstu, to velkot"
 #: dialogs/editconfigwidget.ui:180
 #, kde-format
 msgid "Copy/cut the current line if invoked without any text selected"
-msgstr "Kopēt/izgriezt pašreizējo rindu, ja nekad nav atlasīts."
+msgstr "Kopēt/izgriezt pašreizējo rindu, ja izsaukts bez atlasīta teksta"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
@@ -667,12 +675,14 @@ msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
 msgstr ""
+"Ja ieslēgts, atlasot veselas rindas ar trīskāršu klikšķi vai velkot rindu "
+"numuru apgabalā, tiek atlasīta arī rindas beigu jaunās rindas rakstzīme."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr ""
+msgstr "Rindas atlasē iekļaut beigu jaunās rindas rakstzīmi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -684,7 +694,7 @@ msgstr "Nepārvietot teksta kursoru, ielīmējot ar peli"
 #: dialogs/editconfigwidget.ui:204
 #, kde-format
 msgid "Max Clipboard History Entries:"
-msgstr "Maksimālais starpliktuves vēsture ierakstu skaits:"
+msgstr "Maksimālais starpliktuves vēstures ierakstu skaits:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbClipboardHistoryEntries)
 #: dialogs/editconfigwidget.ui:214
@@ -699,8 +709,8 @@ msgid ""
 "When you type these characters while text is selected, they will surround "
 "the selected text instead of replacing it."
 msgstr ""
-"Ierakstot šīs rakstzīmes, iezīmējot tekstu, tās aptvers atlasīto tekstu, bet "
-"ne to aizvietos."
+"Ja, esot atlasītam tekstam, ierakstāt šīs rakstzīmes, tās aptvers atlasīto "
+"tekstu, nevis to aizstās."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAccessibility)
 #: dialogs/editconfigwidget.ui:262
@@ -767,8 +777,7 @@ msgstr "&Nosaukums:"
 #, kde-format
 msgid ""
 "The name of the filetype will be the text of the corresponding menu item."
-msgstr ""
-"Datnes tipa nosaukums tiks parādīts blakus atbilstošajam izvēlnes vienumam."
+msgstr "Datnes tipa nosaukums būs atbilstošā izvēlnes vienuma teksts."
 
 #. i18n: ectx: property (text), widget (QLabel, lblSection)
 #: dialogs/filetypeconfigwidget.ui:89
@@ -876,7 +885,7 @@ msgstr ""
 #: dialogs/indentationconfigwidget.ui:43
 #, kde-format
 msgid "Default indentation mode:"
-msgstr "Noklusētais atkāpju režīms:"
+msgstr "Noklusējuma atkāpju režīms:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cmbMode)
 #: dialogs/indentationconfigwidget.ui:53
@@ -895,7 +904,7 @@ msgstr ""
 #: dialogs/indentationconfigwidget.ui:75
 #, kde-format
 msgid "Indent using"
-msgstr "Atkāpes izmantojot"
+msgstr "Atkāpei izmantot"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbIndentWidth)
 #: dialogs/indentationconfigwidget.ui:81
@@ -945,7 +954,7 @@ msgstr "Tabulatorus &un atstarpes"
 #: dialogs/indentationconfigwidget.ui:167
 #, kde-format
 msgid "Automatically detect file indentation"
-msgstr "Automātiski noteikti rindu beigas"
+msgstr "Automātiski noteikt datnes atkāpes"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbProperties)
 #: dialogs/indentationconfigwidget.ui:177
@@ -960,8 +969,8 @@ msgid ""
 "If this option is disabled, changing the indentation level aligns a line to "
 "a multiple of the width specified in <b>Indentation width</b>."
 msgstr ""
-"Izslēdzot šo opciju, izmainītas atkāpes līmenis tiek izlīdzināta ar "
-"<b>Atkāpes platums</b> norādītā platuma daudzkārtni."
+"Ja šī opcija ir izslēgta, mainot atkāpes līmeni, rinda tiek izlīdzināta pēc "
+"<b>Atkāpes platums</b> norādītā platuma daudzkārtņa."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkKeepExtraSpaces)
 #: dialogs/indentationconfigwidget.ui:186
@@ -990,7 +999,7 @@ msgstr "Pielāgot atkāpes kodam, kas ir ielīmēts &no starpliktuves"
 #: dialogs/indentationconfigwidget.ui:206
 #, kde-format
 msgid "Indentation Actions"
-msgstr "Atkāpju opcijas"
+msgstr "Atkāpju darbības"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkBackspaceUnindents)
 #: dialogs/indentationconfigwidget.ui:212
@@ -1029,7 +1038,7 @@ msgstr ""
 "<p>Taustiņa „Tab“ darbība (ja nav iezīmēta teksta) <a href=\"Ja vēlaties, "
 "lai <b>Tab</b> izlīdzina aktīvo rindu aktīvajā koda blokā, kā redaktorā "
 "„Emacs“, padariet <b>Tab</b> par darbības <b>Formatēt atkāpes</b> saīsni."
-"<span>Vairāk...</span></a></p></body></html>"
+"\"><span>Vairāk…</span></a></p></body></html>"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbTabAdvances)
 #: dialogs/indentationconfigwidget.ui:276
@@ -1083,21 +1092,21 @@ msgid ""
 "b> is enabled, spaces are inserted; otherwise, a single tabulator is "
 "inserted."
 msgstr ""
-"Ja šī opcija ieslēgta,<b>Tab</b> taustiņš palielina aktīvās rindas atkāpi, "
+"Ja šī opcija ieslēgta, <b>Tab</b> taustiņš palielina aktīvās rindas atkāpi, "
 "vai pāriet uz nākamo tabulācijas pozīciju.<p> Ja ievietošanas punkts ir pie "
 "vai pirms pirmās rakstzīmes rindā, kas nav atstarpe, vai ir iezīmēts teksts, "
-"aktīvā rindā palielina atkāpi par attālumu, kas norādīta <b>Atkāpes platums</"
+"aktīvā rindā palielina atkāpi par attālumu, kas norādīts <b>Atkāpes platums</"
 "b>.<p> Ja ievietošanas punkts atrodas pēc pirmā rindas simbola, kas nav "
 "atstarpe, un nav izvēlēta teksta, tiek ievietota atstarpe līdz nākamajai "
 "tabulācijas pozīcijai: ja ieslēgta opcija <b>Ievietot atstarpes nevis "
-"tabulāciju</b> sadaļā <b>Rediģēšana</b>, tiek ievietotas atstarpes. Pretējā "
+"tabulatorus</b> sadaļā <b>Rediģēšana</b>, tiek ievietotas atstarpes. Pretējā "
 "gadījumā tiek ievietota viena tabulācijas rakstzīme."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbTabSmart)
 #: dialogs/indentationconfigwidget.ui:299
 #, kde-format
 msgid "Increase indentation level if in l&eading blank space"
-msgstr "Pali&elināt atkāpi, ja sākotnējā tukšajā vietā"
+msgstr "Pali&elināt atkāpes līmeni, ja kursors ir rindas sākuma tukšumā"
 
 #: dialogs/katedialogs.cpp:185 dialogs/katedialogs.cpp:187
 #, kde-format
@@ -1194,17 +1203,17 @@ msgstr "Izslēgt iespēju"
 #: dialogs/katedialogs.cpp:594
 #, kde-format
 msgid "May be handy with Markdown"
-msgstr "Var būt noderīgi ar „Markodown“"
+msgstr "Var būt noderīgi ar „Markdown“"
 
 #: dialogs/katedialogs.cpp:596
 #, kde-format
 msgid "Mirror characters, similar but not exactly like auto brackets"
-msgstr "Sīkas rakstzīmes, kas ir līdzīgas iekavām"
+msgstr "Spoguļrakstzīmes, līdzīgi, bet ne gluži kā automātiskās iekavas"
 
 #: dialogs/katedialogs.cpp:598
 #, kde-format
 msgid "Non letter character"
-msgstr "Ne burtu rakstzīme"
+msgstr "Rakstzīme, kas nav burts"
 
 #: dialogs/katedialogs.cpp:715
 #, kde-format
@@ -1231,81 +1240,81 @@ msgstr "Izslēgts"
 msgid "Follow Line Numbers"
 msgstr "Pēc rindu numuriem"
 
-#: dialogs/katedialogs.cpp:951 dialogs/katedialogs.cpp:956
+#: dialogs/katedialogs.cpp:957 dialogs/katedialogs.cpp:962
 #, kde-format
 msgid "Appearance"
 msgstr "Izskats"
 
-#: dialogs/katedialogs.cpp:992
+#: dialogs/katedialogs.cpp:998
 #, kde-format
 msgid ""
 "%1 backs up unsaved files to \"swap files.\" Swap files allow %1 to recover "
 "your work in the case of a system crash. Disabling swap files may cause data "
 "loss in case of a system crash."
 msgstr ""
-"%1 veido nesaglabātās datnes  par „mijmaiņas datnēm“. Mijmaiņas datnes ļauj "
-"atgūt darbu, sistēmai nobrūkot. Mijmaiņas datņu lietošanas izslēgšana "
-"sistēmas avārijas rezultātā var novest pie informācijas zaudēšanas."
+"%1 dublē nesaglabātās datnes „maiņatmiņas datnēs“. Maiņatmiņas datnes ļauj "
+"%1 atgūt Jūsu darbu sistēmas avārijas gadījumā. Izslēdzot maiņatmiņas "
+"datnes, sistēmas avārijas gadījumā var zaudēt datus."
 
-#: dialogs/katedialogs.cpp:1033
+#: dialogs/katedialogs.cpp:1039
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
 msgstr ""
-"Nenorādījāt rezerves kopijas sufiksu vai prefiksu. Lieto noklusēto sufiksu: "
-"'~'"
+"Nenorādījāt dublējuma sufiksu vai prefiksu. Tiek izmantots noklusējuma "
+"sufikss: „~“"
 
-#: dialogs/katedialogs.cpp:1098
+#: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid "No Backup Suffix or Prefix"
-msgstr "Nav rezerves kopijas sufiksa vai prefiksa"
+msgstr "Nav dublējuma sufiksa vai prefiksa"
 
-#: dialogs/katedialogs.cpp:1233
+#: dialogs/katedialogs.cpp:1239
 #, kde-format
 msgid "Open/Save"
 msgstr "Atvērt/saglabāt"
 
-#: dialogs/katedialogs.cpp:1238
+#: dialogs/katedialogs.cpp:1244
 #, kde-format
 msgid "File Opening & Saving"
 msgstr "Datņu atvēršana un &saglabāšana"
 
-#: dialogs/katedialogs.cpp:1261
+#: dialogs/katedialogs.cpp:1267
 #, kde-format
 msgid "&Line:"
 msgstr "&Rinda:"
 
-#: dialogs/katedialogs.cpp:1262
+#: dialogs/katedialogs.cpp:1268
 #, kde-format
 msgid "Go to line number from clipboard"
-msgstr "Doties uz starpliktuves rindas numuru"
+msgstr "Doties uz rindas numuru no starpliktuves"
 
-#: dialogs/katedialogs.cpp:1273
+#: dialogs/katedialogs.cpp:1279
 #, kde-format
 msgid "Go to"
 msgstr "Doties uz"
 
-#: dialogs/katedialogs.cpp:1353
+#: dialogs/katedialogs.cpp:1359
 #, kde-format
 msgid "No valid line number found in clipboard"
 msgstr "Starpliktuvē nav atrasts derīgs rindas numurs"
 
-#: dialogs/katedialogs.cpp:1417
+#: dialogs/katedialogs.cpp:1423
 #, kde-format
 msgid "Dictionary:"
 msgstr "Vārdnīca:"
 
-#: dialogs/katedialogs.cpp:1469
+#: dialogs/katedialogs.cpp:1475
 #, kde-format
 msgid "Enable Auto Reload"
 msgstr "Ieslēgt automātisku pārlādēšanu"
 
-#: dialogs/katedialogs.cpp:1472
+#: dialogs/katedialogs.cpp:1478
 #, kde-format
 msgid ""
 "Reloads and will automatically reload without warning about disk changes "
@@ -1314,80 +1323,80 @@ msgstr ""
 "Pārlādē un automātiski pārlādē bez brīdināšanas par diska izmaiņām no šī "
 "brīža līdz aizverat cilni vai logu."
 
-#: dialogs/katedialogs.cpp:1477
+#: dialogs/katedialogs.cpp:1483
 #, kde-format
 msgid "View &Difference"
 msgstr "&Skatīt atšķirību"
 
-#: dialogs/katedialogs.cpp:1479
+#: dialogs/katedialogs.cpp:1485
 #, kde-format
 msgid "Shows a diff of the changes."
 msgstr "Parāda izmaiņu „diff“."
 
-#: dialogs/katedialogs.cpp:1484
+#: dialogs/katedialogs.cpp:1490
 #, kde-format
 msgid "&Reload"
 msgstr "Pā&rlādēt"
 
-#: dialogs/katedialogs.cpp:1486
+#: dialogs/katedialogs.cpp:1492
 #, kde-format
 msgid "Reloads the file from disk. Unsaved changes will be lost."
 msgstr "Pārlādē datni no diska. Visas nesaglabātās izmaiņas tiks zaudētas."
 
-#: dialogs/katedialogs.cpp:1490
+#: dialogs/katedialogs.cpp:1496
 #, kde-format
 msgctxt "@action:button closes the opened file"
 msgid "&Close File"
 msgstr "&Aizvērt datni"
 
-#: dialogs/katedialogs.cpp:1492
+#: dialogs/katedialogs.cpp:1498
 #, kde-format
 msgid "Closes the file, discarding its content."
-msgstr "Aizver datni, izmet veiktās izmaiņas."
+msgstr "Aizver datni, atmetot tās saturu."
 
-#: dialogs/katedialogs.cpp:1496
+#: dialogs/katedialogs.cpp:1502
 #, kde-format
 msgctxt "@action"
 msgid "&Save As…"
 msgstr "&Saglabāt kā…"
 
-#: dialogs/katedialogs.cpp:1498
+#: dialogs/katedialogs.cpp:1504
 #, kde-format
 msgid "Lets you select a location and save the file again."
 msgstr "Ļauj jums izvēlēties atrašanās vietu un saglabāt datni vēlreiz."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipBtn)
-#: dialogs/katedialogs.cpp:1503 spellcheck/spellcheckbar.ui:143
+#: dialogs/katedialogs.cpp:1509 spellcheck/spellcheckbar.ui:143
 #, kde-format
 msgid "&Ignore"
 msgstr "&Ignorēt"
 
-#: dialogs/katedialogs.cpp:1504
+#: dialogs/katedialogs.cpp:1510
 #, kde-format
 msgid "Ignores the changes on disk without any action."
-msgstr "Ignorē izmaiņas diskā, neveicot jebkādu darbību."
+msgstr "Ignorē izmaiņas diskā, neveicot nekādu darbību."
 
-#: dialogs/katedialogs.cpp:1573 swapfile/kateswapdiffcreator.cpp:131
+#: dialogs/katedialogs.cpp:1579 swapfile/kateswapdiffcreator.cpp:131
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that diff(1) is installed and in "
 "your PATH."
 msgstr ""
-"Neizdevās palaist „diff“ komandu. Pārliecinieties ka „diff(1)“ ir instalēts "
+"Neizdevās palaist „diff“ komandu. Pārliecinieties, ka „diff(1)“ ir instalēts "
 "un atrodas mainīgajā PATH."
 
-#: dialogs/katedialogs.cpp:1575 swapfile/kateswapdiffcreator.cpp:89
+#: dialogs/katedialogs.cpp:1581 swapfile/kateswapdiffcreator.cpp:89
 #: swapfile/kateswapdiffcreator.cpp:99 swapfile/kateswapdiffcreator.cpp:133
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "Kļūda, nosakot atšķirības"
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "The files are identical."
 msgstr "Datnes ir identiskas."
 
-#: dialogs/katedialogs.cpp:1582 swapfile/kateswapdiffcreator.cpp:140
+#: dialogs/katedialogs.cpp:1588 swapfile/kateswapdiffcreator.cpp:140
 #, kde-format
 msgid "Diff Output"
 msgstr "„Diff“ izvade"
@@ -1406,8 +1415,8 @@ msgid ""
 "whitespace and go to the start of a line's text. The same applies for the "
 "end key."
 msgstr ""
-"Ja izvēlēts, nospiežot HOME taustiņu, kursors izlaidīs atstarpes un ies uz "
-"rindas sākumu. Tas pats attiecas arī uz END taustiņu."
+"Ja atzīmēts, nospiežot taustiņu „Home“, kursors izlaidīs atstarpes un pāries "
+"uz rindas teksta sākumu. Tas pats attiecas uz taustiņu „End“."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSmartHome)
 #: dialogs/navigationconfigwidget.ui:38
@@ -1433,15 +1442,13 @@ msgstr "„&PageUp“/„PageDown“ pārvieto kursoru"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkCamelCursor)
 #: dialogs/navigationconfigwidget.ui:55
-#, fuzzy, kde-format
-#| msgid ""
-#| "Selects whether cursor jumps full words or breaks at camel case humps."
+#, kde-format
 msgid ""
 "Selects whether cursor stops at camel case humps and underscores within a "
 "word."
 msgstr ""
-"Nosaka, vai kursors pārvietojas pa pilniem vārdiem vai apstājas pie lielā "
-"burta vārdā."
+"Nosaka, vai kursors apstājas pie lielajiem burtiem („camelCase“) un "
+"pasvītrojumiem vārda iekšienē."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCamelCursor)
 #: dialogs/navigationconfigwidget.ui:58
@@ -1449,6 +1456,8 @@ msgstr ""
 msgid ""
 "Stop at 'camelCase' and 'snake_case' subwords when moving the cursor by word"
 msgstr ""
+"Pārvietojot kursoru pa vārdiem, apstāties pie „camelCase“ un „snake_case“ "
+"apakšvārdiem"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAutoCenterCursor)
 #: dialogs/navigationconfigwidget.ui:79
@@ -1498,7 +1507,7 @@ msgstr "Teksta iezīmēšanas režīms:"
 #: mode/katemodemanager.cpp:161
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbTextSelectionMode)
 #: dialogs/navigationconfigwidget.ui:144
@@ -1519,8 +1528,8 @@ msgid ""
 "When selected, composed characters are removed with their diacritics instead "
 "of only removing the base character. This is useful for Indic locales."
 msgstr ""
-"Ja atļauts, rakstzīmes ar diakritiskajām zīmēm tiek dzēstas kopā ar šīm "
-"zīmēm, bet ne tikai dzēsta pamata rakstzīme. Noderīgi indiešu valodu lokālēm."
+"Ja atzīmēts, saliktās rakstzīmes tiek dzēstas kopā ar diakritiskajām zīmēm, "
+"nevis tiek dzēsta tikai pamata rakstzīme. Noderīgi indiešu valodu lokālēm."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkBackspaceRemoveComposed)
 #: dialogs/navigationconfigwidget.ui:177
@@ -1539,13 +1548,13 @@ msgstr "Atļaut iet uz riņķi cauri grāmatzīmēm"
 #: dialogs/navigationconfigwidget.ui:194
 #, kde-format
 msgid "Multicursor"
-msgstr "Vairāku kursoru"
+msgstr "Vairāki kursori"
 
 #. i18n: ectx: property (text), widget (QLabel, lblMulticursormodifiers)
 #: dialogs/navigationconfigwidget.ui:200
 #, kde-format
 msgid "Multiple Cursor Modifiers"
-msgstr "Vairāku kursoru modifikatori"
+msgstr "Vairāku kursoru modificētājtaustiņi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoReloadVersionControl)
 #: dialogs/opensaveconfigadvwidget.ui:34
@@ -1563,7 +1572,7 @@ msgstr "Automātiski pārlādēt datnes, tām ārēji mainoties"
 #: dialogs/opensaveconfigadvwidget.ui:48
 #, kde-format
 msgid "Write a backup file on save for:"
-msgstr "Rakstīt dublējumkopiju, saglabājot:"
+msgstr "Rakstīt dublējumu, saglabājot:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkBackupLocalFiles)
 #: dialogs/opensaveconfigadvwidget.ui:55
@@ -1572,8 +1581,7 @@ msgid ""
 "If this option is enabled, backups for local files will be created when "
 "saving."
 msgstr ""
-"Ja ieslēgta šī opcija, lokālajām datnēm saglabājot tiks izveidota "
-"dublējumkopija."
+"Ja ieslēgta šī opcija, lokālajām datnēm saglabājot tiks izveidots dublējums."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkBackupLocalFiles)
 #: dialogs/opensaveconfigadvwidget.ui:58
@@ -1588,8 +1596,8 @@ msgid ""
 "If this option is enabled, backups for remote files will be created when "
 "saving."
 msgstr ""
-"Ja ieslēgta šī opcija, saglabājot attālinātās datnes, tiks izveidota "
-"rezerves kopija."
+"Ja ieslēgta šī opcija, saglabājot attālinātās datnes, tiks izveidots "
+"dublējums."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkBackupRemoteFiles)
 #: dialogs/opensaveconfigadvwidget.ui:68
@@ -1607,7 +1615,7 @@ msgstr "Dublējumkopiju datņu prefikss:"
 #: dialogs/opensaveconfigadvwidget.ui:85
 #, kde-format
 msgid "Enter the prefix to prepend to the backup file names."
-msgstr "Ievadiet prefiksu, ko pievienot dublējumkopijas datnes nosaukumam."
+msgstr "Ievadiet prefiksu, ko pievienot dublējuma datnes nosaukumam."
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/opensaveconfigadvwidget.ui:92
@@ -1619,13 +1627,13 @@ msgstr "Dublējumkopiju datņu sufikss:"
 #: dialogs/opensaveconfigadvwidget.ui:102
 #, kde-format
 msgid "Enter the suffix to append to the backup file names."
-msgstr "Ievadiet sufiksu, ko pievienot dublējumkopijas datnes nosaukumam."
+msgstr "Ievadiet sufiksu, ko pievienot dublējuma datnes nosaukumam."
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:109
 #, kde-format
 msgid "Swap file mode:"
-msgstr "Mijmaiņas datnes režīms:"
+msgstr "Maiņatmiņas datnes režīms:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:125
@@ -1637,19 +1645,19 @@ msgstr "Ieslēgts, saglabāt noklusējuma mapē"
 #: dialogs/opensaveconfigadvwidget.ui:130
 #, kde-format
 msgid "Enabled, Store In Custom Directory"
-msgstr "Ieslēgs, saglabāt pielāgotā mapē"
+msgstr "Ieslēgts, saglabāt pielāgotā mapē"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapDirectory)
 #: dialogs/opensaveconfigadvwidget.ui:138
 #, kde-format
 msgid "Store swap files in:"
-msgstr "Mijmaiņas datnes saglabāt:"
+msgstr "Maiņatmiņas datnes saglabāt:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapFileSync)
 #: dialogs/opensaveconfigadvwidget.ui:158
 #, kde-format
 msgid "Save swap files every:"
-msgstr "Mijmaiņas datnes saglabāt ik pēc:"
+msgstr "Maiņatmiņas datnes saglabāt ik pēc:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spbSwapFileSync)
 #: dialogs/opensaveconfigadvwidget.ui:171
@@ -1663,7 +1671,7 @@ msgstr "s"
 msgid ""
 "This string is located in katedialogs.cpp in KateSaveConfigTab's constructor."
 msgstr ""
-"Šī rinda ir atrodama „katedialogs.cpp“ datnē  „KateSaveConfigTab“ "
+"Šī rinda ir atrodama „katedialogs.cpp“ datnē „KateSaveConfigTab“ "
 "konstruktorā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkEditorConfig)
@@ -1676,7 +1684,7 @@ msgstr "Ievērot iestatījumus „.editorconfig“ datnē"
 #: dialogs/opensaveconfigadvwidget.ui:229
 #, kde-format
 msgid "Use first line of untitled documents for document name"
-msgstr ""
+msgstr "Izmantot dokumentu bez nosaukuma pirmo rindu kā dokumenta nosaukumu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbFileFormat)
 #: dialogs/opensaveconfigwidget.ui:29
@@ -1715,9 +1723,9 @@ msgid ""
 "in the open/save dialog, nor the encoding specified on command line match "
 "the content of the file, this detection will be run."
 msgstr ""
-"Ja ne standarta kodējuma izvēle, ne atvēršanas/saglabāšanas dialoglodziņā "
-"vai komandrindā norādītais kodējums neatbilst datnes saturam, tiks izmantots "
-"šis kodējums."
+"Ja ne augstāk izvēlētais standarta kodējums, ne atvēršanas/saglabāšanas "
+"dialoglodziņā, ne komandrindā norādītais kodējums neatbilst datnes saturam, "
+"tiks palaista šī noteikšana."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncodingDetection2)
 #: dialogs/opensaveconfigwidget.ui:74
@@ -1743,7 +1751,7 @@ msgstr ""
 "kodējumu, meklējot baitu secības marķieri datnes sākumā: ja tas tiks "
 "atrasts, tiks izvēlēts pareizais unikoda kodējums, bet pretējā gadījumā "
 "notiks kodējuma noteikšanas palaišana. Ja neviena no minētajām darbībām "
-"neizdosies, tiks mēģināts pielietot atkāpšanās kodējumu."
+"neizdosies, tiks mēģināts izmantot atkāpšanās kodējumu."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEOL)
 #: dialogs/opensaveconfigwidget.ui:91
@@ -1802,7 +1810,7 @@ msgstr ""
 #: dialogs/opensaveconfigwidget.ui:135
 #, kde-format
 msgid "Enable byte order mark (BOM)"
-msgstr "ieslēgt baitu secības marķieri (BOM)"
+msgstr "Ieslēgt baitu secības marķieri (BOM)"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/opensaveconfigwidget.ui:142
@@ -1880,7 +1888,7 @@ msgstr "Saglabājot pievienot jaunu rindu datnes beigās"
 #: dialogs/opensaveconfigwidget.ui:239
 #, kde-format
 msgid "Enable Auto Save (local files only)"
-msgstr "ieslēgt &automātisko pabeigšanu (tikai lokālām datnēm)"
+msgstr "Ieslēgt automātisko saglabāšanu (tikai lokālām datnēm)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbAutoSaveOnFocus)
 #: dialogs/opensaveconfigwidget.ui:254
@@ -1922,13 +1930,13 @@ msgstr "Rādīt aktīvo vārdnīcu"
 #: dialogs/statusbarconfigwidget.ui:40
 #, kde-format
 msgid "Show tab setting"
-msgstr "Rādīt ciļņu iestatījumus"
+msgstr "Rādīt tabulācijas iestatījumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowLineColumn)
 #: dialogs/statusbarconfigwidget.ui:47
 #, kde-format
 msgid "Show line column"
-msgstr "Rādīt rindu kolonnu"
+msgstr "Rādīt rindu un kolonnu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowEncoding)
 #: dialogs/statusbarconfigwidget.ui:54
@@ -1968,7 +1976,7 @@ msgstr ""
 #: dialogs/textareaappearanceconfigwidget.ui:93
 #, kde-format
 msgid "Show whitespace indicators:"
-msgstr "Ignorēt atstarpju indikatorus:"
+msgstr "Rādīt atstarpju indikatorus:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, spacesComboBox)
 #: dialogs/textareaappearanceconfigwidget.ui:109
@@ -2034,7 +2042,8 @@ msgstr "Izcelt tekstu starp izvēlētajām iekavām"
 #: dialogs/textareaappearanceconfigwidget.ui:219
 #, kde-format
 msgid "Show the matching open bracket and lines adjacent to it for context"
-msgstr "Rādīt atbilstošās atverošās iekavas un rindas tām blakus kontekstam"
+msgstr ""
+"Kontekstam rādīt atbilstošo atverošo iekavu un tai blakus esošās rindas"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkShowBracketMatchPreview)
 #: dialogs/textareaappearanceconfigwidget.ui:222
@@ -2047,13 +2056,13 @@ msgid ""
 msgstr ""
 "Ieslēdzot, redaktors parāda rindu priekšskatījumu pie atverošajām iekavām. "
 "Tas var palīdzēt ātri noskaidrot aizverošās iekavas kontekstu — īpaši garu "
-"funkciju/klašu deklarāciju un dziļi iekavu līmeņu gadījumā"
+"funkciju/klašu deklarāciju un dziļi ligzdotu „if“ bloku gadījumā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowBracketMatchPreview)
 #: dialogs/textareaappearanceconfigwidget.ui:225
 #, kde-format
 msgid "Show preview of matching open bracket"
-msgstr "Atvērt atbilstošās atverošās iekavās priekšskatījumu"
+msgstr "Rādīt atbilstošās atverošās iekavas priekšskatījumu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkAnimateBracketMatching)
 #: dialogs/textareaappearanceconfigwidget.ui:232
@@ -2074,7 +2083,8 @@ msgstr ""
 #: dialogs/textareaappearanceconfigwidget.ui:238
 #, kde-format
 msgid "Flash matching bracket when cursor moves to other bracket in pair"
-msgstr "Iezīmēt atbilstošo iekavu, kad kursors pāriet pāri otrai iekavai"
+msgstr ""
+"Likt mirgot atbilstošajai iekavai, kad kursors pāriet uz otru pāra iekavu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/textareaappearanceconfigwidget.ui:261
@@ -2098,7 +2108,7 @@ msgstr "Rādīt vārdu skaitu"
 #: dialogs/textareaappearanceconfigwidget.ui:278
 #, kde-format
 msgid "Show/hide line count in status bar"
-msgstr "Rādīt/slēpt vārdu skaitu statusa joslā"
+msgstr "Rādīt/slēpt rindu skaitu statusa joslā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowLineCount)
 #: dialogs/textareaappearanceconfigwidget.ui:281 view/katestatusbar.cpp:254
@@ -2123,14 +2133,14 @@ msgid ""
 msgstr ""
 "Ieslēdzot šo iestatījumu, redaktora skats automātiski sakļaus\n"
 "komentāru bloku, kas sākas dokumenta pirmajā rindā. Tas ir\n"
-"noderīgi, lai paslēpu licences galvenes, kas paraksti atrodas\n"
+"noderīgi, lai paslēptu licences galvenes, kas parasti atrodas\n"
 "datņu sākumā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbxWordWrap)
 #: dialogs/textareaappearanceconfigwidget.ui:337
 #, kde-format
 msgid "Dynamic Word Wrap:"
-msgstr "Dinamiskā teksta aplaušana"
+msgstr "Dinamiskā teksta aplaušana:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkDynWrapAtStaticMarker)
 #: dialogs/textareaappearanceconfigwidget.ui:344
@@ -2274,7 +2284,7 @@ msgid ""
 msgstr ""
 "Datne „%1“ tika atvērta, bet tā saturēja rindas, kas ir garākas par "
 "iestatīto rindu garumu (vairāk nekā %2 rakstzīmes).<br />Garākā no rindām "
-"bija %3  rakstzīmes gara.<br />Rindas, kuru garums pārsniedza atļauto, ir "
+"bija %3 rakstzīmes gara.<br/>Rindas, kuru garums pārsniedza atļauto, ir "
 "aplauztas, un dokuments ir atvērts „tikai lasīt“ režīmā, jo saglabāšana "
 "izmainīs tā saturu."
 
@@ -2294,13 +2304,13 @@ msgid ""
 "Do you really want to save this unmodified file? You could overwrite changed "
 "data in the file on disk."
 msgstr ""
-"Vai tiešām vēlaties saglabāt šo nemainīto datni? Jūs varat pārrakstīt citā "
-"programmā izmainītus datus."
+"Vai tiešām vēlaties saglabāt šo nemainīto datni? Jūs varat pārrakstīt diskā "
+"esošajā datnē mainītos datus."
 
 #: document/katedocument.cpp:2508
 #, kde-format
 msgid "Trying to Save Unmodified File"
-msgstr "Mēģina saglabāt nemainītu datni."
+msgstr "Mēģinājums saglabāt nemainītu datni"
 
 #: document/katedocument.cpp:2509 document/katedocument.cpp:2520
 #: document/katedocument.cpp:2536
@@ -2343,9 +2353,10 @@ msgid ""
 "the file is successfully written."
 msgstr ""
 "Dokumentu neizdevās saglabāt, jo nevarēja rakstīt „%1“.\n"
-"\n"
 "Pārbaudiet, vai jums ir rakstīšanas atļauja šai datnei un vai diskā pietiek "
-"brīvas vietas."
+"brīvas vietas.\n"
+"Oriģinālā datne var būt pazaudēta vai bojāta. Neizejiet no lietotnes, kamēr "
+"datne nav veiksmīgi ierakstīta."
 
 #: document/katedocument.cpp:2725
 #, kde-format
@@ -2355,14 +2366,14 @@ msgid ""
 "that the media you write to is full or the directory of the file is read-"
 "only for you."
 msgstr ""
-"Neizdevās izveidot datnes „%1“ rezerves kopiju pirms saglabāšanas. Ja "
-"gadīsies kļūda saglabāšanas laikā, varat zaudēt šīs datnes saturu. "
-"Iespējamie iemesli — datu nesējs ir pilns vai datnes mape ir tikai lasāma."
+"Neizdevās izveidot datnes „%1“ dublējumu pirms saglabāšanas. Ja gadīsies "
+"kļūda saglabāšanas laikā, varat zaudēt šīs datnes saturu. Iespējamie iemesli "
+"— datu nesējs ir pilns vai datnes mape ir tikai lasāma."
 
 #: document/katedocument.cpp:2729
 #, kde-format
 msgid "Failed to create backup copy."
-msgstr "Neizdevās izveidot rezerves kopiju."
+msgstr "Neizdevās izveidot dublējumu."
 
 #: document/katedocument.cpp:2730
 #, kde-format
@@ -2382,15 +2393,14 @@ msgid "Close Nevertheless"
 msgstr "Tomēr aizvērt"
 
 #: document/katedocument.cpp:4644
-#, fuzzy, kde-format
-#| msgid "Untitled"
+#, kde-format
 msgid "Untitled (%1)"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma (%1)"
 
 #: document/katedocument.cpp:4646
 #, kde-format
 msgid "Untitled"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma"
 
 #: document/katedocument.cpp:4826
 #, kde-format
@@ -2407,16 +2417,22 @@ msgid ""
 "\n"
 "Close the other document and save?"
 msgstr ""
+"Datne „%1“ jau ir atvērta citā dokumentā.\n"
+"\n"
+"Saglabājot šo dokumentu tur, vienai datnei būtu divi dokumenti, un, "
+"saglabājot vienu no tiem, tiktu pārrakstītas otra izmaiņas.\n"
+"\n"
+"Aizvērt otru dokumentu un saglabāt?"
 
 #: document/katedocument.cpp:5073
 #, kde-format
 msgid "File Already Open"
-msgstr ""
+msgstr "Datne jau ir atvērta"
 
 #: document/katedocument.cpp:5074
 #, kde-format
 msgid "Close Other && Save"
-msgstr ""
+msgstr "Aizvērt otru un saglabāt"
 
 #: document/katedocument.cpp:5086
 #, kde-format
@@ -2449,7 +2465,7 @@ msgid ""
 "application=katepart&branch=stable5&path=config-variables.html#variable-"
 "remove-trailing-spaces"
 msgstr ""
-"Tiek izmantots novecojis režīms „remove-trailing-space“. Aizvietojiet to ar "
+"Tiek izmantots novecojis režīms „remove-trailing-space“. Aizstājiet to ar "
 "„remove-trailing-spaces modified;“, skatiet https://docs.kde.org/?"
 "application=katepart&branch=stable5&path=config-variables.html#variable-"
 "remove-trailing-spaces"
@@ -2462,20 +2478,20 @@ msgid ""
 "application=katepart&branch=stable5&path=config-variables.html#variable-"
 "remove-trailing-spaces"
 msgstr ""
-"Tiek izmantots novecojis režīms „remove-trailing-space-save“. Aizvietojiet "
-"to ar „remove-trailing-spaces all;“, skatiet https://docs.kde.org/?"
+"Tiek izmantots novecojis režīms „replace-trailing-space-save“. Aizstājiet to "
+"ar „remove-trailing-spaces all;“, skatiet https://docs.kde.org/?"
 "application=katepart&branch=stable5&path=config-variables.html#variable-"
 "remove-trailing-spaces"
 
 #: document/katedocument.cpp:5745
 #, kde-format
 msgid "The file '%1' was modified on disk."
-msgstr "Datni „%1“ izmainīja cita programma."
+msgstr "Datne „%1“ diskā tika mainīta."
 
 #: document/katedocument.cpp:5747
 #, kde-format
 msgid "The file '%1' was deleted or moved on disk."
-msgstr "Datni „%1“ diskā izdzēsa vai pārvietoja cita programma."
+msgstr "Datne „%1“ diskā tika izdzēsta vai pārvietota."
 
 #: document/katedocument.cpp:6083
 #, kde-format
@@ -2514,21 +2530,19 @@ msgstr "IEVIETOT"
 #: inputmode/katenormalinputmodefactory.cpp:29
 #, kde-format
 msgid "Normal Mode"
-msgstr "Normālais režīms"
+msgstr "Parastais režīms"
 
 #: inputmode/kateviinputmode.cpp:33
-#, fuzzy, kde-format
-#| msgid "VI: INSERT MODE"
+#, kde-format
 msgctxt "The INSERT mode of VI"
 msgid "VI: INSERT"
-msgstr "VI: IEVIETOŠANAS REŽĪMS"
+msgstr "VI: IEVIETOT"
 
 #: inputmode/kateviinputmode.cpp:36
-#, fuzzy, kde-format
-#| msgid "VI: NORMAL MODE"
+#, kde-format
 msgctxt "The NORMAL mode of VI"
 msgid "VI: NORMAL"
-msgstr "VI: NORMĀLAIS REŽĪMS"
+msgstr "VI: PARASTAIS"
 
 #: inputmode/kateviinputmode.cpp:39
 #, kde-format
@@ -2543,12 +2557,12 @@ msgstr "VI: VIZUĀLS BLOKS"
 #: inputmode/kateviinputmode.cpp:45
 #, kde-format
 msgid "VI: VISUAL LINE"
-msgstr "VI: VIZUĀLS RINDA"
+msgstr "VI: VIZUĀLĀ RINDA"
 
 #: inputmode/kateviinputmode.cpp:48
 #, kde-format
 msgid "VI: REPLACE"
-msgstr "VI: AIZVIETOT"
+msgstr "VI: AIZSTĀT"
 
 #: inputmode/kateviinputmode.cpp:150
 #, kde-format
@@ -2574,7 +2588,7 @@ msgstr "<Nemainīts>"
 #: mode/katemodeconfigpage.cpp:57
 #, kde-format
 msgid "Use Default"
-msgstr "Lietot noklusēto"
+msgstr "Lietot noklusējumu"
 
 #: mode/katemodeconfigpage.cpp:98 mode/katemodeconfigpage.cpp:240
 #, kde-format
@@ -2644,7 +2658,7 @@ msgctxt ""
 "translation doesn't have more than 34 characters, since the menu where it's "
 "displayed is small and fixed."
 msgid "Best Search Matches"
-msgstr "Labākās atbildības"
+msgstr "Labākās atbilstības"
 
 #: printing/printconfigwidgets.cpp:36
 #, kde-format
@@ -2760,8 +2774,8 @@ msgid ""
 msgstr ""
 "<ul><li><tt>%u</tt>: pašreizējā lietotāja vārds</li><li><tt>%d</tt>: pilns "
 "datums/laiks īsajā formātā</li><li><tt>%D</tt>: pilns datums/laiks garajā "
-"formātā </li><li><tt>%h</tt>: pašreizējais laiks</li><li><tt>%y</tt>: "
-"pašreizējais laiks īsajā formātā</li><li><tt>%Y</tt>: pašreizējais laiks "
+"formātā</li><li><tt>%h</tt>: pašreizējais laiks</li><li><tt>%y</tt>: "
+"pašreizējais datums īsajā formātā</li><li><tt>%Y</tt>: pašreizējais datums "
 "garajā formātā</li><li><tt>%f</tt>: datnes nosaukums</li><li><tt>%U</tt>: "
 "pilns dokumenta URL</li><li><tt>%p</tt>: lapas numurs</li><li><tt>%P</tt>: "
 "kopējais lapu skaits</li></ul><br />"
@@ -2774,7 +2788,7 @@ msgstr "<p>Lapas kājenes formāts. Varat izmantot šādas birkas:</p>"
 #: printing/printconfigwidgets.cpp:352
 #, kde-format
 msgid "Add Placeholder..."
-msgstr "Pievienot vietturi..."
+msgstr "Pievienot vietturi…"
 
 #: printing/printconfigwidgets.cpp:354
 #, kde-format
@@ -2883,7 +2897,7 @@ msgid ""
 "may be useful if your color theme is designed for a dark background.</p>"
 msgstr ""
 "<p>Ja ieslēgts, tiks izmantota redaktora fona krāsa.</p><p>Tas var noderēt, "
-"ja jūsu krāsu motīvs ir paredzēta tumšam fonam.</p>"
+"ja jūsu krāsu motīvs ir paredzēts tumšam fonam.</p>"
 
 #: printing/printconfigwidgets.cpp:552
 #, kde-format
@@ -2950,7 +2964,7 @@ msgstr "Emmet"
 #, kde-format
 msgctxt "Script command name"
 msgid "Wrap with Tag"
-msgstr "Aplauzt ar birku"
+msgstr "Ietvert birkā"
 
 #: script/data/commands/emmet.js:18
 #, kde-format
@@ -2962,13 +2976,13 @@ msgstr "Pārvietot kursoru uz atbilstošo birku"
 #, kde-format
 msgctxt "Script command name"
 msgid "Select HTML/XML Tag Contents Inwards"
-msgstr "Izvēlēties HTML/XML birkas saturu virzienā uz iekšu"
+msgstr "Atlasīt HTML/XML birkas saturu virzienā uz iekšu"
 
 #: script/data/commands/emmet.js:26
 #, kde-format
 msgctxt "Script command name"
 msgid "Select HTML/XML Tag Contents Outwards"
-msgstr "Izvēlēties HTML/XML birkas saturu virzienā uz āru"
+msgstr "Atlasīt HTML/XML birkas saturu virzienā uz āru"
 
 #: script/data/commands/emmet.js:30
 #, kde-format
@@ -3060,7 +3074,7 @@ msgid ""
 "Expands the abbreviation using Emmet expressions; see http://code.google.com/"
 "p/zen-coding/wiki/ZenHTMLSelectorsEn"
 msgstr ""
-"Paplašina abreviatūru, izmantot „Emmet“ izteiksmes.Skatiet http://code."
+"Izvērš saīsinājumu, izmantojot „Emmet“ izteiksmes; skatiet http://code."
 "google.com/p/zen-coding/wiki/ZenHTMLSelectorsEn"
 
 #: script/data/commands/emmet.js:97
@@ -3069,8 +3083,8 @@ msgid ""
 "Wraps the selected text in XML tags constructed from the provided Emmet "
 "expression (defaults to div)."
 msgstr ""
-"Aplauž atlasīto tekstu pie XML birkām, kas veidots no sniegtajām „Emmet“ "
-"izteiksmēm (noklusējums ir „div“)."
+"Ietver atlasīto tekstu XML birkās, kas veidotas no norādītās „Emmet“ "
+"izteiksmes (noklusējums ir „div“)."
 
 #: script/data/commands/emmet.js:98
 #, kde-format
@@ -3082,21 +3096,19 @@ msgstr "Pārvieto kursoru līdz pašreizējās birkas pārim"
 msgid ""
 "Select contents of HTML/XML tag, moving inward on continuous invocations"
 msgstr ""
-"Atlasa HTML/XML birkas saturu, pārvietojot uz iekšu un veicot nepārtrauktu "
-"palaišanu"
+"Atlasa HTML/XML birkas saturu, ar katru nākamo izsaukumu virzoties uz iekšu"
 
 #: script/data/commands/emmet.js:100
 #, kde-format
 msgid ""
 "Select contents of HTML/XML tag, moving outwards on continuous invocations"
 msgstr ""
-"Atlasa HTML/XML birkas saturu, pārvietojoties uz āru un veicot nepārtrauktu "
-"palaišanu"
+"Atlasa HTML/XML birkas saturu, ar katru nākamo izsaukumu virzoties uz āru"
 
 #: script/data/commands/emmet.js:101
 #, kde-format
 msgid "Move to the next edit point (tag or empty attribute)."
-msgstr "Pārvietoties un nākamo rediģēšanas punktu (birku vai tukšu atribūtu)."
+msgstr "Pārvietoties uz nākamo rediģēšanas punktu (birku vai tukšu atribūtu)."
 
 #: script/data/commands/emmet.js:102
 #, kde-format
@@ -3117,7 +3129,7 @@ msgstr "Atlasīt iepriekšējo rediģēšanas punktu (birku vai tukšu atribūtu
 #: script/data/commands/emmet.js:105
 #, kde-format
 msgid "Toggle comment of current tag or CSS selector"
-msgstr "Pārslēgt pašreizējās birkas vai CSS sektora komentāru"
+msgstr "Pārslēgt pašreizējās birkas vai CSS selektora komentāru"
 
 #: script/data/commands/emmet.js:106
 #, kde-format
@@ -3168,7 +3180,7 @@ msgstr "Palielināt skaitli zem kursora par 0,1"
 #, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Previous Matching Indent"
-msgstr "Pārvietojot kursoru uz iepriekšējo atbilstošo atkāpi"
+msgstr "Pārvietot kursoru uz iepriekšējo atbilstošo atkāpi"
 
 #: script/data/commands/jumpMatchingIndent.js:11
 #: script/data/commands/jumpMatchingIndent.js:16
@@ -3184,7 +3196,7 @@ msgstr "Navigācija"
 #, kde-format
 msgctxt "Script command name"
 msgid "Move Cursor to Next Matching Indent"
-msgstr "Pārvietot kursoru uz nākamo atbilstošo atbilsmi"
+msgstr "Pārvietot kursoru uz nākamo atbilstošo atkāpi"
 
 #: script/data/commands/jumpMatchingIndent.js:19
 #, kde-format
@@ -3222,13 +3234,13 @@ msgstr "Pārvietot kursoru uz iepriekšējo tukšo rindu"
 #, kde-format
 msgctxt "Script command name"
 msgid "Go to Next Paragraph"
-msgstr "Iet uz nākamo paragrāfi"
+msgstr "Iet uz nākamo rindkopu"
 
 #: script/data/commands/navigation.js:13
 #, kde-format
 msgctxt "Script command name"
 msgid "Go to Previous Paragraph"
-msgstr "Iet uz iepriekšējo paragrāfu"
+msgstr "Iet uz iepriekšējo rindkopu"
 
 #: script/data/commands/utils.js:9
 #, kde-format
@@ -3341,8 +3353,8 @@ msgid ""
 "a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 msgstr ""
 "Kārtot izvēlēto tekstu vai visu dokumentu dabiskā kārtībā.<br>Piemērs, kurā "
-"parādās atšķirība no parastās kārtošanas metodes:<br>sort(a10, a1,a2) => a1, "
-"a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
+"parādās atšķirība no parastās kārtošanas metodes:<br>sort(a10, a1, a2) => "
+"a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 
 #: script/data/commands/utils.js:420
 #, kde-format
@@ -3390,10 +3402,10 @@ msgid ""
 "same column."
 msgstr ""
 "Šī komanda līdzina rindas atlasītajā blokā vai visā dokumentā kolonnā, kas "
-"ir norādīta ar parametrā sniegtu regulāro izteiksmi.<br><br>Jā norādīsit "
+"ir norādīta ar parametrā sniegtu regulāro izteiksmi.<br><br>Ja norādīsit "
 "tukšu šablonu, redaktors pēc noklusējuma tekstu līdzinās pie pirmās "
-"rakstzīmes, kad nav atstarpe.<br>Ja šablonam ir atbilsme, tiks veidotas "
-"atstarpes līdz šai atbilsmei.<br><br><i>Piemēri:</i>:<br>„<code>alignon-</"
+"rakstzīmes, kas nav atstarpe.<br>Ja šablonā ir tverošā grupa, līdzināšana "
+"notiks pie tvertās atbilsmes.<br><br><i>Piemēri</i>:<br>„<code>alignon -</"
 "code>“ ievietos atstarpes pirms katras rindas pirmā „-“, lai tos izlīdzinātu "
 "vienā kolonnā<br>„<code>alignon :\\s+(.)</code>“ ievietos atstarpes pirms "
 "pirmās rakstzīmes, kas nav atstarpe un kas nāk pēc kola, lai tos izlīdzinātu "
@@ -3409,7 +3421,7 @@ msgid ""
 "this to achieve the same:<br><code>each 'lines.join(\", \")'</code>"
 msgstr ""
 "Dodot „JavaScript“ funkciju kā parametru, izsaukt to (izvēlēto) rindu "
-"sarakstam un aizvietot šīs rindas ar izsaukuma atgriezto vērtību. "
+"sarakstam un aizstāt šīs rindas ar atpakaļizsaukuma atgriezto vērtību. "
 "<br>Piemērs (savienot iezīmētās rindas):<br><code>each 'function(lines)"
 "{return lines.join(\", \");}'</code><br>Lai ietaupītu laiku, varat rakstīt "
 "arī šādi:<br><code>each 'lines.join(\", \")'</code>"
@@ -3424,8 +3436,8 @@ msgid ""
 "this to achieve the same:<br><code>filter 'line.length > 0'</code>"
 msgstr ""
 "Dodot „JavaScript“ funkciju kā parametru, izsaukt to (iezīmētu) rindu "
-"sarakstam un aizvietot tās rindas, kur izsaukums atgriež „aplams“. "
-"<br>Piemērs (skatiet arī <code>rmblank</code>):<br><code> filter 'function(l)"
+"sarakstam un izņemt tās rindas, kurām atpakaļizsaukums atgriež „false“. "
+"<br>Piemērs (skatiet arī <code>rmblank</code>):<br><code>filter 'function(l)"
 "{return l.length > 0;}'</code><br>Lai ietaupītu laiku, varat darīt arī šādi:"
 "<br><code>filter 'line.length > 0'</code>"
 
@@ -3440,10 +3452,10 @@ msgid ""
 "+/, \"\")'</code>"
 msgstr ""
 "Dodot „JavaScript“ funkciju kā parametru, izsaukt to (iezīmētu) rindu "
-"sarakstam un aizvietot rindu ar izsaukuma atgriezto vērtību. <br>Piemērs "
-"(skatiet arī <code>ltrim</code>):<br><code>map 'function(line) {return line."
-"replace(/^\\s+/, \"\");}'</code><br>Īsākā pierakstā to pašu varat panākt ar:"
-"<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
+"sarakstam un aizstāt rindu ar atpakaļizsaukuma atgriezto vērtību. "
+"<br>Piemērs (skatiet arī <code>ltrim</code>):<br><code>map 'function(line) "
+"{return line.replace(/^\\s+/, \"\");}'</code><br>Īsākā pierakstā to pašu "
+"varat panākt ar:<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
 #: script/data/commands/utils.js:440
 #, kde-format
@@ -3467,7 +3479,7 @@ msgstr ""
 #: script/data/commands/utils.js:448
 #, kde-format
 msgid "Reverse action of URI encode."
-msgstr "URI kodējuma apgrieztā darbība"
+msgstr "URI kodējuma apgrieztā darbība."
 
 #: script/data/commands/utils.js:450
 #, kde-format
@@ -3475,9 +3487,9 @@ msgid ""
 "Select text forward from current cursor position to the first occurrence of "
 "the given argument after it (or the end of the current line by default)."
 msgstr ""
-"Atlasiet tekstu uz priekšu no pašreizējās kursora pozīcijas līdz dotā "
-"parametra pirmajai atrašanās vietai (vai līdz rindas beigām (pēc "
-"noklusējuma))."
+"Atlasīt tekstu uz priekšu no pašreizējās kursora pozīcijas līdz dotā "
+"parametra pirmajai atrašanās vietai aiz tās (vai pēc noklusējuma līdz "
+"pašreizējās rindas beigām)."
 
 #: script/data/commands/utils.js:452
 #, kde-format
@@ -3486,9 +3498,9 @@ msgid ""
 "the given argument before it (or the beginning of the current line by "
 "default)."
 msgstr ""
-"Atlasiet tekstu uz aizmuguri no pašreizējās kursora pozīcijas līdz dotā "
-"parametra pirmajai atrašanās vietai (vai līdz rindas beigām (pēc "
-"noklusējuma))."
+"Atlasīt tekstu atpakaļ no pašreizējās kursora pozīcijas līdz dotā parametra "
+"pēdējai atrašanās vietai pirms tās (vai pēc noklusējuma līdz pašreizējās "
+"rindas sākumam)."
 
 #: script/data/indentation/ada.js:2
 #, kde-format
@@ -3512,7 +3524,7 @@ msgstr "„C++/boost“ stils"
 #, kde-format
 msgctxt "Autoindent mode"
 msgid "C Style"
-msgstr "C stila"
+msgstr "C stils"
 
 #: script/data/indentation/haskell.js:2
 #, kde-format
@@ -3578,7 +3590,7 @@ msgstr "Ruby"
 #, kde-format
 msgctxt "Autoindent mode"
 msgid "XML Style"
-msgstr "XML stila"
+msgstr "XML stils"
 
 #: script/katecommandlinescript.cpp:37
 #, kde-format
@@ -3633,16 +3645,16 @@ msgstr "Nav atrasta komanda: %1"
 #: search/katesearchbar.cpp:73
 #, kde-format
 msgid "Add..."
-msgstr "Pievienot..."
+msgstr "Pievienot…"
 
 #: search/katesearchbar.cpp:303
 #, kde-format
 msgctxt "short translation"
 msgid "1 replacement made"
 msgid_plural "%1 replacements made"
-msgstr[0] "Veikta %1 aizvietošana"
-msgstr[1] "Veiktas %1 aizvietošanas"
-msgstr[2] "Veikts %1 aizvietošanu"
+msgstr[0] "Veikta %1 aizstāšana"
+msgstr[1] "Veiktas %1 aizstāšanas"
+msgstr[2] "Veikts %1 aizstāšanu"
 
 #: search/katesearchbar.cpp:305
 #, kde-format
@@ -3689,10 +3701,9 @@ msgid "SearchHighLight"
 msgstr "Meklēšanas izcelšana"
 
 #: search/katesearchbar.cpp:1141 search/katesearchbar.cpp:1758
-#, fuzzy, kde-format
-#| msgid "Clear Dictionary Ranges"
+#, kde-format
 msgid "Clear history"
-msgstr "Notīrīt vārdnīcu diapazonus"
+msgstr "Notīrīt vēsturi"
 
 #: search/katesearchbar.cpp:1171
 #, kde-format
@@ -3817,7 +3828,7 @@ msgstr "Oktāla rakstzīme 000 līdz 377 (2^8-1)"
 #: search/katesearchbar.cpp:1226
 #, kde-format
 msgid "Hex character 0000 to FFFF (2^16-1)"
-msgstr "Heksadecimālas rakstzīme 0000 līdz FFFF (2^16-1)"
+msgstr "Heksadecimāla rakstzīme 0000 līdz FFFF (2^16-1)"
 
 #: search/katesearchbar.cpp:1227
 #, kde-format
@@ -3867,17 +3878,17 @@ msgstr "Beigt burtu reģistra pārveidošanu"
 #: search/katesearchbar.cpp:1246
 #, kde-format
 msgid "Lowercase first character conversion"
-msgstr "Mazo pirmo burtu pārveidošana"
+msgstr "Pirmā burta pārveidošana uz mazo burtu"
 
 #: search/katesearchbar.cpp:1247
 #, kde-format
 msgid "Uppercase first character conversion"
-msgstr "Lielo pirmo burtu pārveidošana"
+msgstr "Pirmā burta pārveidošana uz lielo burtu"
 
 #: search/katesearchbar.cpp:1248
 #, kde-format
 msgid "Replacement counter (for Replace All)"
-msgstr "Aizvietošanas skaitītājs (iespējai „Aizvietot visus“)"
+msgstr "Aizstāšanas skaitītājs (iespējai „Aizstāt visus“)"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: search/searchbarincremental.ui:50
@@ -3915,7 +3926,7 @@ msgstr "Reģistrjutīga atbilstība"
 #: search/searchbarincremental.ui:146
 #, kde-format
 msgid "Switch to power search and replace bar"
-msgstr "Pārslēgt uz paplašināto meklēšanas un aizvietošanas joslu"
+msgstr "Pārslēgt uz paplašināto meklēšanas un aizstāšanas joslu"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: search/searchbarpower.ui:50
@@ -3927,7 +3938,7 @@ msgstr "&Meklēt:"
 #: search/searchbarpower.ui:63
 #, kde-format
 msgid "Rep&lace:"
-msgstr "&Aizvietot:"
+msgstr "&Aizstāt:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: search/searchbarpower.ui:76
@@ -3957,7 +3968,7 @@ msgstr "Veseli vārdi"
 #: search/searchbarpower.ui:123
 #, kde-format
 msgid "Escape sequences"
-msgstr "Atsoļa virknes"
+msgstr "Atsoļa secības"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchMode)
 #: search/searchbarpower.ui:128
@@ -3975,26 +3986,26 @@ msgstr "Meklēt tikai izvēlētajā tekstā"
 #: search/searchbarpower.ui:195
 #, kde-format
 msgid "Replace next match"
-msgstr "Aizvietot nākamo atbilstību"
+msgstr "Aizstāt nākamo atbilstību"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceNext)
 #. i18n: ectx: property (text), widget (QPushButton, m_replaceBtn)
 #: search/searchbarpower.ui:198 spellcheck/spellcheckbar.ui:130
 #, kde-format
 msgid "&Replace"
-msgstr "&Aizvietot"
+msgstr "&Aizstāt"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, replaceAll)
 #: search/searchbarpower.ui:224
 #, kde-format
 msgid "Replace all matches"
-msgstr "Aizvietot visas atbilstības"
+msgstr "Aizstāt visas atbilstības"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceAll)
 #: search/searchbarpower.ui:227
 #, kde-format
 msgid "Replace &All"
-msgstr "Aizvietot &visus"
+msgstr "Aizstāt &visus"
 
 #. i18n: ectx: property (text), widget (QPushButton, findAll)
 #: search/searchbarpower.ui:234
@@ -4018,7 +4029,7 @@ msgstr "Pārslēgties uz inkrementālo meklēšanas joslu"
 #: search/searchbarpower.ui:314
 #, kde-format
 msgid "Text to replace with"
-msgstr "Aizvietošanas teksts"
+msgstr "Aizstāšanas teksts"
 
 #: spellcheck/spellcheckbar.cpp:148
 #, kde-format
@@ -4069,7 +4080,7 @@ msgstr ""
 "<b>Ignorēt visus</b>.</p>\n"
 "<p>Tomēr, ja vārds ir nepareizi uzrakstīts, varat sarakstā meklēt pareizo "
 "vārdu. Ja nevarat to atrast, rakstiet to teksta lauciņā un spiediet "
-"<b>Aizvietot</b> vai <b>Aizvietot visus</b>.</p>\n"
+"<b>Aizstāt</b> vai <b>Aizstāt visus</b>.</p>\n"
 "</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
@@ -4133,16 +4144,16 @@ msgstr ""
 "<qt>\n"
 "<p>Ja nezināmais vārds ir nepareizi uzrakstīts vārds, labojiet to te vai "
 "atlasiet vārdu sarakstā.</p>\n"
-"<p>Pēc tam varat spiest uz <b>Aizvietot</b>, ja vēlaties labot šo vārdu "
-"tikai šajā vietā, vai uz<b>Aizvietot visus</b>, ja vēlaties aizvietošanu "
-"piemērot visās vietās, kur šis vārds atkārtojas.</p>\n"
+"<p>Pēc tam varat spiest uz <b>Aizstāt</b>, ja vēlaties labot šo vārdu tikai "
+"šajā vietā, vai uz <b>Aizstāt visus</b>, ja vēlaties aizstāšanu piemērot "
+"visās vietās, kur šis vārds atkārtojas.</p>\n"
 "</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #: spellcheck/spellcheckbar.ui:92
 #, kde-format
 msgid "Replace with:"
-msgstr "Aizvietot ar:"
+msgstr "Aizstāt ar:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_suggestBtn)
 #: spellcheck/spellcheckbar.ui:118
@@ -4160,8 +4171,8 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"<p>Spiediet te, lai aizvietotu šo vietas, kurā šis vārds atkārtojas, ar "
-"tekstu rediģēšanas lauciņā (pa kreisi).</p>\n"
+"<p>Spiediet te, lai aizstātu šo nezināmā teksta gadījumu ar tekstu "
+"rediģēšanas lauciņā augstāk (pa kreisi).</p>\n"
 "</qt>"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, m_skipBtn)
@@ -4243,7 +4254,7 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"<p>Spiediet te, lai aizvietotu visas vietas, kurās šis vārds atkārtojas, ar "
+"<p>Spiediet te, lai aizstātu visas vietas, kurās šis vārds atkārtojas, ar "
 "tekstu rediģēšanas lauciņā (pa kreisi).</p>\n"
 "</qt>"
 
@@ -4251,7 +4262,7 @@ msgstr ""
 #: spellcheck/spellcheckbar.ui:212
 #, kde-format
 msgid "R&eplace All"
-msgstr "Aizvi&etot visus"
+msgstr "Aizs&tāt visus"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_skipAllBtn)
 #: spellcheck/spellcheckbar.ui:225
@@ -4291,7 +4302,7 @@ msgid ""
 "The diff command could not be found. Please make sure that diff(1) is "
 "installed and in your PATH."
 msgstr ""
-"Neizdevās atrast „diff“ komandu. Pārliecinieties ka „diff(1)“ ir instalēts "
+"Neizdevās atrast „diff“ komandu. Pārliecinieties, ka „diff(1)“ ir instalēts "
 "un atrodas mainīgajā PATH."
 
 #: swapfile/kateswapdiffcreator.cpp:98
@@ -4339,7 +4350,7 @@ msgstr "Konteksts"
 #, kde-format
 msgctxt "@title:column Text style"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: syntax/katestyletreewidget.cpp:136
 #, kde-format
@@ -4357,12 +4368,12 @@ msgstr "Fons"
 #, kde-format
 msgctxt "@title:column Text style"
 msgid "Background Selected"
-msgstr "Izvēlēts fons"
+msgstr "Atlasīts fons"
 
 #: syntax/katestyletreewidget.cpp:139
 #, kde-format
 msgid "Use Default Style"
-msgstr "Lietot noklusēto stilu"
+msgstr "Lietot noklusējuma stilu"
 
 #: syntax/katestyletreewidget.cpp:238
 #, kde-format
@@ -4394,7 +4405,7 @@ msgstr "Parasta &krāsa…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Selected Color…"
-msgstr "Izvēlētā krā&sa…"
+msgstr "&Atlasītā krāsa…"
 
 #: syntax/katestyletreewidget.cpp:266
 #, kde-format
@@ -4406,12 +4417,12 @@ msgstr "&Fona krāsa…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "S&elected Background Color…"
-msgstr "&Izvēlēta fona krāsa…"
+msgstr "At&lasītā fona krāsa…"
 
 #: syntax/katestyletreewidget.cpp:275
 #, kde-format
 msgid "Unset Normal Color"
-msgstr "Atstatīt normālo krāsu"
+msgstr "Atstatīt parasto krāsu"
 
 #: syntax/katestyletreewidget.cpp:278
 #, kde-format
@@ -4426,12 +4437,12 @@ msgstr "Atstatīt fona krāsu"
 #: syntax/katestyletreewidget.cpp:289
 #, kde-format
 msgid "Unset Selected Background Color"
-msgstr "Atstatīt izvēlēto fona krāsu"
+msgstr "Atstatīt atlasīto fona krāsu"
 
 #: syntax/katestyletreewidget.cpp:295
 #, kde-format
 msgid "Use &Default Style"
-msgstr "Lietot &noklusēto stilu"
+msgstr "Lietot &noklusējuma stilu"
 
 #: syntax/katestyletreewidget.cpp:408
 #, kde-format
@@ -4445,7 +4456,7 @@ msgid ""
 "\"Use Default Style\" will be automatically unset when you change any style "
 "properties."
 msgstr ""
-"„Lietot noklusēto stilu“ tiks automātiski noņemts, ja izmainīsiet kādu no "
+"„Lietot noklusējuma stilu“ tiks automātiski noņemts, ja izmainīsiet kādu no "
 "stila īpašībām."
 
 #: syntax/katestyletreewidget.cpp:643
@@ -4457,7 +4468,7 @@ msgstr "„Kate“ stili"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: syntax/katethemeconfig.cpp:49
 #, kde-format
@@ -4505,7 +4516,7 @@ msgstr "Paplašinājums"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Preprocessor"
-msgstr "Priekšapstrādātājs"
+msgstr "Priekšprocesors"
 
 #: syntax/katethemeconfig.cpp:65
 #, kde-format
@@ -4529,13 +4540,13 @@ msgstr "Speciālā rakstzīme"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "String"
-msgstr "Teksts"
+msgstr "Virkne"
 
 #: syntax/katethemeconfig.cpp:74
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Verbatim String"
-msgstr "Burtisks teksts"
+msgstr "Burtiska virkne"
 
 #: syntax/katethemeconfig.cpp:76
 #, kde-format
@@ -4642,12 +4653,12 @@ msgstr "Kļūda"
 #: syntax/katethemeconfig.cpp:162
 #, kde-format
 msgid "Use Default Colors"
-msgstr "Lietot noklusētās krāsas"
+msgstr "Lietot noklusējuma krāsas"
 
 #: syntax/katethemeconfig.cpp:182
 #, kde-format
 msgid "Editor Background Colors"
-msgstr "Rediģēt fona krāsas"
+msgstr "Redaktora fona krāsas"
 
 #: syntax/katethemeconfig.cpp:184
 #, kde-format
@@ -4700,12 +4711,12 @@ msgstr "<p>Iestata meklēšanas rezultātu fona krāsu.</p>"
 #: syntax/katethemeconfig.cpp:214
 #, kde-format
 msgid "Replace Highlight"
-msgstr "Aizvietošanas izcelšana"
+msgstr "Aizstāšanas izcelšana"
 
 #: syntax/katethemeconfig.cpp:216
 #, kde-format
 msgid "<p>Sets the background color of replaced text.</p>"
-msgstr "<p>Iestata aizvietotā teksta fona krāsu.</p>"
+msgstr "<p>Iestata aizstātā teksta fona krāsu.</p>"
 
 #: syntax/katethemeconfig.cpp:223
 #, kde-format
@@ -4744,7 +4755,8 @@ msgid ""
 "<p>This color will be used to draw the number of the current line (if "
 "enabled).</p>"
 msgstr ""
-"<p>Šī krāsa tiks izmantota, lai attēlotu rindu numurus (ja ieslēgti).</p>"
+"<p>Šī krāsa tiks izmantota, lai attēlotu pašreizējās rindas numuru (ja "
+"ieslēgts).</p>"
 
 #: syntax/katethemeconfig.cpp:247
 #, kde-format
@@ -4758,7 +4770,7 @@ msgid ""
 "icon borders, if both are enabled.</p>"
 msgstr ""
 "<p>Šī krāsa tiks izmantota, lai zīmētu līniju starp rindu numuriem un ikonu "
-"robežām (ja abi iepriekš minētie objekti ir ieslēgti).</p>"
+"joslu (ja abi iepriekš minētie objekti ir ieslēgti).</p>"
 
 #: syntax/katethemeconfig.cpp:254
 #, kde-format
@@ -4786,7 +4798,7 @@ msgstr "Koda sakļaušana"
 #: syntax/katethemeconfig.cpp:266
 #, kde-format
 msgid "<p>Sets the color of the code folding bar.</p>"
-msgstr "<p>Iestata sakļaušanas joslas fona krāsu.</p>"
+msgstr "<p>Iestata koda sakļaušanas joslas krāsu.</p>"
 
 #: syntax/katethemeconfig.cpp:271
 #, kde-format
@@ -4838,12 +4850,12 @@ msgstr "<p>Iestata tabulācijas zīmju krāsu.</p>"
 #: syntax/katethemeconfig.cpp:304
 #, kde-format
 msgid "Indentation Line"
-msgstr "Atkāpju rinda"
+msgstr "Atkāpju līnija"
 
 #: syntax/katethemeconfig.cpp:306
 #, kde-format
 msgid "<p>Sets the color of the vertical indentation lines.</p>"
-msgstr "<p>Iestata vertikālās atkāpju rindas krāsu.</p>"
+msgstr "<p>Iestata vertikālo atkāpju līniju krāsu.</p>"
 
 #: syntax/katethemeconfig.cpp:311
 #, kde-format
@@ -4864,7 +4876,7 @@ msgstr ""
 msgid "Marker Colors"
 msgstr "Marķieru krāsas"
 
-#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1528
+#: syntax/katethemeconfig.cpp:324 view/kateviewhelpers.cpp:1568
 #, kde-format
 msgid "Bookmark"
 msgstr "Grāmatzīme"
@@ -4931,7 +4943,7 @@ msgstr "Fokusēts rediģējams vietturis"
 #: syntax/katethemeconfig.cpp:367
 #, kde-format
 msgid "Not Editable Placeholder"
-msgstr "Nav rediģējama viettura"
+msgstr "Nerediģējams vietturis"
 
 #: syntax/katethemeconfig.cpp:501
 #, kde-format
@@ -4942,17 +4954,17 @@ msgid ""
 "color to edit from the popup menu.</p><p>You can unset the Background and "
 "Selected Background colors from the popup menu when appropriate.</p>"
 msgstr ""
-"<p>Šis saraksts parāda pašreizējā motīva noklusētos stilus un piedāvā "
+"<p>Šis saraksts parāda pašreizējā motīva noklusējuma stilus un piedāvā "
 "iespēju tos rediģēt. Stila nosaukums atspoguļo pašreizējos stila parametrus."
 "</p><p>Lai rediģētu krāsas, nospiediet uz krāsu laukumiem, vai izvēlieties "
-"krāsu no uznirstošās izvēlnes.</p><p>Jūs varat pēc vajadzības noņemt fonu "
-"vai izvēlēties fona krāsu no uznirstošās izvēlnes.</p>"
+"krāsu no uznirstošās izvēlnes.</p><p>Pēc vajadzības uznirstošajā izvēlnē "
+"varat noņemt fona un atlasītā fona krāsas.</p>"
 
 #: syntax/katethemeconfig.cpp:568
 #, kde-format
 msgctxt "@item:intable"
 msgid "Normal Text & Source Code"
-msgstr "Normāls teksts un pirmkods"
+msgstr "Parasts teksts un pirmkods"
 
 #: syntax/katethemeconfig.cpp:575
 #, kde-format
@@ -4995,12 +5007,12 @@ msgid ""
 "context menu when appropriate.</p>"
 msgstr ""
 "<p>Šis saraksts parāda aktīvā sintakses izcelšanas režīma kontekstus un ļauj "
-"tos rediģēt. Konteksta nosaukums apraksta stila parametrus.</p><p> Lai "
+"tos rediģēt. Konteksta nosaukums apraksta stila parametrus.</p><p>Lai "
 "rediģētu ar tastatūru, nospiediet <strong>&lt;ATSTARPES TAUSTIŅU&gt;</"
 "strong> un izvēlieties īpašību no uznirstošās izvēlnes.</p><p>Lai rediģētu "
 "krāsas, nospiediet uz krāsu laukumiem, vai izvēlieties krāsu no uznirstošās "
-"izvēlnes.</p><p>Jūs varat pēc vajadzības noņemt fonu, vai izvēlēties fona "
-"krāsu no uznirstošās izvēlnes.</p>"
+"izvēlnes.</p><p>Pēc vajadzības konteksta izvēlnē varat noņemt fona un "
+"atlasītā fona krāsas.</p>"
 
 #: syntax/katethemeconfig.cpp:1027
 #, kde-format
@@ -5053,7 +5065,7 @@ msgstr "Krāsas"
 #: syntax/katethemeconfig.cpp:1164
 #, kde-format
 msgid "Default Text Styles"
-msgstr "Noklusētais teksta stils"
+msgstr "Noklusējuma teksta stili"
 
 #: syntax/katethemeconfig.cpp:1168
 #, kde-format
@@ -5087,12 +5099,12 @@ msgstr ""
 #: syntax/katethemeconfig.cpp:1219
 #, kde-format
 msgid "Import Nevertheless"
-msgstr "Tomēr imporēt"
+msgstr "Tomēr importēt"
 
 #: syntax/katethemeconfig.cpp:1308
 #, kde-format
 msgid "Follow System Color Scheme"
-msgstr "Ievērot sistēmas krāsu motīvu"
+msgstr "Ievērot sistēmas krāsu shēmu"
 
 #: syntax/katethemeconfig.cpp:1375
 #, kde-format
@@ -5142,7 +5154,7 @@ msgstr "Nav"
 #, kde-format
 msgctxt "Autoindent mode"
 msgid "Normal"
-msgstr "Standarta"
+msgstr "Parasts"
 
 #: utils/katebookmarks.cpp:49
 #, kde-format
@@ -5157,12 +5169,12 @@ msgstr "Ja rindai nav grāmatzīmes, tad ielikt to, pretējā gadījumā — no�
 #: utils/katebookmarks.cpp:56
 #, kde-format
 msgid "Clear &All Bookmarks"
-msgstr "Attīrīt vis&as grāmatzīmes"
+msgstr "Notīrīt vis&as grāmatzīmes"
 
 #: utils/katebookmarks.cpp:59
 #, kde-format
 msgid "Remove all bookmarks of the current document."
-msgstr "Attīrīt visas grāmatzīmes šajā dokumentā."
+msgstr "Noņemt visas pašreizējā dokumenta grāmatzīmes."
 
 #: utils/katebookmarks.cpp:62 utils/katebookmarks.cpp:219
 #, kde-format
@@ -5260,7 +5272,7 @@ msgstr ""
 "<p>set-indent-pasted-text <b>ieslēgt</b></p><p>Ja ieslēgts, no starpliktuves "
 "ielīmētā teksta atkāpe tiek koriģēta, izmantojot pašreizējo atkāpes "
 "veidotāju.</p><p>Iespējamās „patiess“ vērtības: 1 on true<br/>iespējamās "
-"„aplams“ vērtības: 0 off false</p>"
+"„nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:90
 #, kde-format
@@ -5284,8 +5296,8 @@ msgid ""
 "values: 0 off false</p>"
 msgstr ""
 "<p>set-replace-tab <b>ieslēgts</b></p><p>Ja ieslēgts, rakstot tabulatori "
-"tiek aizvietoti ar atstarpēm. </p><p>Iespējamās „patiess“ vērtības: 1 on "
-"true<br/>iespējamās „aplams“ vērtības: 0 off false</p>"
+"tiek aizstāti ar atstarpēm.</p><p>Iespējamās „patiess“ vērtības: 1 on "
+"true<br/>iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:106
 #, kde-format
@@ -5295,8 +5307,8 @@ msgid ""
 "on true<br/>possible false values: 0 off false</p>"
 msgstr ""
 "<p>set-show-tabs <b>ieslēgts</b></p><p>Ja ieslēgts, tabulatori un beigu "
-"atstarpes tiks vizualizētas ar mazu punktu. </p><p>Iespējamās „patiess“ "
-"vērtības: 1 on true<br/>iespējamās „aplams“ vērtības: 0 off false</p>"
+"atstarpes tiks vizualizētas ar mazu punktu.</p><p>Iespējamās „patiess“ "
+"vērtības: 1 on true<br/>iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:113
 #, kde-format
@@ -5308,7 +5320,7 @@ msgid ""
 "trailing spaces in the entire document.</li></ul></p>"
 msgstr ""
 "<p>set-remove-trailing-spaces <b>režīms</b></p><p>Izņemt beigu atstarpes "
-"dokumentā atkarībā no <b>režīma</b>. </p><p>Iespējamās vērtības:"
+"dokumentā atkarībā no <b>režīma</b>.</p><p>Iespējamās vērtības:"
 "<ul><li><b>none</b>: nekad neizņemt beigu atstarpes.</li><li><b>modified</"
 "b>: beigu atstarpes izņemt tikai izmainītajās rindās.</li><li><b>all</b>: "
 "beigu atstarpes izņemt visā dokumentā.</li></ul></p>"
@@ -5341,7 +5353,7 @@ msgid ""
 msgstr ""
 "<p>set-auto-indent <b>ieslēgt</b></p><p>Ieslēdz vai izslēdz automātisko "
 "atkāpju veidošanu.</p><p>Iespējamās „patiess“ vērtības: 1 on true<br/"
-">iespējamās „aplams“ vērtības: 0 off false</p>"
+">iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:141
 #, kde-format
@@ -5352,7 +5364,7 @@ msgid ""
 msgstr ""
 "<p>set-line-numbers <b>ieslēgt</b></p><p>Iestata rindu numuru paneļa "
 "redzamību.</p><p>Iespējamās „patiess“ vērtības: 1 on true<br/>iespējamās "
-"„aplams“ vērtības: 0 off false</p>"
+"„nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:148
 #, kde-format
@@ -5363,7 +5375,7 @@ msgid ""
 msgstr ""
 "<p>set-folding-markers <b>ieslēgt</b></p><p>Iestata sakļaušanas marķieru "
 "paneļa redzamību.</p><p>Iespējamās „patiess“ vērtības: 1 on true<br/"
-">iespējamās „aplams“ vērtības: 0 off false</p>"
+">iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:155
 #, kde-format
@@ -5372,8 +5384,8 @@ msgid ""
 "border.</p><p> possible true values: 1 on true<br/>possible false values: 0 "
 "off false</p>"
 msgstr ""
-"<p>set-icon-border <b>ieslēgt</b></p><p>Iestata ikonas robežas redzamību. </"
-"p><p>Iespējamās „patiess“ vērtības: 1 on true<br/>iespējamās „aplams“ "
+"<p>set-icon-border <b>ieslēgt</b></p><p>Iestata ikonu joslas redzamību.</"
+"p><p>Iespējamās „patiess“ vērtības: 1 on true<br/>iespējamās „nepatiess“ "
 "vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:162
@@ -5385,7 +5397,7 @@ msgid ""
 msgstr ""
 "<p>set-word-wrap <b>ieslēgts</b></p><p>Ieslēdz dinamisko vārdu aplaušanu "
 "atkarībā no <b>ieslēgts</b></p><p>Iespējamās „patiess“ vērtības: 1 on "
-"true<br/>iespējamās „aplams“ vērtības: 0 off false</p>"
+"true<br/>iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:169
 #, kde-format
@@ -5406,9 +5418,9 @@ msgid ""
 "true values: 1 on true<br/>possible false values: 0 off false</p>"
 msgstr ""
 "<p>set-replace-tabs-save <b>ieslēgts</b></p><p>Kad ieslēgts, dokumentu "
-"saglabājot, tabulatori tiks aizvietoti ar atstarpēm.</p><p>Iespējamās "
-"„patiess“ vērtības: 1 on true<br/>iespējamās „aplams“ vērtības: 0 off false</"
-"p>"
+"saglabājot, tabulatori tiks aizstāti ar atstarpēm.</p><p>Iespējamās "
+"„patiess“ vērtības: 1 on true<br/>iespējamās „nepatiess“ vērtības: 0 off "
+"false</p>"
 
 #: utils/katecmds.cpp:181
 #, kde-format
@@ -5439,12 +5451,12 @@ msgid ""
 msgstr ""
 "<p>set-show-indent <b>ieslēgt</b></p><p>Ja ieslēgts, atkāpe tiks vizualizēta "
 "ar vertikālu, punktētu līniju.</p><p>Iespējamās „patiess“ vērtības: 1 on "
-"true<br/>iespējamās „aplams“ vērtības: 0 off false</p>"
+"true<br/>iespējamās „nepatiess“ vērtības: 0 off false</p>"
 
 #: utils/katecmds.cpp:198
 #, kde-format
 msgid "<p>Open the Print dialog to print the current document.</p>"
-msgstr "<p>Atvērt drukas dialogu, lai drukātu aktīvo dokumentu.</p>"
+msgstr "<p>Atvērt drukāšanas dialoglodziņu, lai drukātu aktīvo dokumentu.</p>"
 
 #: utils/katecmds.cpp:313 utils/katecmds.cpp:340
 #, kde-format
@@ -5491,7 +5503,8 @@ msgstr "Nederīgs arguments „%1“. Lietošana: „%2“ on|off|1|0|true|false
 msgid ""
 "Usage: set-remove-trailing-spaces 0|-|none or 1|+|mod|modified or 2|*|all"
 msgstr ""
-"Lietošana: set-remove-trailing-spaces 0|-|none or 1|+|mod|modified or 2|*|all"
+"Lietošana: set-remove-trailing-spaces 0|-|none vai 1|+|mod|modified vai 2|*|"
+"all"
 
 #: utils/katecmds.cpp:434 vimode/cmds.cpp:168
 #, kde-format
@@ -5506,7 +5519,7 @@ msgid ""
 "form.</p><p>Examples:<ul><li>char <b>234</b></li><li>char <b>0x1234</b></"
 "li></ul></p>"
 msgstr ""
-"<p> char <b> identifikators</b></p><p>Šī komanda ļauj ievietot burtu "
+"<p> char <b>identifikators</b></p><p>Šī komanda ļauj ievietot burtiskas "
 "rakstzīmes pēc to skaitliskā identifikatora — decimālā, oktālā vai "
 "heksadecimālā formā.</p><p>Piemēri:<ul><li>char <b>234</b></li><li>char "
 "<b>0x1234</b></li></ul></p>"
@@ -5540,7 +5553,7 @@ msgid ""
 "replaced by either \"am\" or \"pm\".</td></tr></table></p>"
 msgstr ""
 "<p>„date“ vai „date“ <b>formāts</b></p><p>Ievieto datuma/laika virkni, "
-"definētu ar norādīto formātu, vai formātā gggg-MM-dd hh:mm:ss, ja cits "
+"definētu ar norādīto formātu, vai formātā yyyy-MM-dd hh:mm:ss, ja cits "
 "formāts nav norādīts.</p><p>Iespējamie formatējuma vietturi ir:"
 "<table><tr><td>d</td><td>Diena kā skaitlis bez ievadošās nulles (1—31).</"
 "td></tr><tr><td>dd</td><td>Diena kā skaitlis ar ievadošo nulli (01—31).</"
@@ -5557,11 +5570,11 @@ msgstr ""
 "</td></tr><tr><td>m</td><td>Minūte bez ievadošās nulles (0..59).</td></"
 "tr><tr><td>mm</td><td>Minūte ar ievadošo nulli (00..59).</td></tr><tr><td>s</"
 "td><td>Sekunde bez ievadošās nulles (0..59).</td></tr><tr><td>ss</"
-"td><td>Sekunde ar ievadošo nulli (00..59).</td></tr><tr><td>z</td><td> "
-"Milisekundes bez ievadošajām nullēm (0...999).</td></tr><tr><td>zzz</"
+"td><td>Sekunde ar ievadošo nulli (00..59).</td></tr><tr><td>z</"
+"td><td>Milisekundes bez ievadošajām nullēm (0..999).</td></tr><tr><td>zzz</"
 "td><td>Milisekundes ar ievadošajām nullēm (000..999).</td></tr><tr><td>AP</"
-"td><td>Lietot AM/PM attēlojumu. AP tiks aizvietots ar AM vai PM.</td></"
-"tr><tr><td>ap</td><td>Lietot am/pm attēlojumu. „ap“ tiks aizvietots ar „am“ "
+"td><td>Lietot AM/PM attēlojumu. AP tiks aizstāts ar AM vai PM.</td></"
+"tr><tr><td>ap</td><td>Lietot am/pm attēlojumu. „ap“ tiks aizstāts ar „am“ "
 "vai „pm“.</td></tr></table></p>"
 
 #: utils/katecmds.cpp:620
@@ -5577,7 +5590,7 @@ msgstr "Noņemt dublējošās rindas un kārtot atlasīto tekstu alfabētiski"
 #: utils/katecmds.cpp:622
 #, kde-format
 msgid "Sort Text Naturally"
-msgstr "Atlasīto tekstu kārtot dabīgi"
+msgstr "Kārtot tekstu dabiskā secībā"
 
 #: utils/katecmds.cpp:623
 #, kde-format
@@ -5590,7 +5603,7 @@ msgid ""
 "<p>sort</p><p>Sort the selected text or whole document if there is no "
 "selection</p>"
 msgstr ""
-"<p>sort</p><p>Kārtot atlasīto tekstu vai, ja nekad nav atlasīts, visu "
+"<p>sort</p><p>Kārtot atlasīto tekstu vai, ja nekas nav atlasīts, visu "
 "dokumentu</p>"
 
 #: utils/katecmds.cpp:702
@@ -5608,8 +5621,8 @@ msgid ""
 "<p>sortuniq</p><p>Sort the selected text or whole document and then remove "
 "all duplicate lines.</p>"
 msgstr ""
-"<p>sortuniq</p><p>Kārto atlasīto tekstu vai visu datumu, bet pēc tam noņem "
-"visas dublējošās rindas.</p>"
+"<p>sortuniq</p><p>Kārto atlasīto tekstu vai visu dokumentu, bet pēc tam "
+"noņem visas dublējošās rindas.</p>"
 
 #: utils/katecmds.cpp:710
 #, kde-format
@@ -5619,9 +5632,9 @@ msgid ""
 "<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10</"
 "p>"
 msgstr ""
-"<p>natsort</p><p>Kārto izvēlēto tekstu vai visu dokumentu dabīgā kārtībā."
+"<p>natsort</p><p>Kārto izvēlēto tekstu vai visu dokumentu dabiskā kārtībā."
 "<br>Piemērs, kurā parādās atšķirība no parastās kārtošanas metodes:"
-"<br>sort(a10, a1,a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10</"
+"<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10</"
 "p>"
 
 #: utils/kateglobal.cpp:60
@@ -5637,7 +5650,7 @@ msgstr "Ieguļama redaktora komponente"
 #: utils/kateglobal.cpp:64
 #, kde-format
 msgid "(c) 2000-2025 The Kate Authors"
-msgstr "(c) 2000—2025 „Kate“ autori"
+msgstr "(c) 2000–2025 „Kate“ autori"
 
 #: utils/kateglobal.cpp:84
 #, kde-format
@@ -5743,7 +5756,7 @@ msgstr "Matt Newell"
 #: utils/kateglobal.cpp:96
 #, kde-format
 msgid "Testing, ..."
-msgstr "Testēšana, ..."
+msgstr "Testēšana, …"
 
 #: utils/kateglobal.cpp:97
 #, kde-format
@@ -5823,7 +5836,7 @@ msgstr "Mirko Stocker"
 #: utils/kateglobal.cpp:106
 #, kde-format
 msgid "Various bugfixes"
-msgstr "Dažādi uzlabojumi"
+msgstr "Dažādi kļūdu labojumi"
 
 #: utils/kateglobal.cpp:107
 #, kde-format
@@ -5993,7 +6006,9 @@ msgstr "„Lua“ izcelšana"
 #: utils/kateglobal.cpp:129
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
-msgstr "Visi cilvēki, kuri ir atbalstījuši un kurus esmu aizmirsis pieminēt"
+msgstr ""
+"Visi cilvēki, kuri ir devuši savu ieguldījumu un kurus esmu aizmirsis "
+"pieminēt"
 
 #: utils/kateglobal.cpp:131
 #, kde-format
@@ -6015,16 +6030,16 @@ msgstr "Konfigurēt"
 #: utils/katesedcmd.cpp:268
 #, kde-format
 msgid "replace with %1?"
-msgstr "vai aizvietot ar „%1“?"
+msgstr "vai aizstāt ar „%1“?"
 
 #: utils/katesedcmd.cpp:274
 #, kde-format
 msgctxt "%2 is the translation of the next message"
 msgid "1 replacement done on %2"
 msgid_plural "%1 replacements done on %2"
-msgstr[0] "Veikta %1 aizvietošana ar „%2“"
-msgstr[1] "Veiktas %1 aizvietošanas ar „%2“"
-msgstr[2] "Veikts %1 aizvietošanu ar „%2“"
+msgstr[0] "Veikta %1 aizstāšana ar „%2“"
+msgstr[1] "Veiktas %1 aizstāšanas ar „%2“"
+msgstr[2] "Veikts %1 aizstāšanu ar „%2“"
 
 #: utils/katesedcmd.cpp:277
 #, kde-format
@@ -6043,7 +6058,7 @@ msgstr "<vērtība>"
 #: utils/katevariableexpansionhelpers.cpp:161
 #, kde-format
 msgid "Insert variable"
-msgstr "Ievietot vērtību"
+msgstr "Ievietot mainīgo"
 
 #: utils/katevariableexpansionhelpers.cpp:165
 #, kde-format
@@ -6084,7 +6099,7 @@ msgstr "Datnes paplašinājums pašreizējam dokumentam."
 #: utils/katevariableexpansionmanager.cpp:102
 #, kde-format
 msgid "File name without path of the current document."
-msgstr "Pašreizējā dokumenta datnes nosaukums bez ceļa/"
+msgstr "Pašreizējā dokumenta datnes nosaukums bez ceļa."
 
 #: utils/katevariableexpansionmanager.cpp:110
 #, kde-format
@@ -6124,8 +6139,7 @@ msgstr ""
 msgid ""
 "Line number of the text cursor position in current document (starts with 0)."
 msgstr ""
-"Teksta kursora novietojuma rindas numurs pašreizējā dokumentā (sākas ar "
-"nulli)"
+"Teksta kursora novietojuma rindas numurs pašreizējā dokumentā (sākas ar 0)."
 
 #: utils/katevariableexpansionmanager.cpp:156
 #, kde-format
@@ -6133,8 +6147,7 @@ msgid ""
 "Column number of the text cursor position in current document (starts with "
 "0)."
 msgstr ""
-"Teksta kursora novietojumu kolonnas numurs pašreizējā dokumentā (sākas ar "
-"nulli)"
+"Teksta kursora novietojuma kolonnas numurs pašreizējā dokumentā (sākas ar 0)."
 
 #: utils/katevariableexpansionmanager.cpp:163
 #, kde-format
@@ -6164,7 +6177,7 @@ msgstr "Pašreizējā dokumenta atlasītā teksta sākuma kolonna."
 #: utils/katevariableexpansionmanager.cpp:198
 #, kde-format
 msgid "End line of selected text of the current document."
-msgstr "Pašreizējā dokumenta atlasītā teksta rindu beigas."
+msgstr "Pašreizējā dokumenta atlasītā teksta beigu rinda."
 
 #: utils/katevariableexpansionmanager.cpp:205
 #, kde-format
@@ -6189,7 +6202,7 @@ msgstr "Pašreizējais datums pašreizējās lokāles formātā."
 #: utils/katevariableexpansionmanager.cpp:234
 #, kde-format
 msgid "The current date (ISO)."
-msgstr "Pašreizējais datums (ISO)"
+msgstr "Pašreizējais datums (ISO)."
 
 #: utils/katevariableexpansionmanager.cpp:241
 #, kde-format
@@ -6209,7 +6222,7 @@ msgstr "Pašreizējais laiks (ISO)."
 #: utils/katevariableexpansionmanager.cpp:263
 #, kde-format
 msgid "The current time (QTime formatstring)."
-msgstr "Pašreizējais laiks („QDate“ formāts)."
+msgstr "Pašreizējais laiks („QTime“ formāts)."
 
 #: utils/katevariableexpansionmanager.cpp:271
 #, kde-format
@@ -6219,7 +6232,7 @@ msgstr "Piekļuve vides mainīgajiem."
 #: utils/katevariableexpansionmanager.cpp:279
 #, kde-format
 msgid "Evaluate simple JavaScript statements."
-msgstr "Izvērtē vienkāršus „JavaScript“ paziņojumus."
+msgstr "Izvērtē vienkāršus „JavaScript“ priekšrakstus."
 
 #: utils/katevariableexpansionmanager.cpp:289
 #, kde-format
@@ -6244,7 +6257,7 @@ msgstr "patiess"
 #: variableeditor/variableeditor.cpp:214
 #, kde-format
 msgid "false"
-msgstr "aplams"
+msgstr "nepatiess"
 
 #: variableeditor/variableeditor.cpp:350
 #, kde-format
@@ -6341,8 +6354,8 @@ msgctxt "short translation please"
 msgid ""
 "Enable whether pressing enter will insert selected auto completion item."
 msgstr ""
-"Ieslēgt, lai, nospiežot „Enter“ taustiņu tiktu ievietots automātiskās "
-"pabeigšanas vienums"
+"Ieslēgt, lai, nospiežot taustiņu „Enter“, tiktu ievietots atlasītais "
+"automātiskās pabeigšanas vienums."
 
 #: variableeditor/variablelineedit.cpp:182
 #, kde-format
@@ -6372,7 +6385,7 @@ msgstr "Iestatīt dokumenta fontu."
 #, kde-format
 msgctxt "short translation please"
 msgid "Set the syntax highlighting."
-msgstr "Iestatīt sintakses izgaismošanu."
+msgstr "Iestatīt sintakses izcelšanu."
 
 #: variableeditor/variablelineedit.cpp:219
 #, kde-format
@@ -6384,7 +6397,7 @@ msgstr "Iestatīt ikonu joslas krāsu."
 #, kde-format
 msgctxt "short translation please"
 msgid "Enable the icon border in the editor view."
-msgstr "Ieslēgt ikonu robežu redaktora skatā."
+msgstr "Ieslēgt ikonu joslu redaktora skatā."
 
 #: variableeditor/variablelineedit.cpp:229
 #, kde-format
@@ -6396,7 +6409,7 @@ msgstr "Iestatīt autom. atkāpes stilu."
 #, kde-format
 msgctxt "short translation please"
 msgid "Adjust indentation of text pasted from the clipboard."
-msgstr "Pielāgot atkāpes kodam, kas ir ielīmēts no starpliktuves."
+msgstr "Pielāgot no starpliktuves ielīmētā teksta atkāpi."
 
 #: variableeditor/variablelineedit.cpp:240
 #, kde-format
@@ -6426,25 +6439,25 @@ msgstr "Saglabājot ievietot jaunu rindu datnes beigās."
 #, kde-format
 msgctxt "short translation please"
 msgid "Enable overwrite mode in the document."
-msgstr "Aktivēt pārrakstīšanas režīmu dokumentā."
+msgstr "Ieslēgt pārrakstīšanas režīmu dokumentā."
 
 #: variableeditor/variablelineedit.cpp:265
 #, kde-format
 msgctxt "short translation please"
 msgid "Enable persistent text selection."
-msgstr "Aktivēt patstāvīgu teksta izvēli."
+msgstr "Ieslēgt pastāvīgu teksta atlasi."
 
 #: variableeditor/variablelineedit.cpp:270
 #, kde-format
 msgctxt "short translation please"
 msgid "Replace tabs with spaces when saving the document."
-msgstr "Saglabājot dokumentu, aizvietot tabulācijas ar atstarpēm."
+msgstr "Saglabājot dokumentu, aizstāt tabulācijas ar atstarpēm."
 
 #: variableeditor/variablelineedit.cpp:275
 #, kde-format
 msgctxt "short translation please"
 msgid "Replace tabs with spaces."
-msgstr "Aizvietot tabulācijas ar atstarpēm."
+msgstr "Aizstāt tabulācijas ar atstarpēm."
 
 #: variableeditor/variablelineedit.cpp:280
 #, kde-format
@@ -6474,7 +6487,7 @@ msgstr "Iestatīt krāsu shēmu."
 #, kde-format
 msgctxt "short translation please"
 msgid "Set the text selection color."
-msgstr "Iestatīt teksta izvēles krāsu."
+msgstr "Iestatīt teksta atlases krāsu."
 
 #: variableeditor/variablelineedit.cpp:311
 #, kde-format
@@ -6486,7 +6499,7 @@ msgstr "Vizualizēt tabulācijas un beigu atstarpes."
 #, kde-format
 msgctxt "short translation please"
 msgid "Enable smart home navigation."
-msgstr "Ieslēgt gudro „Home“ taustiņa navigāciju."
+msgstr "Ieslēgt viedo „Home“ taustiņa navigāciju."
 
 #: variableeditor/variablelineedit.cpp:321
 #, kde-format
@@ -6522,12 +6535,13 @@ msgstr "Iestatīt vārdu aplaušanas marķiera krāsu."
 #, kde-format
 msgctxt "short translation please"
 msgid "Enable word wrap while typing text."
-msgstr "Aktivēt vārdu aplaušanu teksta rakstīšanas laikā."
+msgstr "Ieslēgt vārdu aplaušanu teksta rakstīšanas laikā."
 
 #: view/katestatusbar.cpp:114
 #, kde-format
 msgid "Current cursor position. Click to go to a specific line."
-msgstr "Pašreizējā kursora pozīcija. Spiediet uz noteiktas rindas."
+msgstr ""
+"Pašreizējā kursora pozīcija. Noklikšķiniet, lai pārietu uz noteiktu rindu."
 
 #: view/katestatusbar.cpp:127
 #, kde-format
@@ -6603,7 +6617,7 @@ msgstr "Sintakses izcelšana"
 #: view/katestatusbar.cpp:260
 #, kde-format
 msgid "Line/Column compact mode"
-msgstr "Līniju/kolonnu kompaktais režīms"
+msgstr "Rindu/kolonnu kompaktais režīms"
 
 #: view/katestatusbar.cpp:307
 #, kde-format
@@ -6691,7 +6705,7 @@ msgstr "Vārdi: %1, rakstzīmes: %2"
 #: view/katestatusbar.cpp:588
 #, kde-format
 msgid "Zoom: %1%"
-msgstr "Tuvinājums; %1%"
+msgstr "Tālummaiņa: %1%"
 
 #: view/kateview.cpp:440
 #, kde-format
@@ -6718,7 +6732,7 @@ msgstr "Starpliktuves &vēstures ielīmēšana"
 #: view/kateview.cpp:459
 #, kde-format
 msgid "Paste Selection"
-msgstr "Ielīmēt atlasīto"
+msgstr "Ielīmēt atlasi"
 
 #: view/kateview.cpp:461
 #, kde-format
@@ -6763,12 +6777,12 @@ msgstr "Saglabāt aktīvo dokumentu"
 #: view/kateview.cpp:484
 #, kde-format
 msgid "Revert the most recent editing actions"
-msgstr "Atsaukt pēdējās rediģēšanas izmaiņas"
+msgstr "Atsaukt pēdējās rediģēšanas darbības"
 
 #: view/kateview.cpp:487
 #, kde-format
 msgid "Revert the most recent undo operation"
-msgstr "Atsaukt pēdējo atsaukšanas darbību"
+msgstr "Atcelt pēdējo atsaukšanu"
 
 #: view/kateview.cpp:491
 #, kde-format
@@ -6778,7 +6792,7 @@ msgstr "&Skripti"
 #: view/kateview.cpp:495
 #, kde-format
 msgid "Apply &Word Wrap"
-msgstr "Pielietot &teksta aplaušanu"
+msgstr "Lietot &teksta aplaušanu"
 
 #: view/kateview.cpp:497
 #, kde-format
@@ -6788,14 +6802,14 @@ msgid ""
 "<br /><br />This is a static word wrap, meaning the document is changed."
 msgstr ""
 "Izmantojiet šo opciju, lai aplauztu pašreizējo rindu vai pārformatētu "
-"atlasītās rindas kā paragrāfu, lai tās ietilptu „Aplauzt vārdus pie“ "
+"atlasītās rindas kā rindkopu, lai tās ietilptu „Aplauzt vārdus pie“ "
 "iestatījumā konfigurācijas lodziņā.<br /><br />Šī ir statiska vārdu "
 "aplaušana, kas nozīmē, ka tiek izmainīts dokuments."
 
 #: view/kateview.cpp:503
 #, kde-format
 msgid "&Clean Indentation"
-msgstr "&Izņemt atkāpi"
+msgstr "&Sakārtot atkāpes"
 
 #: view/kateview.cpp:505
 #, kde-format
@@ -6804,9 +6818,9 @@ msgid ""
 "only spaces).<br /><br />You can configure whether tabs should be honored "
 "and used or replaced with spaces, in the configuration dialog."
 msgstr ""
-"Lietojiet šo, lai izņemtu atkāpi izvēlētajam teksta blokam (tikai "
-"tabulatorus/tikai atstarpes).<br /><br /> Konfigurācijas logā varat "
-"iestatīt, vai lietot tabulatorus vai aizstāt tos ar atstarpēm."
+"Lietojiet šo, lai sakārtotu atlasītā teksta bloka atkāpes (tikai tabulatori/"
+"tikai atstarpes).<br /><br />Konfigurācijas dialoglodziņā varat iestatīt, "
+"vai tabulatorus ievērot un lietot vai aizstāt ar atstarpēm."
 
 #: view/kateview.cpp:510
 #, kde-format
@@ -6854,12 +6868,12 @@ msgstr ""
 "Šī komanda līdzina rindas atlasītajā teksta blokā vai visā dokumentā pie "
 "kolonnas, kas ir norādīta ar regulāro izteiksmi, kas jums būs jāievada.<br /"
 "><br />Ja ierakstīsiet tukšu šablonu, komanda tekstu līdzinās pie pirmās "
-"rakstzīmes, kas nav atstarpe.<br />Ja šablonam būs atbilstība, komanda "
-"līdzinās pie pirmās atrastās atbilstības.<br /><br /><i>Piemēri</i>:<br />ar "
-"„-“ komanda ievietos atstarpes pirms pirmā „-“ katrā rindā, lai visas rindas "
+"rakstzīmes, kas nav atstarpe.<br />Ja šablonā būs tverošā grupa, komanda "
+"līdzinās pie tvertās atbilsmes.<br /><br /><i>Piemēri</i>:<br />Ar „-“ "
+"komanda ievietos atstarpes pirms pirmā „-“ katrā rindā, lai visas rindas "
 "izlīdzinātu vienā kolonnā.<br />Ar „:\\s+(.)“ komanda ievietos atstarpes "
 "pirms pirmās rakstzīmes, kas nav atstarpe un kas atrodas pēc kola, rindas "
-"izlīdzinot vienā kolonnā"
+"izlīdzinot vienā kolonnā."
 
 #: view/kateview.cpp:550
 #, kde-format
@@ -6874,7 +6888,7 @@ msgid ""
 "the language's highlighting."
 msgstr ""
 "Šī komanda ieliek komentāros pašreizējo rindu vai izvēlēto teksta bloku.<br /"
-"> <br /> Vienas/vairāku rindiņu komentāru simboli ir definēti valodas "
+"><br />Vienas/vairāku rindiņu komentāru simboli ir definēti valodas "
 "sintakses izcelšanas aprakstā."
 
 #: view/kateview.cpp:558
@@ -6900,7 +6914,7 @@ msgid ""
 "defined within the language's highlighting."
 msgstr ""
 "Šī komanda noņem komentāru no pašreizējās rindas vai izvēlētā teksta bloka."
-"<br /> <br /> Vienas/vairāku rindu komentāru simboli ir definēti valodas "
+"<br /><br />Vienas/vairāku rindu komentāru simboli ir definēti valodas "
 "sintakses izcelšanas aprakstā."
 
 #: view/kateview.cpp:578
@@ -6978,7 +6992,7 @@ msgstr "Savienot rindas"
 #: view/kateview.cpp:630
 #, kde-format
 msgid "Invoke Code Completion"
-msgstr "Pielietot koda pabeigšanu"
+msgstr "Izsaukt koda pabeigšanu"
 
 #: view/kateview.cpp:631
 #, kde-format
@@ -6986,8 +7000,8 @@ msgid ""
 "Manually invoke command completion, usually by using a shortcut bound to "
 "this action."
 msgstr ""
-"Manuāli pielietot komandas pabeigšanu, parasti lietojot taustiņa saīsni, kas "
-"piesaistīts šai darbībai."
+"Manuāli izsaukt komandas pabeigšanu, parasti ar šai darbībai piesaistītu "
+"saīsni."
 
 #: view/kateview.cpp:636
 #, kde-format
@@ -7023,7 +7037,7 @@ msgstr "Saglabāt diskā aktīvo dokumentu, izvēloties nosaukumu."
 #, kde-format
 msgctxt "@action"
 msgid "Save As with Encodin&g…"
-msgstr "Saglabāt kā ar kodē&jumu..."
+msgstr "Saglabāt kā ar kodē&jumu…"
 
 #: view/kateview.cpp:675
 #, kde-format
@@ -7034,7 +7048,7 @@ msgstr "Saglabāt &kopiju kā…"
 #: view/kateview.cpp:676
 #, kde-format
 msgid "Save a copy of the current document to disk."
-msgstr "Saglabāt diskā pašreizējā dokumenta kopiju"
+msgstr "Saglabāt diskā pašreizējā dokumenta kopiju."
 
 #: view/kateview.cpp:680
 #, kde-format
@@ -7062,7 +7076,7 @@ msgstr "Iet uz nākamo mainīto rindu"
 #: view/kateview.cpp:691
 #, kde-format
 msgid "Move downwards to the next modified line."
-msgstr "Pārvietots lejup uz nākamo mainīto rindu."
+msgstr "Iet lejup uz nākamo mainīto rindu."
 
 #: view/kateview.cpp:695
 #, kde-format
@@ -7088,7 +7102,7 @@ msgstr "&Izcelšana"
 #: view/kateview.cpp:708
 #, kde-format
 msgid "Here you can choose how the current document should be highlighted."
-msgstr "Šeit varat izvēlēties atvērtā dokumenta izcēlumus."
+msgstr "Šeit varat izvēlēties, kā izcelt pašreizējo dokumentu."
 
 #: view/kateview.cpp:711
 #, kde-format
@@ -7136,12 +7150,12 @@ msgstr "Samazina attēlojamā fonta izmēru."
 #: view/kateview.cpp:751
 #, kde-format
 msgid "Reset Font Size"
-msgstr "Atstatīt fonta izmēru"
+msgstr "Atiestatīt fonta izmēru"
 
 #: view/kateview.cpp:753
 #, kde-format
 msgid "This resets the display font size."
-msgstr "Atstata attēlojamā fonta izmēru."
+msgstr "Atiestata attēlojamā fonta izmēru."
 
 #: view/kateview.cpp:756
 #, kde-format
@@ -7154,7 +7168,7 @@ msgid ""
 "This command allows switching between the normal (line based) selection mode "
 "and the block selection mode."
 msgstr ""
-"Šī komanda ļauj pārslēgties starp normālo (rindu) atlasīšanas un bloka "
+"Šī komanda ļauj pārslēgties starp parasto (rindu) atlasīšanas un bloka "
 "atlasīšanas režīmu."
 
 #: view/kateview.cpp:763
@@ -7218,7 +7232,7 @@ msgstr "Dinamiskās teksta aplaušanas indikatori"
 #: view/kateview.cpp:792
 #, kde-format
 msgid "Choose when the Dynamic Word Wrap Indicators should be displayed"
-msgstr "Izvēlieties, vai rādīt dinamiskās teksta aplaušanas indikatoru."
+msgstr "Izvēlieties, kad rādīt dinamiskās teksta aplaušanas indikatorus"
 
 #: view/kateview.cpp:794
 #, kde-format
@@ -7288,8 +7302,8 @@ msgid ""
 "Show/hide the icon border.<br /><br />The icon border shows bookmark "
 "symbols, for instance."
 msgstr ""
-"Rādīt/slēpt ikonu joslu. <br /> <br />Ikonu josla rāda, piemēram, "
-"grāmatzīmju ikonas."
+"Rādīt/slēpt ikonu joslu.<br /><br />Ikonu josla rāda, piemēram, grāmatzīmju "
+"ikonas."
 
 #: view/kateview.cpp:824
 #, kde-format
@@ -7312,7 +7326,7 @@ msgid ""
 "Show/hide the marks on the vertical scrollbar.<br /><br />The marks show "
 "bookmarks, for instance."
 msgstr ""
-"Rādīt/slēpt iezīmes uz vertikālās ritjoslas. <br /> <br /> Iezīmes rāda, "
+"Rādīt/slēpt iezīmes uz vertikālās ritjoslas.<br /><br />Iezīmes rāda, "
 "piemēram, grāmatzīmju vietas."
 
 #: view/kateview.cpp:834
@@ -7326,7 +7340,7 @@ msgid ""
 "Show/hide the mini-map on the vertical scrollbar.<br /><br />The mini-map "
 "shows an overview of the whole document."
 msgstr ""
-"Rādīt/slēpt minikarti uz vertikālās ritjoslas. <br /> <br /> Minikarte rāda "
+"Rādīt/slēpt minikarti uz vertikālās ritjoslas.<br /><br />Minikarte rāda "
 "visa dokumenta pārskatu."
 
 #. i18n("Show the whole document in the Mini-Map"), this);
@@ -7415,8 +7429,7 @@ msgstr "&Kodējums"
 #, kde-format
 msgid "Look up the first occurrence of a piece of text or regular expression."
 msgstr ""
-"Atrast pirmo vietu, kur atrodams teksts, vai kas atbilst regulārajai "
-"izteiksmei."
+"Meklēt pirmo teksta fragmenta vai regulārās izteiksmes atrašanās vietu."
 
 #: view/kateview.cpp:903
 #, kde-format
@@ -7441,14 +7454,12 @@ msgstr "Meklē iepriekšējo vietu, kur atrodams izvēlētais teksts."
 #: view/kateview.cpp:915
 #, kde-format
 msgid "Find and Select Next Occurrence"
-msgstr "Atrast un atlasīt nākamo atkārtošanas vietu"
+msgstr "Meklēt un atlasīt nākamo gadījumu"
 
 #: view/kateview.cpp:917
 #, kde-format
 msgid "Finds next occurrence of the word under cursor and add it to selection."
-msgstr ""
-"Meklē nākamo vietu, kur atrodams vārds, kas atrodas zem kursora, un to "
-"atlasa."
+msgstr "Meklē nākamo zem kursora esošā vārda gadījumu un pievieno to atlasei."
 
 #: view/kateview.cpp:921
 #, kde-format
@@ -7463,7 +7474,7 @@ msgstr "Atzīmē atlasīto vārdu kā izlaistu."
 #: view/kateview.cpp:927
 #, kde-format
 msgid "Find and Select All Occurrences"
-msgstr "Atrast un atlasīt visu atrasto tekstu"
+msgstr "Meklēt un atlasīt visus gadījumus"
 
 #: view/kateview.cpp:929
 #, kde-format
@@ -7474,12 +7485,12 @@ msgstr ""
 #: view/kateview.cpp:933
 #, kde-format
 msgid "Look up the next occurrence of the search phrase."
-msgstr "Atrast nākamo meklējamā teksta vietu."
+msgstr "Meklēt nākamo meklējamās frāzes gadījumu."
 
 #: view/kateview.cpp:937
 #, kde-format
 msgid "Look up the previous occurrence of the search phrase."
-msgstr "Atrast iepriekšējo meklējamā teksta vietu."
+msgstr "Meklēt iepriekšējo meklējamās frāzes gadījumu."
 
 #: view/kateview.cpp:941
 #, kde-format
@@ -7487,18 +7498,18 @@ msgid ""
 "Look up a piece of text or regular expression and replace the result with "
 "some given text."
 msgstr ""
-"Atrast teksta fragmentu vai tekstu, kas atbilst regulārai izteiksmei, un "
-"aizvietot to ar citu tekstu."
+"Meklēt teksta fragmentu vai regulāro izteiksmi un aizstāt rezultātu ar "
+"norādīto tekstu."
 
 #: view/kateview.cpp:944
 #, kde-format
 msgid "Add Cursors to Line Ends"
-msgstr "Rindu beigām pievienot kursoru"
+msgstr "Pievienot kursorus rindu beigās"
 
 #: view/kateview.cpp:946
 #, kde-format
 msgid "Creates a cursor at the end of every line in selection."
-msgstr "Izveido kursora katras atlasītās rindas beigās."
+msgstr "Izveido kursoru katras atlasītās rindas beigās."
 
 #: view/kateview.cpp:950
 #, kde-format
@@ -7508,7 +7519,7 @@ msgstr "Pievienot navigācijas kursoru zem kursora"
 #: view/kateview.cpp:952
 #, kde-format
 msgid "Adds a caret in the line below the current caret."
-msgstr "Pievieno navigācijas kursoru rindā zem pašreizējā navigācijas kursora"
+msgstr "Pievieno navigācijas kursoru rindā zem pašreizējā navigācijas kursora."
 
 #: view/kateview.cpp:956
 #, kde-format
@@ -7519,18 +7530,18 @@ msgstr "Pievienot navigācijas kursoru virs kursora"
 #, kde-format
 msgid "Adds a caret in the line above the current caret."
 msgstr ""
-"Pievienot navigācijas kursoru rindā virs pašreizējā navigācijas kursora."
+"Pievieno navigācijas kursoru rindā virs pašreizējā navigācijas kursora."
 
 #: view/kateview.cpp:962
 #, kde-format
 msgid "Toggle Camel Case Cursor Movement"
-msgstr "Pārslēgties kursora pārvietošanas starp lielajiem burtiem vārdos"
+msgstr "Pārslēgt kursora pārvietošanos pa „camelCase“ daļām"
 
 #: view/kateview.cpp:963
 #, kde-format
 msgid "Toggle between normal word movement and camel case cursor movement."
 msgstr ""
-"Pārslēgties starp kursora normālu kustību starp vārdiem un kustību, "
+"Pārslēgties starp kursora parastu kustību starp vārdiem un kustību, "
 "ievērojot lielos burtus vārda vidū."
 
 #: view/kateview.cpp:967
@@ -7603,8 +7614,8 @@ msgid ""
 "This command allows you to export the current document with all highlighting "
 "information into a HTML document."
 msgstr ""
-"Šī komanda ļauj eksportēt pašreizējo dokumentu ar visu iekrāsojumu HTML "
-"dokumentā."
+"Šī komanda ļauj eksportēt pašreizējo dokumentu ar visu izcelšanas "
+"informāciju HTML dokumentā."
 
 #: view/kateview.cpp:1038
 #, kde-format
@@ -7639,7 +7650,7 @@ msgstr "Atlasīt vārdu pa labi"
 #: view/kateview.cpp:1082
 #, kde-format
 msgid "Start the Marked Selection"
-msgstr "Sākt atzīmētajā atlasē"
+msgstr "Sākt atzīmēto atlasi"
 
 #: view/kateview.cpp:1083
 #, kde-format
@@ -7647,8 +7658,8 @@ msgid ""
 "Emulate the Emacs-like selection mode, where the beginning is marked and "
 "then the selection is continuously updated."
 msgstr ""
-"Kopē „Emacs“ stila atlasīšanas režīmu, kurā sākums ir marķēts, bet pēc tam "
-"atlase tiek pastāvīgi atjaunināta."
+"Atdarina „Emacs“ stila atlasīšanas režīmu, kurā sākums ir marķēts, bet pēc "
+"tam atlase tiek pastāvīgi atjaunināta."
 
 #: view/kateview.cpp:1088
 #, kde-format
@@ -7693,7 +7704,7 @@ msgstr "Atlasīt līdz dokumenta beigām"
 #: view/kateview.cpp:1152
 #, kde-format
 msgid "Select to Previous Line"
-msgstr "Atlasīt iepriekšējo rindu"
+msgstr "Atlasīt līdz iepriekšējai rindai"
 
 #: view/kateview.cpp:1158
 #, kde-format
@@ -7723,7 +7734,7 @@ msgstr "Pārvietot kursoru pa kreisi"
 #: view/kateview.cpp:1191
 #, kde-format
 msgid "Select to Next Line"
-msgstr "Atlasīt nākamo rindu"
+msgstr "Atlasīt līdz nākamajai rindai"
 
 #: view/kateview.cpp:1197
 #, kde-format
@@ -7748,7 +7759,7 @@ msgstr "Iet uz skata augšu"
 #: view/kateview.cpp:1224
 #, kde-format
 msgid "Select to Top of View"
-msgstr "Izvēlēties līdz skata augšai"
+msgstr "Atlasīt līdz skata augšai"
 
 #: view/kateview.cpp:1230
 #, kde-format
@@ -7843,7 +7854,7 @@ msgstr "Ievietot tabulācijas rakstzīmi"
 #: view/kateview.cpp:1345
 #, kde-format
 msgid "Insert Smart Newline"
-msgstr "Ievietot gudrā jaunā rinda"
+msgstr "Ievietot viedo jauno rindu"
 
 #: view/kateview.cpp:1346
 #, kde-format
@@ -7868,7 +7879,7 @@ msgstr "Ievieto jaunu rindu bez atkāpes, neņemot vērā atkāpju iestatījumus
 #: view/kateview.cpp:1363
 #, kde-format
 msgid "Insert a Newline Above Current Line"
-msgstr "Ievieto jaunas rindas rakstzīmi virs pašreizējās rindas"
+msgstr "Ievietot jaunu rindu virs pašreizējās rindas"
 
 #: view/kateview.cpp:1364
 #, kde-format
@@ -7880,7 +7891,7 @@ msgstr ""
 #: view/kateview.cpp:1372
 #, kde-format
 msgid "Insert a Newline Below Current Line"
-msgstr "Ievietot jaunas rindas rakstzīmi pašreizējā rindā"
+msgstr "Ievietot jaunu rindu zem pašreizējās rindas"
 
 #: view/kateview.cpp:1373
 #, kde-format
@@ -7900,8 +7911,8 @@ msgid ""
 "whether tabs should be honored and used or replaced with spaces, in the "
 "configuration dialog."
 msgstr ""
-"Lietojiet šo, lai pievienotu atkāpi izvēlētajam teksta blokam. <br /> <br /> "
-"Konfigurācijas logā varat iestatīt, vai lietot tabulatorus vai aizstāt tos "
+"Lietojiet šo, lai pievienotu atkāpi izvēlētajam teksta blokam.<br /><br /"
+">Konfigurācijas logā varat iestatīt, vai lietot tabulatorus vai aizstāt tos "
 "ar atstarpēm."
 
 #: view/kateview.cpp:1391
@@ -7937,12 +7948,12 @@ msgstr "Izvērst augšējā līmeņa mezglus"
 #: view/kateview.cpp:1434
 #, kde-format
 msgid "Toggle Current Node"
-msgstr "Pārslēgties starp pašreizējiem mezgliem"
+msgstr "Pārslēgt pašreizējo mezglu"
 
 #: view/kateview.cpp:1438
 #, kde-format
 msgid "Toggle Contained Nodes"
-msgstr "Pārslēgties starp saturošajiem mezgliem"
+msgstr "Pārslēgt ietvertos mezglus"
 
 #: view/kateview.cpp:1447
 #, kde-format
@@ -7984,39 +7995,39 @@ msgstr "Ieslēgta pārvietošanās starp lielajiem burtiem"
 msgid "Search wrapped"
 msgstr "Meklēšana sākas no sākuma"
 
-#: view/kateview.cpp:3052
+#: view/kateview.cpp:3056
 #, kde-format
 msgid "Open File"
 msgstr "Atvērt datni"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Align On"
 msgstr "Līdzināt pie"
 
-#: view/kateview.cpp:3995
+#: view/kateview.cpp:3999
 #, kde-format
 msgid "Alignment pattern:"
 msgstr "Līdzināšanas šablons:"
 
-#: view/kateview.cpp:5079
+#: view/kateview.cpp:5083
 #, kde-format
 msgid "Export File as HTML"
 msgstr "Eksportēt datni kā HTML"
 
-#: view/kateviewhelpers.cpp:302 view/kateviewhelpers.cpp:351
-#: view/kateviewhelpers.cpp:1007
+#: view/kateviewhelpers.cpp:323 view/kateviewhelpers.cpp:372
+#: view/kateviewhelpers.cpp:1047
 #, kde-format
 msgctxt "from line - to line"
 msgid "<center>%1<br/>&#x2014;<br/>%2</center>"
 msgstr "<center>%1<br/>&#x2014;<br/>%2</center>"
 
-#: view/kateviewhelpers.cpp:1204
+#: view/kateviewhelpers.cpp:1244
 #, kde-format
 msgid "Available Commands"
 msgstr "Pieejamās komandas"
 
-#: view/kateviewhelpers.cpp:1205
+#: view/kateviewhelpers.cpp:1245
 #, kde-format
 msgid ""
 "<p>For help on individual commands, do <code>'help &lt;command&gt;'</code></"
@@ -8025,17 +8036,17 @@ msgstr ""
 "<p>Atsevišķas komandas aprakstu var iegūt, izpildot <code>„help &lt;"
 "komanda&gt;“</code></p>"
 
-#: view/kateviewhelpers.cpp:1212
+#: view/kateviewhelpers.cpp:1252
 #, kde-format
 msgid "No help for '%1'"
 msgstr "„%1“ nav palīdzības"
 
-#: view/kateviewhelpers.cpp:1215
+#: view/kateviewhelpers.cpp:1255
 #, kde-format
 msgid "No such command <b>%1</b>"
 msgstr "Nav tādas komandas <b>%1</b>"
 
-#: view/kateviewhelpers.cpp:1221
+#: view/kateviewhelpers.cpp:1261
 #, kde-format
 msgid ""
 "<p>This is the Katepart <b>command line</b>.<br />Syntax: <code><b>command "
@@ -8044,41 +8055,41 @@ msgid ""
 "<code><b>help &lt;command&gt;</b></code></p>"
 msgstr ""
 "<p>Šī ir „Katepart“ <b>komandrinda</b>.<br />Sintakse: <code><b>komanda "
-"[ parametri ]</b></code><br />Pieejamo komandu sarakstam "
-"ievadiet<code><b>help list</b></code><br />Atsevišķas komandas aprakstam "
-"ievadiet<code><b>help &lt;komanda&gt;</b></code></p>"
+"[ parametri ]</b></code><br />Pieejamo komandu sarakstam ievadiet "
+"<code><b>help list</b></code><br />Atsevišķas komandas aprakstam ievadiet "
+"<code><b>help &lt;komanda&gt;</b></code></p>"
 
-#: view/kateviewhelpers.cpp:1309 vimode/emulatedcommandbar/commandmode.cpp:212
+#: view/kateviewhelpers.cpp:1349 vimode/emulatedcommandbar/commandmode.cpp:212
 #, kde-format
 msgid "No such command: \"%1\""
 msgstr "Nav tādas komandas: „%1“"
 
-#: view/kateviewhelpers.cpp:1312 vimode/emulatedcommandbar/commandmode.cpp:194
+#: view/kateviewhelpers.cpp:1352 vimode/emulatedcommandbar/commandmode.cpp:194
 #, kde-format
 msgid "Error: No range allowed for command \"%1\"."
 msgstr "Kļūda: diapazons nav atļauts komandai „%1“."
 
-#: view/kateviewhelpers.cpp:1322 vimode/emulatedcommandbar/commandmode.cpp:198
+#: view/kateviewhelpers.cpp:1362 vimode/emulatedcommandbar/commandmode.cpp:198
 #, kde-format
 msgid "Success: "
-msgstr "Izdevies: "
+msgstr "Veiksmīgi: "
 
-#: view/kateviewhelpers.cpp:1336 vimode/emulatedcommandbar/commandmode.cpp:207
+#: view/kateviewhelpers.cpp:1376 vimode/emulatedcommandbar/commandmode.cpp:207
 #, kde-format
 msgid "Command \"%1\" failed."
-msgstr "Komanda „%1“ neizpildījās."
+msgstr "Komanda „%1“ neizdevās."
 
-#: view/kateviewhelpers.cpp:2640 view/kateviewhelpers.cpp:2641
+#: view/kateviewhelpers.cpp:2680 view/kateviewhelpers.cpp:2681
 #, kde-format
 msgid "Mark Type %1"
 msgstr "Marķējuma tips „%1“"
 
-#: view/kateviewhelpers.cpp:2664
+#: view/kateviewhelpers.cpp:2704
 #, kde-format
 msgid "Set Default Mark Type"
-msgstr "Iestatīt noklusēto marķējuma tipu"
+msgstr "Iestatīt noklusējuma marķējuma tipu"
 
-#: view/kateviewhelpers.cpp:2809
+#: view/kateviewhelpers.cpp:2849
 #, kde-format
 msgid "Disable Annotation Bar"
 msgstr "Izslēgt anotāciju joslu"
@@ -8102,7 +8113,7 @@ msgstr "Fona krāsa…"
 #: view/screenshotdialog.cpp:179
 #, kde-format
 msgid "Show Extra Decorations"
-msgstr "Parādīta papildu noformējumu"
+msgstr "Rādīt papildu noformējumu"
 
 #: view/screenshotdialog.cpp:180
 #, kde-format
@@ -8123,7 +8134,7 @@ msgstr "Nerādīt rindu numurus"
 #: view/screenshotdialog.cpp:258
 #, kde-format
 msgid "Show Line Numbers From 1"
-msgstr "Rādīt &rindu numurus no 1"
+msgstr "Rādīt rindu numurus no 1"
 
 #: view/screenshotdialog.cpp:259
 #, kde-format
@@ -8147,10 +8158,9 @@ msgid "All documents written to disk"
 msgstr "Visi dokumenti ir saglabāti diskā"
 
 #: vimode/appcommands.cpp:74
-#, fuzzy, kde-format
-#| msgid "All documents written to disk"
+#, kde-format
 msgid "Only some documents were written to disk"
-msgstr "Visi dokumenti ir saglabāti diskā"
+msgstr "Tikai daži dokumenti tika saglabāti diskā"
 
 #: vimode/appcommands.cpp:79
 #, kde-format
@@ -8166,12 +8176,13 @@ msgid ""
 "<tt>wa</tt> &mdash; writes all documents to disk.</p><p>If no file name is "
 "associated with the document, a file dialog will be shown.</p>"
 msgstr ""
-"<p><b>w/wa &mdash; saglabāt dokumentu(s) diskā</b></p><p>Lietošana:"
-"<tt><b>w[a]</b></tt></p><p>saglabā (raksta) pašreizējo dokumentu diskā. "
-"Izsaukšana var notikt divos veidos:<br /><tt>w</tt> &mdash; saglabā (raksta) "
-"pašreizējo dokumentu diskā<br /><tt>wa</tt> &mdash; saglabā (raksta) visus "
-"dokumentus diskā.</p><p>Ja dokumentam vēl nav piešķirts nekāds nosaukums, "
-"bet to saglabājat diskā, programma atvērs lodziņu ar vaicājumu.</p>"
+"<p><b>w/wa &mdash; saglabāt dokumentu(s) diskā</b></p><p>Lietošana: "
+"<tt><b>w[a]</b></tt></p><p>Saglabā (raksta) pašreizējo(s) dokumentu(s) "
+"diskā. Izsaukšana var notikt divos veidos:<br /><tt>w</tt> &mdash; saglabā "
+"(raksta) pašreizējo dokumentu diskā<br /><tt>wa</tt> &mdash; saglabā "
+"(raksta) visus dokumentus diskā.</p><p>Ja dokumentam vēl nav piešķirts "
+"nekāds nosaukums, bet to saglabājat diskā, programma atvērs lodziņu ar "
+"vaicājumu.</p>"
 
 #: vimode/appcommands.cpp:223
 #, kde-format
@@ -8187,14 +8198,14 @@ msgid ""
 "no file name is associated with the document and it should be written to "
 "disk, a file dialog will be shown.</p>"
 msgstr ""
-"<p><b>q/qa/wq/wqa &mdash; [saglabāt un ] iziet</b></p><p>Lietošana: "
-"<tt><b>[w]q[a]</b></tt></p><p>iziet no programmas. Ja priekšā ir ierakstīts "
+"<p><b>q/qa/wq/wqa &mdash; [saglabāt un] iziet</b></p><p>Lietošana: "
+"<tt><b>[w]q[a]</b></tt></p><p>Iziet no programmas. Ja priekšā ir ierakstīts "
 "<tt>w</tt>, tad dokuments(i) tiek arī saglabāts(i) diskā. Šo komandu varat "
 "izsaukt vairākos veidos:<br /> <tt>q</tt> &mdash; aizver pašreizējo skatu."
-"<br /> <tt>qa</tt> &mdash; aizved visus skatus, t.i., iziet no programmas."
+"<br /> <tt>qa</tt> &mdash; aizver visus skatus, t.i., iziet no programmas."
 "<br /> <tt>wq</tt> &mdash; saglabā pašreizējo dokumentu diskā un aizver "
 "skatu.<br /> <tt>wqa</tt> &mdash; saglabā visus dokumentus diskā un iziet.</"
-"p><p> Visos gadījumos, ja aizveramais skats ir pēdējais skats, programma "
+"p><p>Visos gadījumos, ja aizveramais skats ir pēdējais skats, programma "
 "izslēdzas. Ja dokumentam vēl nav piešķirts nekāds nosaukums, bet to "
 "saglabājat diskā, programma atvērs lodziņu ar vaicājumu.</p>"
 
@@ -8213,7 +8224,7 @@ msgstr ""
 "<p><b>x/xa &mdash; saglabā un iziet</b></p><p>Lietošana: <tt><b>x[a]</b></"
 "tt></p><p>Saglabā dokumentu(-us) un iziet (<b>x</b> — iziet). Šo komandu "
 "varat izsaukt divos veidos:<br /> <tt>x</tt> &mdash; aizver pašreizējo skatu."
-"<br /> <tt>xa</tt> &mdash; aizver visus skatu, proti, iziet no programmas.</"
+"<br /> <tt>xa</tt> &mdash; aizver visus skatus, proti, iziet no programmas.</"
 "p><p>Visos gadījumos, aizverot pēdējo skatu, aizveras arī programma. Ja "
 "dokumentam vēl nav piešķirts nekāds nosaukums, bet to saglabājat diskā, "
 "programma atvērs lodziņu ar vaicājumu.</p><p>Atšķirībā no „w“ komandām šī "
@@ -8238,8 +8249,8 @@ msgid ""
 "same document.</p>"
 msgstr ""
 "<p><b>vs,vsplit&mdash; pašreizējo skatu sadala vertikāli divos</b></"
-"p><p>Usage: <tt><b>vs[plit]</b></tt></p><p>Rezultātā atceras divi viena un "
-"tā paša dokumenta skati.</p>"
+"p><p>Lietošana: <tt><b>vs[plit]</b></tt></p><p>Rezultātā atveras divi viena "
+"un tā paša dokumenta skati.</p>"
 
 #: vimode/appcommands.cpp:264
 #, kde-format
@@ -8248,7 +8259,7 @@ msgid ""
 "b></tt></p><p>After executing it, the current view will be closed.</p>"
 msgstr ""
 "<p><b>clo[se]&mdash; aizver pašreizējo skatu</b></p><p>Lietošana: "
-"<tt><b>clo[se]</b></tt></p><p>pēc palaišanas aizveras pašreizējais skats.</p>"
+"<tt><b>clo[se]</b></tt></p><p>Pēc palaišanas aizveras pašreizējais skats.</p>"
 
 #: vimode/appcommands.cpp:270
 #, kde-format
@@ -8276,7 +8287,7 @@ msgid ""
 msgstr ""
 "<p><b>e[dit] &mdash; pārlādē pašreizējo dokumentu</b></p><p>Lietošana: "
 "<tt><b>e[dit]</b></tt></p><p>Sāk no jauna r<b>e</b>diģēt pašreizējo "
-"dokumenti. Noderīgi, lai pārrediģētu pašreizējo datni, ja tā ir mainīta "
+"dokumentu. Noderīgi, lai pārrediģētu pašreizējo datni, ja tā ir mainīta "
 "diskā.</p>"
 
 #: vimode/appcommands.cpp:528
@@ -8296,10 +8307,11 @@ msgid ""
 "\") in document list. </p><p> <b>[N]</b> defaults to one. </p><p>Wraps "
 "around the start of the document list.</p>"
 msgstr ""
-"<p><b>bp,bprev &mdash; priekšējais buferis</b></p><p>Lietošana: "
+"<p><b>bp,bprev &mdash; iepriekšējais buferis</b></p><p>Lietošana: "
 "<tt><b>bp[revious] [N]</b></tt></p><p>Iet uz iepriekšējo <b>[N].</b> "
 "dokumentu („<b>b</b>uferis“) dokumentu sarakstā. </p><p> <b>[N]</b> "
-"noklusējums ir viens. </p><p>Sāk dokumentu sarakstu no sākuma.</p>"
+"noklusējums ir viens. </p><p>Sasniedzot saraksta sākumu, turpina no beigām.</"
+"p>"
 
 #: vimode/appcommands.cpp:541
 #, kde-format
@@ -8311,8 +8323,8 @@ msgid ""
 msgstr ""
 "<p><b>bn,bnext &mdash; pārslēgties uz nākamo dokumentu</b></p><p>Lietošana: "
 "<tt><b>bn[ext] [N]</b></tt></p><p>Iet uz nākamo <b>[N].</b> dokumentu "
-"(„<b>b</b>uferi“) dokumentu sarakstā.<b>[N]</b> noklusējums ir viens. </"
-"p><p>Sāk dokumentu sarakstu no sākuma.</p>"
+"(„<b>b</b>uferi“) dokumentu sarakstā. <b>[N]</b> noklusējums ir viens. </"
+"p><p>Sasniedzot saraksta beigas, turpina no sākuma.</p>"
 
 #: vimode/appcommands.cpp:549
 #, kde-format
@@ -8321,7 +8333,7 @@ msgid ""
 "tt></p><p>Goes to the <b>f</b>irst document (\"<b>b</b>uffer\") in document "
 "list.</p>"
 msgstr ""
-"<p><b>bf,bfirst &mdash; pirmais dokumentus</b></p><p>Lietošana: "
+"<p><b>bf,bfirst &mdash; pirmais dokuments</b></p><p>Lietošana: "
 "<tt><b>bf[irst]</b></tt></p><p>Iet uz pirmo („<b>f</b>irst“) dokumentu "
 "(„<b>b</b>uferi“) dokumentu sarakstā.</p>"
 
@@ -8385,8 +8397,8 @@ msgid ""
 "search and replace dialog)."
 msgstr ""
 "Kad ieslēgts, „vi“ komandas aizstās „Kate“ iebūvētās komandas. Piemēram, "
-"programma „Ctrl+R“ izmantos atkārtošanai un aizvietos standarta darbību "
-"(parādīt meklēšanas un aizvietošanas logu)."
+"programma „Ctrl+R“ izmantos atkārtošanai un aizstās standarta darbību "
+"(parādīt meklēšanas un aizstāšanas logu)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkViCommandsOverride)
 #: vimode/config/configwidget.ui:38
@@ -8441,7 +8453,7 @@ msgstr "Taustiņu kartēšana"
 #: vimode/config/configwidget.ui:76
 #, kde-format
 msgid "Normal mode"
-msgstr "Normālais režīms"
+msgstr "Parastais režīms"
 
 #. i18n: ectx: property (text), widget (QTableWidget, tblNormalModeMappings)
 #. i18n: ectx: property (text), widget (QTableWidget, tblInsertModeMappings)
@@ -8459,7 +8471,7 @@ msgstr "Komanda"
 #: vimode/config/configwidget.ui:176
 #, kde-format
 msgid "Replacement"
-msgstr "Aizvietojums"
+msgstr "Aizstājums"
 
 #. i18n: ectx: property (text), widget (QTableWidget, tblNormalModeMappings)
 #. i18n: ectx: property (text), widget (QTableWidget, tblInsertModeMappings)
@@ -8502,7 +8514,7 @@ msgid ""
 "\"[n]noremap\" command."
 msgstr ""
 "Nolasīt „vimrc“ datni un mēģināt importēt kartējumus, kas norādīti ar "
-"komandu „[n] noremap“."
+"komandu „[n]noremap“."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnImportNormal)
 #: vimode/config/configwidget.ui:212
@@ -8796,11 +8808,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~| msgid "Highlighting for Ferite"
 #~ msgid "Highlight marker size:"
 #~ msgstr "Ferite izcelšana"
-
-#, fuzzy
-#~| msgid "&Highlight tabulators"
-#~ msgid "Highlight tabulators"
-#~ msgstr "&Izcelt tabulatorus"
 
 #~ msgid "Prefix"
 #~ msgstr "Prefikss"
