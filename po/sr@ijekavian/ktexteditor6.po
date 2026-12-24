@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -360,10 +360,9 @@ msgstr "Прикажи мини‑мапу"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlighting"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "&Истицање"
+msgstr "Истакни тумачења"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
@@ -424,22 +423,21 @@ msgstr "Ређај обиљеживаче у менију:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:349
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Радње увлачења"
+msgstr "Активирање тумачења:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "један клик"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "двоклик"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
@@ -676,20 +674,19 @@ msgstr "Копирај/исијеци текући ред ако ништа ни
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid ""
-#| "When enabled, triple-clicking a line also selects its trailing newline."
+#, kde-format
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
-msgstr "Кад је укључено, троклик на ред бира и његов пратећи нови ред."
+msgstr ""
+"Кад је укључено, избор цијелих редова трокликом или превлачењем по области "
+"бројева редова бира и пратећи нови ред."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
-#, fuzzy, kde-format
-#| msgid "Triple-click selects the trailing newline"
+#, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr "Изабери и пратећи нови ред при троклику"
+msgstr "Обухвати и пратећи нови ред при избору реда"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197

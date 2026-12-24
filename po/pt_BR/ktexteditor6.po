@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-19 07:42-0300\n"
+"PO-Revision-Date: 2026-12-23 05:43-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -365,10 +365,9 @@ msgstr "Mostrar minimapa"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "Highlight tabulators"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "Realçar tabulações"
+msgstr "Anotações de destaque"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264

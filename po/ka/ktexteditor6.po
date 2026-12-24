@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-19 06:10+0100\n"
+"PO-Revision-Date: 2026-12-23 07:49+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -349,10 +349,9 @@ msgstr "მინირუკის ჩვენება"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlighting"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "&გამოკვეთა"
+msgstr "ანოტაციების გამოკვეთა"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
