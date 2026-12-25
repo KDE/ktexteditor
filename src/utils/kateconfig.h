@@ -1471,6 +1471,11 @@ public:
     const QFont &baseFont() const;
 
     void setFont(const QFont &font);
+    void resetFont();
+    bool isFontSet() const
+    {
+        return m_fontSet;
+    }
 
     bool wordWrapMarker() const;
     void setWordWrapMarker(bool on);

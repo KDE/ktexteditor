@@ -1147,6 +1147,7 @@ private:
     // file type !!!
     QString m_fileType;
     bool m_fileTypeSetByUser = false;
+    bool m_fontSetByFileType = false;
 
     /**
      * document is still reloading a file

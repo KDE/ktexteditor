@@ -5876,11 +5876,17 @@ bool KTextEditor::DocumentPrivate::updateFileType(const QString &newType, bool u
         }
 
         // views!
+        bool fontSetBefore = false;
         for (auto view : std::as_const(m_views)) {
             auto v = static_cast<ViewPrivate *>(view);
             v->config()->configStart();
             v->rendererConfig()->configStart();
+            if (m_fontSetByFileType) {
+                v->rendererConfig()->resetFont();
+            }
+            fontSetBefore = fontSetBefore || v->rendererConfig()->isFontSet();
         }
+        m_fontSetByFileType = false;
 
         bool bom_settings = false;
         if (m_bomSetByUser) {
@@ -5893,6 +5899,9 @@ bool KTextEditor::DocumentPrivate::updateFileType(const QString &newType, bool u
         m_config->configEnd();
         for (auto view : std::as_const(m_views)) {
             auto v = static_cast<ViewPrivate *>(view);
+            if (!fontSetBefore && v->rendererConfig()->isFontSet()) {
+                m_fontSetByFileType = true;
+            }
             v->config()->configEnd();
             v->rendererConfig()->configEnd();
         }

@@ -999,6 +999,17 @@ void KateRendererConfig::setFont(const QFont &font)
     configEnd();
 }
 
+void KateRendererConfig::resetFont()
+{
+    if (!m_fontSet || isGlobal()) {
+        return;
+    }
+
+    configStart();
+    m_fontSet = false;
+    configEnd();
+}
+
 bool KateRendererConfig::wordWrapMarker() const
 {
     if (m_wordWrapMarkerSet || isGlobal()) {
