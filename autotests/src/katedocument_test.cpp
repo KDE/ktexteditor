@@ -1293,3 +1293,28 @@ void KateDocumentTest::testMarksAfterJoiningLines()
         }
     }
 }
+
+void KateDocumentTest::testKateConfigHighlighting()
+{
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+
+    QFile configFile(dir.filePath(QStringLiteral(".kateconfig")));
+    QVERIFY(configFile.open(QIODevice::WriteOnly | QIODevice::Text));
+    configFile.write("kate-wildcard(*.json): hl XML;\n");
+    configFile.close();
+
+    const QString jsonPath = dir.filePath(QStringLiteral("test.json"));
+    QFile jsonFile(jsonPath);
+    QVERIFY(jsonFile.open(QIODevice::WriteOnly | QIODevice::Text));
+    jsonFile.write("{\n  \"a\": 1\n}\n");
+    jsonFile.close();
+
+    KTextEditor::DocumentPrivate doc;
+    QVERIFY(doc.openUrl(QUrl::fromLocalFile(jsonPath)));
+    QCOMPARE(doc.highlightingMode(), QStringLiteral("XML"));
+
+    // Ensure non-user updateFileType (e.g. during save) does not overwrite .kateconfig hl
+    doc.updateFileType(QStringLiteral("JSONC"), false);
+    QCOMPARE(doc.highlightingMode(), QStringLiteral("XML"));
+}

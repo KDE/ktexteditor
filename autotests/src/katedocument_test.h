@@ -137,6 +137,7 @@ private Q_SLOTS:
     void testSaveAsOntoFileOpenInOtherDocument();
     void testDeleteDocumentWithViews();
     void testMarksAfterJoiningLines();
+    void testKateConfigHighlighting();
 };
 
 #endif // KATE_DOCUMENT_TEST_H

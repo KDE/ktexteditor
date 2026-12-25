@@ -2380,6 +2380,10 @@ bool KTextEditor::DocumentPrivate::openFile()
         setEncoding(mimeType.mid(pos + 1));
     }
 
+    if (!m_reloading) {
+        m_hlSetByUser = false;
+    }
+
     // update file type, we do this here PRE-LOAD, therefore pass file name for reading from
     updateFileType(KTextEditor::EditorPrivate::self()->modeManager()->fileType(this, localFilePath()));
 
@@ -5480,7 +5484,9 @@ void KTextEditor::DocumentPrivate::readVariableLine(const QString &t, KTextEdito
                     m_config->setRemoveSpaces(0);
                 }
             } else if (var == QLatin1String("syntax") || var == QLatin1String("hl")) {
-                setHighlightingMode(val);
+                if (setHighlightingMode(val)) {
+                    setDontChangeHlOnSave();
+                }
             } else if (var == QLatin1String("mode")) {
                 setMode(val);
             } else if (var == QLatin1String("encoding")) {
