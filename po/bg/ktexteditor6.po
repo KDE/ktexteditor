@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-14 12:46+0100\n"
+"PO-Revision-Date: 2026-12-24 13:10+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -349,10 +349,9 @@ msgstr "Показване на миникарта"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlighting"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "Откро&яване"
+msgstr "Открояване на бележките"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
@@ -410,22 +409,21 @@ msgstr "Сортиране на меню с отметки:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:349
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "Действия при отстъп"
+msgstr "Активиране на бележките:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "Единично кликване"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "Двойно кликване"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
