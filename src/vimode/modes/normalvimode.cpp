@@ -2238,17 +2238,14 @@ Range NormalViMode::motionToEndOfPrevWord()
 
     m_stickyColumn = -1;
 
-    for (int i = 0; i < getCount(); i++) {
-        c = findPrevWordEnd(c.line(), c.column());
+    c = findPrevWordEnd(c.line(), c.column(), false, getCount());
 
-        if (c.isValid()) {
-            r.endColumn = c.column();
-            r.endLine = c.line();
-        } else {
-            r.endColumn = 0;
-            r.endLine = 0;
-            break;
-        }
+    if (c.isValid()) {
+        r.endColumn = c.column();
+        r.endLine = c.line();
+    } else {
+        r.endColumn = 0;
+        r.endLine = 0;
     }
 
     return r;
@@ -2261,17 +2258,14 @@ Range NormalViMode::motionToEndOfPrevWORD()
 
     m_stickyColumn = -1;
 
-    for (int i = 0; i < getCount(); i++) {
-        c = findPrevWORDEnd(c.line(), c.column());
+    c = findPrevWORDEnd(c.line(), c.column(), false, getCount());
 
-        if (c.isValid()) {
-            r.endColumn = c.column();
-            r.endLine = c.line();
-        } else {
-            r.endColumn = 0;
-            r.endLine = 0;
-            break;
-        }
+    if (c.isValid()) {
+        r.endColumn = c.column();
+        r.endLine = c.line();
+    } else {
+        r.endColumn = 0;
+        r.endLine = 0;
     }
 
     return r;

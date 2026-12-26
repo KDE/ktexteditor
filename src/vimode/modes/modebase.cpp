@@ -31,12 +31,6 @@
 using namespace Qt::StringLiterals;
 using namespace KateVi;
 
-// TODO: the "previous word/WORD [end]" methods should be optimized. now they're being called in a
-// loop and all calculations done up to finding a match are trown away when called with a count > 1
-// because they will simply be called again from the last found position.
-// They should take the count as a parameter and collect the positions in a QList, then return
-// element (count - 1)
-
 ////////////////////////////////////////////////////////////////////////////////
 // HELPER METHODS
 ////////////////////////////////////////////////////////////////////////////////
@@ -279,14 +273,12 @@ KTextEditor::Cursor ModeBase::findNextWORDStart(int fromLine, int fromColumn, bo
     return KTextEditor::Cursor(l, c);
 }
 
-KTextEditor::Cursor ModeBase::findPrevWordEnd(int fromLine, int fromColumn, bool onlyCurrentLine) const
+KTextEditor::Cursor ModeBase::findPrevWordEnd(int fromLine, int fromColumn, bool onlyCurrentLine, int count) const
 {
-    QString line = getLine(fromLine);
-
     QString endOfWordPattern = QStringLiteral("\\S\\s|\\S$|\\S\\b|\\w\\W|^$");
 
     if (m_extraWordCharacters.length() > 0) {
-        endOfWordPattern.append(QLatin1String("|[") + m_extraWordCharacters + QLatin1String("][^") + m_extraWordCharacters + QLatin1Char(']'));
+        endOfWordPattern.append(QLatin1String("|[") + m_extraWordCharacters + QLatin1String("][^") + m_extraWordCharacters +        QLatin1Char(']'));
     }
 
     const QRegularExpression endOfWord(endOfWordPattern, QRegularExpression::UseUnicodePropertiesOption);
@@ -294,21 +286,26 @@ KTextEditor::Cursor ModeBase::findPrevWordEnd(int fromLine, int fromColumn, bool
     int l = fromLine;
     int c = fromColumn;
 
-    bool found = false;
+    KTextEditor::Cursor result;
 
-    while (!found) {
+    if (count <= 0) {
+        return KTextEditor::Cursor(fromLine, fromColumn);
+    }
+    QString line = getLine(fromLine);
+
+    while (count > 0) {
         int c1 = line.lastIndexOf(endOfWord, c - 1);
 
         if (c1 != -1 && c - 1 != -1) {
-            found = true;
             c = c1;
+            count --;
+            result = KTextEditor::Cursor(l, c1);
         } else {
             if (onlyCurrentLine) {
                 return KTextEditor::Cursor::invalid();
             } else if (l > 0) {
                 line = getLine(--l);
                 c = line.length();
-
                 continue;
             } else {
                 return KTextEditor::Cursor::invalid();
@@ -316,42 +313,42 @@ KTextEditor::Cursor ModeBase::findPrevWordEnd(int fromLine, int fromColumn, bool
         }
     }
 
-    return KTextEditor::Cursor(l, c);
+    return result;
 }
 
-KTextEditor::Cursor ModeBase::findPrevWORDEnd(int fromLine, int fromColumn, bool onlyCurrentLine) const
+KTextEditor::Cursor ModeBase::findPrevWORDEnd(int fromLine, int fromColumn, bool onlyCurrentLine, int count) const
 {
-    QString line = getLine(fromLine);
-
     static const QRegularExpression endOfWORDPattern(QStringLiteral("\\S\\s|\\S$|^$"), QRegularExpression::UseUnicodePropertiesOption);
 
     int l = fromLine;
     int c = fromColumn;
 
-    bool found = false;
+    KTextEditor::Cursor result;
 
-    while (!found) {
+    Q_ASSERT(count > 0);
+    QString line = getLine(fromLine);
+
+    while (count > 0) {
         int c1 = line.lastIndexOf(endOfWORDPattern, c - 1);
 
         if (c1 != -1 && c - 1 != -1) {
-            found = true;
             c = c1;
+            count --;
+            result = KTextEditor::Cursor(l, c1);
         } else {
             if (onlyCurrentLine) {
                 return KTextEditor::Cursor::invalid();
             } else if (l > 0) {
                 line = getLine(--l);
                 c = line.length();
-
                 continue;
             } else {
-                c = 0;
                 return KTextEditor::Cursor::invalid();
             }
         }
     }
 
-    return KTextEditor::Cursor(l, c);
+    return result;
 }
 
 KTextEditor::Cursor ModeBase::findPrevWordStart(int fromLine, int fromColumn, bool onlyCurrentLine) const
