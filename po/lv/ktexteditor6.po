@@ -14,16 +14,16 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: completion/katecompletionmodel.cpp:147
 #, kde-format
@@ -355,10 +355,9 @@ msgstr "Rādīt minikarti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlight tabulators"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "&Izcelt tabulatorus"
+msgstr "Izcelt anotācijas"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
@@ -1253,7 +1252,7 @@ msgid ""
 "loss in case of a system crash."
 msgstr ""
 "%1 dublē nesaglabātās datnes „maiņatmiņas datnēs“. Maiņatmiņas datnes ļauj "
-"%1 atgūt Jūsu darbu sistēmas avārijas gadījumā. Izslēdzot maiņatmiņas "
+"%1 atgūt jūsu darbu sistēmas avārijas gadījumā. Izslēdzot maiņatmiņas "
 "datnes, sistēmas avārijas gadījumā var zaudēt datus."
 
 #: dialogs/katedialogs.cpp:1039
@@ -1706,8 +1705,8 @@ msgid ""
 "in the open/save dialog or by using a command line option."
 msgstr ""
 "Tas nosaka standarta kodējumu, ko izmantot, atverot/saglabājot datnes, ja "
-"vien tas nav mainīts atvēršanas/saglabāšanas lodziņā vai ar komandrindas "
-"opcijas palīdzību."
+"vien tas nav mainīts atvēršanas/saglabāšanas dialoglodziņā vai ar "
+"komandrindas opcijas palīdzību."
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncodingDetection)
 #: dialogs/opensaveconfigwidget.ui:57
@@ -1746,7 +1745,7 @@ msgid ""
 "detection will run, if both fail the fallback encoding will be tried."
 msgstr ""
 "Tas nosaka atkāpšanās kodējumu datnes atvēršanai, ja ne standarta kodējuma "
-"izvēle, ne atvēršanas/saglabāšanas lodziņā vai komandrindā norādītais "
+"izvēle, ne atvēršanas/saglabāšanas dialoglodziņā vai komandrindā norādītais "
 "kodējums neatbilst datnes saturam. Pirms izmantot šo, mēģinās noteikt "
 "kodējumu, meklējot baitu secības marķieri datnes sākumā: ja tas tiks "
 "atrasts, tiks izvēlēts pareizais unikoda kodējums, bet pretējā gadījumā "
@@ -1838,7 +1837,7 @@ msgid ""
 "Depending on the choice, trailing spaces are removed when saving a document, "
 "either in the entire document or only of modified lines."
 msgstr ""
-"Atkarībā no izvēles, saglabājot dokumentu, beigu atstarpes tiek izņemtas, "
+"Atkarībā no izvēles, saglabājot dokumentu, beigu atstarpes tiek noņemtas, "
 "vai nu no visa dokumenta vai tikai no izmainītajām rindām."
 
 #. i18n: ectx: property (text), widget (QLabel, lblRemoveTrailingSpaces)
@@ -3343,7 +3342,7 @@ msgstr "Pārvietot izvēlētās rindas augšup."
 #: script/data/commands/utils.js:416
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
-msgstr "Izņemt dublējošās rindas no atlasītā teksta vai visa dokumenta."
+msgstr "Noņemt dublējošās rindas no atlasītā teksta vai visa dokumenta."
 
 #: script/data/commands/utils.js:418
 #, kde-format
@@ -3386,7 +3385,7 @@ msgstr ""
 #: script/data/commands/utils.js:428
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
-msgstr "Izņem tukšās rindas no atlasītās daļas vai visa dokumenta."
+msgstr "Noņem tukšās rindas no atlasītās daļas vai visa dokumenta."
 
 #: script/data/commands/utils.js:430
 #, kde-format
@@ -3436,7 +3435,7 @@ msgid ""
 "this to achieve the same:<br><code>filter 'line.length > 0'</code>"
 msgstr ""
 "Dodot „JavaScript“ funkciju kā parametru, izsaukt to (iezīmētu) rindu "
-"sarakstam un izņemt tās rindas, kurām atpakaļizsaukums atgriež „false“. "
+"sarakstam un noņemt tās rindas, kurām atpakaļizsaukums atgriež „false“. "
 "<br>Piemērs (skatiet arī <code>rmblank</code>):<br><code>filter 'function(l)"
 "{return l.length > 0;}'</code><br>Lai ietaupītu laiku, varat darīt arī šādi:"
 "<br><code>filter 'line.length > 0'</code>"
@@ -5319,11 +5318,11 @@ msgid ""
 "remove trailing spaces only of modified lines.</li><li><b>all</b>: remove "
 "trailing spaces in the entire document.</li></ul></p>"
 msgstr ""
-"<p>set-remove-trailing-spaces <b>režīms</b></p><p>Izņemt beigu atstarpes "
+"<p>set-remove-trailing-spaces <b>režīms</b></p><p>Noņemt beigu atstarpes "
 "dokumentā atkarībā no <b>režīma</b>.</p><p>Iespējamās vērtības:"
-"<ul><li><b>none</b>: nekad neizņemt beigu atstarpes.</li><li><b>modified</"
-"b>: beigu atstarpes izņemt tikai izmainītajās rindās.</li><li><b>all</b>: "
-"beigu atstarpes izņemt visā dokumentā.</li></ul></p>"
+"<ul><li><b>none</b>: nekad nenoņemt beigu atstarpes.</li><li><b>modified</"
+"b>: beigu atstarpes noņemt tikai izmainītajās rindās.</li><li><b>all</b>: "
+"beigu atstarpes noņemt visā dokumentā.</li></ul></p>"
 
 #: utils/katecmds.cpp:124
 #, kde-format
@@ -6463,7 +6462,7 @@ msgstr "Aizstāt tabulācijas ar atstarpēm."
 #, kde-format
 msgctxt "short translation please"
 msgid "Remove trailing spaces when saving the document."
-msgstr "Saglabājot dokumentu, izņemt rindu beigu atstarpes."
+msgstr "Saglabājot dokumentu, noņemt rindu beigu atstarpes."
 
 #: variableeditor/variablelineedit.cpp:285
 #, kde-format
@@ -6803,7 +6802,7 @@ msgid ""
 msgstr ""
 "Izmantojiet šo opciju, lai aplauztu pašreizējo rindu vai pārformatētu "
 "atlasītās rindas kā rindkopu, lai tās ietilptu „Aplauzt vārdus pie“ "
-"iestatījumā konfigurācijas lodziņā.<br /><br />Šī ir statiska vārdu "
+"iestatījumā konfigurācijas dialoglodziņā.<br /><br />Šī ir statiska vārdu "
 "aplaušana, kas nozīmē, ka tiek izmainīts dokuments."
 
 #: view/kateview.cpp:503
@@ -7006,7 +7005,7 @@ msgstr ""
 #: view/kateview.cpp:636
 #, kde-format
 msgid "Remove Trailing Spaces"
-msgstr "Izņemt beigu atstarpes"
+msgstr "Noņemt beigu atstarpes"
 
 #: view/kateview.cpp:654
 #, kde-format
@@ -7056,7 +7055,8 @@ msgid ""
 "This command opens a dialog and lets you choose a line that you want the "
 "cursor to move to."
 msgstr ""
-"Šī komanda atver lodziņu un ļauj izvēlēties rindu, uz kuru pārvietot kursoru."
+"Šī komanda atver dialoglodziņu un ļauj izvēlēties rindu, uz kuru pārvietot "
+"kursoru."
 
 #: view/kateview.cpp:684
 #, kde-format
@@ -7585,7 +7585,7 @@ msgstr "Notīrīt vārdnīcu diapazonus"
 msgid ""
 "Remove all the separate dictionary ranges that were set for spell checking."
 msgstr ""
-"Izņemt visus atsevišķo vārdnīcu diapazonus, kas tika iestatīti "
+"Noņemt visus atsevišķo vārdnīcu diapazonus, kas tika iestatīti "
 "pareizrakstības pārbaudei."
 
 #: view/kateview.cpp:992
@@ -8181,7 +8181,7 @@ msgstr ""
 "diskā. Izsaukšana var notikt divos veidos:<br /><tt>w</tt> &mdash; saglabā "
 "(raksta) pašreizējo dokumentu diskā<br /><tt>wa</tt> &mdash; saglabā "
 "(raksta) visus dokumentus diskā.</p><p>Ja dokumentam vēl nav piešķirts "
-"nekāds nosaukums, bet to saglabājat diskā, programma atvērs lodziņu ar "
+"nekāds nosaukums, bet to saglabājat diskā, programma atvērs dialoglodziņu ar "
 "vaicājumu.</p>"
 
 #: vimode/appcommands.cpp:223
@@ -8199,15 +8199,15 @@ msgid ""
 "disk, a file dialog will be shown.</p>"
 msgstr ""
 "<p><b>q/qa/wq/wqa &mdash; [saglabāt un] iziet</b></p><p>Lietošana: "
-"<tt><b>[w]q[a]</b></tt></p><p>Iziet no programmas. Ja priekšā ir ierakstīts "
+"<tt><b>[w]q[a]</b></tt></p><p>Iziet no lietotnes. Ja priekšā ir ierakstīts "
 "<tt>w</tt>, tad dokuments(i) tiek arī saglabāts(i) diskā. Šo komandu varat "
 "izsaukt vairākos veidos:<br /> <tt>q</tt> &mdash; aizver pašreizējo skatu."
-"<br /> <tt>qa</tt> &mdash; aizver visus skatus, t.i., iziet no programmas."
+"<br /> <tt>qa</tt> &mdash; aizver visus skatus, t.i., iziet no lietotnes."
 "<br /> <tt>wq</tt> &mdash; saglabā pašreizējo dokumentu diskā un aizver "
 "skatu.<br /> <tt>wqa</tt> &mdash; saglabā visus dokumentus diskā un iziet.</"
-"p><p>Visos gadījumos, ja aizveramais skats ir pēdējais skats, programma "
+"p><p>Visos gadījumos, ja aizveramais skats ir pēdējais skats, lietotne "
 "izslēdzas. Ja dokumentam vēl nav piešķirts nekāds nosaukums, bet to "
-"saglabājat diskā, programma atvērs lodziņu ar vaicājumu.</p>"
+"saglabājat diskā, lietotne atvērs dialoglodziņu ar vaicājumu.</p>"
 
 #: vimode/appcommands.cpp:238
 #, kde-format
@@ -8224,11 +8224,11 @@ msgstr ""
 "<p><b>x/xa &mdash; saglabā un iziet</b></p><p>Lietošana: <tt><b>x[a]</b></"
 "tt></p><p>Saglabā dokumentu(-us) un iziet (<b>x</b> — iziet). Šo komandu "
 "varat izsaukt divos veidos:<br /> <tt>x</tt> &mdash; aizver pašreizējo skatu."
-"<br /> <tt>xa</tt> &mdash; aizver visus skatus, proti, iziet no programmas.</"
-"p><p>Visos gadījumos, aizverot pēdējo skatu, aizveras arī programma. Ja "
+"<br /> <tt>xa</tt> &mdash; aizver visus skatus, proti, iziet no lietotnes.</"
+"p><p>Visos gadījumos, aizverot pēdējo skatu, aizveras arī lietotne. Ja "
 "dokumentam vēl nav piešķirts nekāds nosaukums, bet to saglabājat diskā, "
-"programma atvērs lodziņu ar vaicājumu.</p><p>Atšķirībā no „w“ komandām šī "
-"komanda saglabā (raksta) dokumentu tikai tad, ja tas ir mainīts.</p>"
+"lietotne atvērs dialoglodziņu ar vaicājumu.</p><p>Atšķirībā no „w“ komandām "
+"šī komanda saglabā (raksta) dokumentu tikai tad, ja tas ir mainīts.</p>"
 
 #: vimode/appcommands.cpp:252
 #, kde-format
@@ -8498,7 +8498,7 @@ msgstr "Vizuālais režīms"
 #: vimode/config/configwidget.ui:195
 #, kde-format
 msgid "Remove selected"
-msgstr "Izņemt izvēlēto"
+msgstr "Noņemt izvēlēto"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnAddNewRow)
 #: vimode/config/configwidget.ui:202
@@ -8602,11 +8602,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ "Pārbaudiet, vai jums ir lasīšanas atļauja šai datnei."
 
 #, fuzzy
-#~| msgid ""
-#~| "The file %1 was opened with %2 encoding but contained invalid "
-#~| "characters. It is set to read-only mode, as saving might destroy its "
-#~| "content. Either reopen the file with the correct encoding chosen or "
-#~| "enable the read-write mode again in the menu to be able to edit it."
 #~ msgid ""
 #~ "The file %1 was opened with %2 encoding but contained invalid characters. "
 #~ "It is set to read-only mode, as saving might destroy its content. Either "
@@ -8619,10 +8614,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ "kodējumu, vai arī izvēlnē ieslēdziet rediģēšanas režīmu."
 
 #, fuzzy
-#~| msgid ""
-#~| "The file %1 was opened and contained lines longer than the configured "
-#~| "Line Length Limit (%2 characters).<br />Those lines were wrapped and the "
-#~| "document is set to read-only mode, as saving will modify its content."
 #~ msgid ""
 #~ "The file %1 was opened and contained lines longer than the configured "
 #~ "Line Length Limit (%2 characters).<br/>The longest of those lines was %3 "
@@ -8677,28 +8668,20 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Iet uz"
 
 #, fuzzy
-#~| msgid "&Default schema for %1:"
 #~ msgid "&Default theme for %1:"
 #~ msgstr "&Noklusētā %1 shēma:"
 
 #, fuzzy
-#~| msgid "Automatic Spell Checking"
 #~ msgid "Automatic Selection"
 #~ msgstr "Automātiska pareizrakstības pārbaude"
 
 #, fuzzy
-#~| msgid ""
-#~| "Meaning of current icon: Document was modified or deleted by another "
-#~| "program"
 #~ msgid "Meaning of current icon: Document was modified or deleted on disk"
 #~ msgstr ""
 #~ "Pašreizējās ikonas nozīme: Dokumentu ir modificējusi vai izdzēsusi cita "
 #~ "programma"
 
 #, fuzzy
-#~| msgid ""
-#~| "Meaning of current icon: Document was modified or deleted by another "
-#~| "program"
 #~ msgid "Meaning of current icon: Document is in read-only mode"
 #~ msgstr ""
 #~ "Pašreizējās ikonas nozīme: Dokumentu ir modificējusi vai izdzēsusi cita "
@@ -8757,12 +8740,10 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Alternatīvais datņu katalogs"
 
 #, fuzzy
-#~| msgid "Directory"
 #~ msgid "Directory:"
 #~ msgstr "Datņu katalogs"
 
 #, fuzzy
-#~| msgid "Folder Config File"
 #~ msgid "Directory for swp files"
 #~ msgstr "Mapes konfigurācijas datne"
 
@@ -8773,7 +8754,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Aktivēt statisko teksta a&plaušanu"
 
 #, fuzzy
-#~| msgid "Show Static &Word Wrap Marker"
 #~ msgid "Show static word wra&p marker"
 #~ msgstr "Rādīt statiskās teksta &aplaušanas marķierus"
 
@@ -8784,7 +8764,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Ieslēgt automātiskās iekavas"
 
 #, fuzzy
-#~| msgid "Align dynamically wrapped lines to indentation depth:"
 #~ msgid "&Align dynamically wrapped lines to indentation depth:"
 #~ msgstr "Izlīdzināt dinamiski aplauztās rindas ar atkāpi:"
 
@@ -8794,18 +8773,14 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Ja ieslēgts, teksta rindas tiks aplauztas pie skata loga robežas."
 
 #, fuzzy
-#~| msgid "Dynamic &word wrap indicators (if applicable):"
 #~ msgid "D&ynamic word wrap indicators (if applicable):"
 #~ msgstr "Dinamiskās &teksta aplaušanas indikators (ja attiecināms):"
 
 #, fuzzy
-#~| msgctxt "value for variale remove-trailing-spaces"
-#~| msgid "all"
 #~ msgid "All"
 #~ msgstr "viss"
 
 #, fuzzy
-#~| msgid "Highlighting for Ferite"
 #~ msgid "Highlight marker size:"
 #~ msgstr "Ferite izcelšana"
 
@@ -9079,7 +9054,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Eksportē shēmu"
 
 #, fuzzy
-#~| msgid "Replace existing schema %1"
 #~ msgid "Replace existing theme %1"
 #~ msgstr "Aizvietot esošo shēmu %1"
 
@@ -10273,12 +10247,10 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Pārrakstīt datni uz diska ar redaktora saturu."
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgid "Close the document."
 #~ msgstr "Aizvērt dokumentu"
 
 #, fuzzy
-#~| msgid "Besides white space changes, the files are identical."
 #~ msgid "Ignoring amount of white space changed, the files are identical."
 #~ msgstr "Bez atstarpju atšķirībām, datņu saturs ir identisks."
 
@@ -10307,7 +10279,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "KDE noklusētais"
 
 #, fuzzy
-#~| msgid "Vi Input Mode"
 #~ msgid "InputMode"
 #~ msgstr "Vi ievades režīms"
 
@@ -10334,15 +10305,11 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "PostScript Printer Description"
 
 #, fuzzy
-#~| msgid " character"
-#~| msgid_plural " characters"
 #~ msgctxt "spinbox special value for 1"
 #~ msgid "1 character"
 #~ msgstr " rakstzīme"
 
 #, fuzzy
-#~| msgid " character"
-#~| msgid_plural " characters"
 #~ msgctxt "suffix for spinbox >1 wrap words at (value is at 20 or larger)"
 #~ msgid " characters"
 #~ msgstr " rakstzīme"
@@ -10351,7 +10318,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Konfigurācijas datnes meklēšanas &dziļums:"
 
 #, fuzzy
-#~| msgid "&Indentation width:"
 #~ msgid "Indentation width"
 #~ msgstr "At&kāpes platums:"
 
@@ -10390,7 +10356,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Nevar atrast “%1”"
 
 #, fuzzy
-#~| msgid "Auto Word Completion"
 #~ msgid "A&uto Word Completion HI"
 #~ msgstr "Automātiska vārdu pabeigšana"
 
@@ -10601,7 +10566,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Izgriezumi"
 
 #, fuzzy
-#~| msgid "<empty repository>"
 #~ msgid "<empty repository>"
 #~ msgstr "<tukšs repozitorijs>"
 
@@ -10617,12 +10581,10 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Izvades datni '%1' neizdevās atvērt rakstīšanai"
 
 #, fuzzy
-#~| msgid "Cannot open snippet repository %1."
 #~ msgid "Cannot open snippet repository %1."
 #~ msgstr "Neizdevās atvērt izgriezumu repozitoriju %1."
 
 #, fuzzy
-#~| msgid "Invalid XML snippet file: %1"
 #~ msgid "Invalid XML snippet file: %1"
 #~ msgstr "Nederīga XML izgriezuma datne: %1"
 
@@ -10709,7 +10671,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Pāriet lejup"
 
 #, fuzzy
-#~| msgid "Error: can't open utils.js"
 #~ msgid "Error: cannot open utils.js"
 #~ msgstr "Kļūda: nevar atvērt utils.js"
 
@@ -10732,7 +10693,6 @@ msgstr "Marķējums nav pievienots: %1"
 #~ msgstr "Rādīt/slēpt JavaScript konsoli skata apakšā."
 
 #, fuzzy
-#~| msgid "Always On"
 #~ msgid "Always on"
 #~ msgstr "Vienmēr ieslēgts"
 
@@ -10741,25 +10701,18 @@ msgstr "Marķējums nav pievienots: %1"
 #~ "Atvainojiet, bet Kate nespēj aizvietot pārejas jaunā rindā (pagaidām)"
 
 #, fuzzy
-#~| msgid "Print the current document."
 #~ msgid "Modify the current snippet"
 #~ msgstr "Izdrukāt šo dokumentu."
 
 #, fuzzy
-#~| msgid "Create New Snippet Repository"
 #~ msgid "Create a new repository file"
 #~ msgstr "Izveidot jaunu izgriezumu repozitoriju"
 
 #, fuzzy
-#~| msgid "Create Snippet"
 #~ msgid "Kate Snippets"
 #~ msgstr "Izveidot izgriezumu"
 
 #, fuzzy
-#~| msgid ""
-#~| "You have edited a data file not located in your personal data directory; "
-#~| "as such, a renamed clone of the original data file has been created "
-#~| "within your personal data directory."
 #~ msgid ""
 #~ "You have edited a data file not located in your personal data directory, "
 #~ "but a suitable filename could not be generated for storing a clone of the "
@@ -10769,18 +10722,14 @@ msgstr "Marķējums nav pievienots: %1"
 #~ "to šajā mapē tika izveidota oriģinālās datnes kopija ar citu nosaukumu."
 
 #, fuzzy
-#~| msgid "Get New Snippets"
 #~ msgid "New Snippet"
 #~ msgstr "Ielādēt jaunus izgriezumus"
 
 #, fuzzy
-#~| msgid "&File types:"
 #~ msgid "all file types"
 #~ msgstr "&Datnes tipi:"
 
 #, fuzzy
-#~| msgid ""
-#~| "Do you really want to delete the repository \"%1\" with all its snippets?"
 #~ msgid ""
 #~ "Do you really want to delete the file '%1' from the repository? This "
 #~ "action is irreversible."
@@ -10789,42 +10738,34 @@ msgstr "Marķējums nav pievienots: %1"
 #~ "izgriezumiem?"
 
 #, fuzzy
-#~| msgid "Invalid XML snippet file: %1"
 #~ msgid "Deleting snippet file"
 #~ msgstr "Nederīga XML izgriezuma datne: %1"
 
 #, fuzzy
-#~| msgid "Name unspecified"
 #~ msgid "No file specified"
 #~ msgstr "Nosaukums nav norādīts"
 
 #, fuzzy
-#~| msgid "Output file '%1' could not be opened for writing"
 #~ msgid "File could not be copied to repository"
 #~ msgstr "Izvades datni '%1' neizdevās atvērt rakstīšanai"
 
 #, fuzzy
-#~| msgid "Edit Snippet Repository %1"
 #~ msgid "Snippet Repository:"
 #~ msgstr "Rediģēt izgriezumu repozitoriju %1"
 
 #, fuzzy
-#~| msgid "Snippets..."
 #~ msgid "New Snippet File..."
 #~ msgstr "Izgriezumi..."
 
 #, fuzzy
-#~| msgid "Get New Snippets"
 #~ msgid "Get New Snippets..."
 #~ msgstr "Ielādēt jaunus izgriezumus"
 
 #, fuzzy
-#~| msgid "Invalid XML snippet file: %1"
 #~ msgid "listing by snippet file"
 #~ msgstr "Nederīga XML izgriezuma datne: %1"
 
 #, fuzzy
-#~| msgid "Create Snippet"
 #~ msgid "Kate Part Snippets"
 #~ msgstr "Izveidot izgriezumu"
 

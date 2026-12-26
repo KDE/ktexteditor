@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:01+0000\n"
-"PO-Revision-Date: 2026-12-19 09:52+0200\n"
+"PO-Revision-Date: 2026-12-25 14:14+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -358,10 +358,9 @@ msgstr "Показувати мінікарту"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "Highlight tabulators"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "Підсвічувати табулятори"
+msgstr "Підсвічувати анотації"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264

@@ -5793,7 +5793,7 @@ msgstr "провера правописа у лету"
 #: utils/kateglobal.cpp:92
 #, kde-format
 msgid "Pascal Létourneau"
-msgstr "Паскал Летурнo"
+msgstr "Паскал Летурно"
 
 #: utils/kateglobal.cpp:92
 #, kde-format
