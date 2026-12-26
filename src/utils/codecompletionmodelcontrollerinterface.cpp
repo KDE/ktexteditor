@@ -9,7 +9,7 @@
 #include <QModelIndex>
 #include <QRegularExpression>
 
-#include <kateconfig.h>
+#include "kateconfig.h"
 #include <ktexteditor/document.h>
 #include <ktexteditor/view.h>
 

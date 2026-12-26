@@ -8,8 +8,8 @@
 
 #include <KTextEditor/Message>
 
+#include "kateanimation.h"
 #include <KMessageWidget>
-#include <kateanimation.h>
 
 #include <QEvent>
 #include <QShowEvent>
