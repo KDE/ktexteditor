@@ -4693,8 +4693,6 @@ void KateViewInternal::inputMethodEvent(QInputMethodEvent *e)
     }
 
     if (!e->commitString().isEmpty() || e->replacementLength()) {
-        KTextEditor::Range preeditRange = *m_imPreeditRange;
-
         KTextEditor::Cursor start(m_imPreeditRange->start().line(), m_imPreeditRange->start().column() + e->replacementStart());
         KTextEditor::Cursor removeEnd = start + KTextEditor::Cursor(0, e->replacementLength());
 
@@ -4711,8 +4709,9 @@ void KateViewInternal::inputMethodEvent(QInputMethodEvent *e)
 
         doc()->editEnd();
 
-        // Revert to the same range as above
-        m_imPreeditRange->setRange(preeditRange);
+        // Reposition preedit range to the post-commit cursor so any new preedit text
+        // arriving in the same event is inserted after the committed text, not before it.
+        m_imPreeditRange->setRange(KTextEditor::Range(m_cursor, m_cursor));
     }
 
     if (!e->preeditString().isEmpty()) {

@@ -22,6 +22,7 @@
 #include <ktexteditor/movingrange.h>
 
 #include <KLineEdit>
+#include <QInputMethodEvent>
 #include <QScrollBar>
 #include <QSignalSpy>
 #include <QStandardPaths>
@@ -1061,6 +1062,48 @@ void KateViewTest::testMinimapWithRangeEndingBehindLineEnd()
     auto *scrollBar = view->getViewInternal()->m_lineScroll;
     QTRY_VERIFY_WITH_TIMEOUT(scrollBar->isVisible(), 5000);
     QVERIFY(QMetaObject::invokeMethod(scrollBar, "updatePixmap"));
+}
+
+void KateViewTest::testInputMethodCommitWithPreedit()
+{
+    KTextEditor::DocumentPrivate doc(false, false);
+    doc.setText(QStringLiteral("abc"));
+    auto *view = new KTextEditor::ViewPrivate(&doc, nullptr);
+    view->setCursorPosition({0, 3});
+    auto *viewInternal = view->getViewInternal();
+
+    // 1. Start preedit (e.g. dead key ´)
+    {
+        QList<QInputMethodEvent::Attribute> attrs;
+        attrs.append(QInputMethodEvent::Attribute(QInputMethodEvent::Cursor, 1, 1));
+        QInputMethodEvent e(QStringLiteral("´"), attrs);
+        QCoreApplication::sendEvent(viewInternal, &e);
+    }
+    QCOMPARE(doc.text(), QStringLiteral("abc´"));
+    QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(0, 4));
+
+    // 2. Commit "'" and start a new preedit "´" in the same QInputMethodEvent
+    //    (e.g. Wayland text-input-v3 or CJK IMEs committing while opening the next preedit)
+    {
+        QList<QInputMethodEvent::Attribute> attrs;
+        attrs.append(QInputMethodEvent::Attribute(QInputMethodEvent::Cursor, 1, 1));
+        QInputMethodEvent e(QStringLiteral("´"), attrs);
+        e.setCommitString(QStringLiteral("'"));
+        QCoreApplication::sendEvent(viewInternal, &e);
+    }
+    // New preedit must be placed AFTER the committed "'", not before it
+    QCOMPARE(doc.text(), QStringLiteral("abc'´"));
+    QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(0, 5));
+
+    // 3. Clear the preedit: cursor must remain AFTER the committed "'"
+    {
+        QInputMethodEvent e;
+        QCoreApplication::sendEvent(viewInternal, &e);
+    }
+    QCOMPARE(doc.text(), QStringLiteral("abc'"));
+    QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(0, 4));
+
+    delete view;
 }
 
 // kate: indent-mode cstyle; indent-width 4; replace-tabs on;

@@ -49,6 +49,7 @@ private Q_SLOTS:
     void testPasteDifferentLineSeparators();
     void testMinimapScrollbarWidth();
     void testMinimapWithRangeEndingBehindLineEnd();
+    void testInputMethodCommitWithPreedit();
 };
 
 #endif // KATE_VIEW_TEST_H
