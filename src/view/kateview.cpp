@@ -1852,7 +1852,7 @@ bool KTextEditor::ViewPrivate::setCursorPositionInternal(const KTextEditor::Curs
     }
 
     // if not in block selection mode: upper bound is the line length
-    int column = position.column();
+    int column = std::max(0, position.column());
     if (!blockSelection()) {
         column = std::min(column, doc()->lineLength(position.line()));
     }

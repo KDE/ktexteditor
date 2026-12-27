@@ -50,6 +50,7 @@ private Q_SLOTS:
     void testMinimapScrollbarWidth();
     void testMinimapWithRangeEndingBehindLineEnd();
     void testInputMethodCommitWithPreedit();
+    void testNegativeColumnCursorPosition();
 };
 
 #endif // KATE_VIEW_TEST_H

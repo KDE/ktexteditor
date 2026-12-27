@@ -1106,5 +1106,17 @@ void KateViewTest::testInputMethodCommitWithPreedit()
     delete view;
 }
 
+void KateViewTest::testNegativeColumnCursorPosition()
+{
+    KTextEditor::DocumentPrivate doc(false, false);
+    doc.setText(QStringLiteral("first line\nsecond line\n"));
+    auto *view = new KTextEditor::ViewPrivate(&doc, nullptr);
+    view->resize(400, 300);
+    view->show();
+
+    QVERIFY(view->setCursorPosition({1, -1}));
+    QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(1, 0));
+}
+
 // kate: indent-mode cstyle; indent-width 4; replace-tabs on;
 #include "moc_kateview_test.cpp"
