@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-02-05 00:09+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -2267,12 +2267,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Yenidən cəhd edin"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "&Bağlayın"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, fuzzy, kde-format
 #| msgid "Close message"
 msgctxt "Close the message being displayed"
@@ -2508,7 +2508,7 @@ msgstr "Diskdə \"%1\" faylı dəyişdirildi."
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "Diskdən \"%1\" faylı silindi."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2517,17 +2517,17 @@ msgstr ""
 "\"%1\" sənədinə dəyişiklik edildi.\n"
 "Siz bu dəyişikiyi saxlamaq yoxsa ləğv etmək istəyirsiniz?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "Sənədi Bağlayın"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "<a href=\"%1\">%2</a> faylının yüklənməsi davam edir."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "Yüklənməni d&ayandırmaq"
@@ -3365,27 +3365,27 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "Kursorları boş sətirlərdən silin"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "Seçilmiş mətni və ya bütün sənədi çeşidləmək"
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "Seçilmiş sətirləri aşağı yerləşdirin."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "Seçilmiş sətirləri yuxarı yerləşdirin."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr "Seçilmiş mətndən və ya bütün sənəddən təkrarlanan sıtirləri silin."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3396,26 +3396,26 @@ msgstr ""
 "çeşidlənmədən fərqlənməni göstərən nümunə:<br>çeşidləmə(a10, a1, a2) => a1, "
 "a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr "Ara boşluğu simvollarını seçilmiş mətndən və ya bütün sənəddən silmək."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr ""
 "Seçilmiş mətndən və ya bütün sənəddən ilk sətirlərdəki boşluq simvollarını "
 "silmək."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "Seçilmiş mətndən və ya bütün sənəddən ilk və son sətirlərdəki boşluq "
 "simvollarını silmək."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3426,12 +3426,12 @@ msgstr ""
 "hər sətir arasında ayırıcı qoymaq olar.: <br><code>join ', '</code> "
 "sətirləri birləşdirmək, onları vergüllə ayırmaq."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "Boş sətirləri seçilmiş və ya bütün sənəddən silir."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3454,7 +3454,7 @@ msgstr ""
 "qoşa nöqtədən sonra gələn ilk boş olmayan simvolun önünə qoyur ki, onlar "
 "hamısı bir sütunda düzülsün."
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3468,7 +3468,7 @@ msgstr ""
 "<br><code>each 'function(lines){return lines.join(\", \");}'</code><br> "
 "Həmin şeyi daha rahat etmək olar:<br><code>each 'lines.join(\", \")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3482,7 +3482,7 @@ msgstr ""
 "{return l.length > 0;}'</code><br>Həmin şeyi daha rahat etmək olar:"
 "<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3497,17 +3497,17 @@ msgstr ""
 "'function(line){return line.replace(/^\\s+/, \"\");}'</code><br>Həmin şeyi "
 "daha rahat etmək olar:<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "Seçilmiş sətirləri yuxarı kopyalamaq."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "Seçilmiş sətirləri aşağı kopyalamaq."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3516,12 +3516,12 @@ msgstr ""
 "Xüsusi simvolları elə kodlaşdırmaq ki, nəticəni URİ kimi istifadə etmək "
 "mümkün olsun."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "URİ kodlaşmasında əks əməliyyat."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3530,7 +3530,7 @@ msgstr ""
 "Mətni, kursorun cari mövqeyindən irəli, verilmiş arqument başlayan yerə "
 "(vəya standart olaraq cari sətrin sonuna) qədər seç."
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4354,22 +4354,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "\"%1\" diff əmri başladıla bilmədi."
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "Fayl düzgün bağlanmadı."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "Dəyişiklikləri baxmaq"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Bərpa etmək"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "İmtina etmək"
@@ -8618,8 +8632,8 @@ msgstr "İşarələyin: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "Növbəti əlfəcin üçün artıq simvol yoxdur."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "%1 qeydində heç nə yoxdur"
@@ -8629,7 +8643,7 @@ msgstr "%1 qeydində heç nə yoxdur"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2,  Hex %3,  Octal %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "İşarələnməyib: %1"

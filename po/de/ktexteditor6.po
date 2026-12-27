@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-08-25 23:52+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -2298,12 +2298,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Erneut laden"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "&Schließen"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2539,7 +2539,7 @@ msgstr "Die Datei „%1“ wurde auf dem Speichermedium geändert."
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "Die Datei „%1“ wurde von vom Speichermedium gelöscht oder verschoben."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2548,17 +2548,17 @@ msgstr ""
 "Das Dokument „%1“ ist geändert worden.\n"
 "Möchten Sie die Änderungen speichern oder verwerfen?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "Dokument schließen"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "Die Datei <a href=\"%1\">%2</a> wird immer noch geladen."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "Laden &abbrechen"
@@ -3380,28 +3380,28 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "Leere Zeilen entfernen"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "Markierten Text oder gesamtes Dokument sortieren."
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "Markierte Zeilen nach unten verschieben."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "Markierte Zeilen nach oben verschieben."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr ""
 "Doppelte Zeilen aus der Textauswahl oder dem gesamten Dokument entfernen."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3413,28 +3413,28 @@ msgstr ""
 "demonstriert:<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => "
 "a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr ""
 "Entfernt Leerzeichen am Zeilenende aus der Textauswahl oder dem gesamten "
 "Dokument."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr ""
 "Entfernt Leerzeichen am Zeilenanfang aus der Textauswahl oder dem gesamten "
 "Dokument."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "Entfernt Leerzeichen an Zeilenanfang und -ende aus der Textauswahl oder dem "
 "gesamten Dokument."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3446,12 +3446,12 @@ msgstr ""
 "<br>Beispielsweise wird <code>join ', '</code> Zeilen durch Komma getrennt "
 "zusammenführen."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "Entfernt leere Zeilen aus der Textauswahl oder dem gesamten Dokument."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3475,7 +3475,7 @@ msgstr ""
 "leeren Zeichen ein, das auf einen Doppelpunkt folgt, um die Zeilen an dessen "
 "Spalte auszurichten."
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3491,7 +3491,7 @@ msgstr ""
 "sparen, können Sie auch folgendes schreiben, um das gleiche zu erreichen:"
 "<br><code>each 'lines.join(\", \")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3507,7 +3507,7 @@ msgstr ""
 "Tipparbeit zu sparen, können Sie auch folgendes schreiben, um das gleiche zu "
 "erreichen:<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3524,17 +3524,17 @@ msgstr ""
 "code><br>Um Tipparbeit zu sparen, können Sie auch folgendes schreiben, um "
 "das gleiche zu erreichen:<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "Dupliziert die markierten Zeilen nach oben."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "Dupliziert die markierten Zeilen nach unten."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3543,12 +3543,12 @@ msgstr ""
 "Sonderzeichen in einer einzeiligen Auswahl kodieren. Das Resultat kann als "
 "URI verwendet werden."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "Umgekehrte URI-Kodierung."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3557,7 +3557,7 @@ msgstr ""
 "Text ab der Cursor-Position vorwärts bis zum nächsten Vorkommen des "
 "Arguments (oder dem Zeilenende) auswählen."
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4380,22 +4380,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "Der Diff-Befehl „%1“ kann nicht gestartet werden."
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "Die Datei wurde nicht korrekt geschlossen."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "Änderungen anzeigen"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Daten wiederherstellen"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "Verwerfen"
@@ -8675,8 +8689,8 @@ msgstr "Markierung gesetzt: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "Es gibt keine weiteren Zeichen für das nächste Lesezeichen."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "Nichts im Register %1"
@@ -8687,7 +8701,7 @@ msgstr "Nichts im Register %1"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2,  Hex %3,  Oktal %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Markierung nicht gesetzt: %1"

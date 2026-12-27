@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-12-23 07:49+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -2247,12 +2247,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "კიდევ სცადეთ"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "დაკე&ტვა"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2490,7 +2490,7 @@ msgstr "ფაილი '%1' დისკზე შეიცვალა."
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "ფაილი '%1' დისკიდან წაიშალა ან გადატანილია."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2499,17 +2499,17 @@ msgstr ""
 "დოკუმენტი %1 შეიცვალა\n"
 "გნებავთ ცვლილებების შენახვა თუ უბრალოდ გამოვიდე?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "დოკუმენტის დახურვა"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "ფაილი <a href=\"%1\">%2</a> ჯერ კიდევ იტვირთება."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "&ჩატვირთვის გაუქმება"
@@ -3323,27 +3323,27 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "ცარიელი ხაზების წაშლა"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "მონიშნული ტექსტის ან მთლიანი დოკუმენტის დალაგება."
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "მონიშნული ხაზების დაბლა ჩამოტანა."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "მონიშნული ხაზების მაღლა ატანა."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr "დუბლირებული ხაზების წაშლა მონიშნული ტექსტიდან ან მთლიანი დოკუმენტიდან."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3354,26 +3354,26 @@ msgstr ""
 "როგორია დალაგება ნორმალურთან შედარებით:<br>sort(a10, a1, a2) => a1, a10, "
 "a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr ""
 "მონიშნულიდან ან მთელი დოკუმენტიდან ბოლოში მიწერილი გამოტოვებების მოცილება."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr ""
 "მონიშნულიდან ან მთლიანი დოკუმენტიდან თავში მიწერილი გამოტოვებების მოცილება."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "მონიშნულიდან ან მთლიანი დოკუმენტიდან თავში და ბოლოში მიწერილი გამოტოვებების "
 "მოცილება."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3384,12 +3384,12 @@ msgstr ""
 "გამყოფი, რომელიც თითოეული ხაზს შუა ჩაისმება:<br><code>join ','</code> "
 "მოახდენს ხაზების შერწყმას და მათ მძიმეებით გამოჰყოფს."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "ცარიელი ხაზების წაშლა მონიშნულიდან ან მთელი დოკუმენტიდან."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3412,7 +3412,7 @@ msgstr ""
 "გასასწორებლად პირველ არაცარიელ სიმბოლოსთან, რომელიც სვეტის შემდეგ "
 "აღმოჩნდება, გამოტოვებებს ჩასვამს."
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3428,7 +3428,7 @@ msgstr ""
 "აკრიფოთ, იგივე მიღწევა შეგიძლიათ კოდით: <br><code>each 'lines.join(\", \")'</"
 "code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3444,7 +3444,7 @@ msgstr ""
 "ნაკლები აკრიფოთ, იგივე მიღწევა შეგიძლიათ კოდით: <br><code>filter 'line."
 "length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3461,17 +3461,17 @@ msgstr ""
 "ნაკლები აკრიფოთ, იგივე მიღწევა შეგიძლიათ კოდით: <br><code>map 'line.replace(/"
 "^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "მონიშნული ხაზების მაღლა კოპირება."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "მონიშნული ხაზების დაბლა დუბლირება."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3480,12 +3480,12 @@ msgstr ""
 "ერთი ხაზის მონიშვნისას სპეციალური სიმბოლოების კოდირება, რათა მიღებული "
 "ტექსტის ბმულის სახით გამოყენება შესაძლებელი გახდეს."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "URI-ის კოდირების რევერსი."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3494,7 +3494,7 @@ msgstr ""
 "ტექსტის მონიშვნა წინ მიმდინარე კურსორის პოზიციიდან მითითებული არგუმენტის "
 "პირველ გამოჩენამდე (ან, ნაგულისხმევად, მიმდინარე ხაზის ბოლომდე)."
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4308,22 +4308,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "Diff-ის ბრძანების '%1' გაშვება შეუძლებელია."
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "ფაილი სწორად არ დახურულა."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "ცვლილებების ნახვა"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "მონაცემების აღდგენა"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "გაუქმება"
@@ -8530,8 +8544,8 @@ msgstr "ნიშანი დასმულია: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "შემდეგი დანიშნისთვის მეტი სიმბოლო არაა."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "დასარეგისტრირებელი არაფერია %1"
@@ -8541,7 +8555,7 @@ msgstr "დასარეგისტრირებელი არაფე�
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2,  თექვსმ %3,  რვაობითი %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "ნიშანი დასმული არაა: %1"

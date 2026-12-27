@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2025-09-03 20:51+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -2260,12 +2260,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Próbálja újra"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "&Bezárás"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2498,7 +2498,7 @@ msgstr "A(z) „%1” fájl módosult a lemezen."
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "A(z) „%1” fájl törlődött a lemezen, vagy áthelyezték."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2507,17 +2507,17 @@ msgstr ""
 "Megváltozott egy dokumentum: \"%1\".\n"
 "El szeretné menteni a módosításokat?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "A dokumentum bezárása"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "A(z) <a href=\"%1\">%2</a> fájl betöltése még folyamatban."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "Betöltés &megszakítása"
@@ -3337,29 +3337,29 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "Üres sorok eltávolítása"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "A kijelölt szöveg vagy a teljes dokumentum rendezése."
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "A kijelölt sorokat lejjebb mozgatja."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "A kijelölt sorokat feljebb mozgatja."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr ""
 "A duplikált, azonos sorok eltávolítása a kijelölt szövegből vagy a teéjes "
 "dokumentumból."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3370,28 +3370,28 @@ msgstr ""
 "<br>Egy példa a normál rendezési módtól való eltérés bemutatására:"
 "<br>sort(a10, a1, a2) → a1, a10, a2<br>natsort(a10, a1, a2) → a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr ""
 "Eltávolítja a záró üres karaktereket a kijelölésből vagy a teljes "
 "dokumentumból."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr ""
 "Eltávolítja a bevezető üres karaktereket a kijelölésből vagy a teljes "
 "dokumentumból."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "Eltávolítja a bevezető és záró üres karaktereket a kijelölésből vagy a "
 "teljes dokumentumból."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3402,13 +3402,13 @@ msgstr ""
 "egy elválasztót is beszúr a sorok köz:<br><code>join ','</code> például "
 "összekapcsolja a sorokat vesszővel elválasztva."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr ""
 "Eltávolítja az üres sorokat a kijelölésből vagy a teljes dokumentumból."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3430,7 +3430,7 @@ msgstr ""
 "<br>az '<code>alignon :\\s+(.)</code>' az összes, pont után következő nem "
 "üres karakter elé szúr be szóközöket, hogy egy oszlopba kerüljenek."
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3445,7 +3445,7 @@ msgstr ""
 "lines.join(\",\");}'</code><br>Hogy kevesebbet kelljen gépelnie, írhatja a "
 "következőt is:<br><code>each 'lines.join(\",\")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3460,7 +3460,7 @@ msgstr ""
 "{return l.length > 0;}'</code><br>Hogy kevesebbet kelljen gépelnie, írhatja "
 "a következőt is:<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3476,17 +3476,17 @@ msgstr ""
 "replace(/^\\s+/, \"\");}'</code><br>Hogy kevesebbet kelljen gépelnie, "
 "írhatja a következőt is:<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "A kijelölt sorokat megkettőzi felfelé."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "A kijelölt sorokat megkettőzi lefelé."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3495,12 +3495,12 @@ msgstr ""
 "Speciális karakterek kódolása egy egyedüli sor kijelölésben, így az eredmény "
 "szöveg használható URI-ként."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "Az URI kódolás fordított művelete."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3509,7 +3509,7 @@ msgstr ""
 "Szöveg kijelölése a jelenlegi kurzorpozíciótól az utána megadott argumentum "
 "első előfordulásáig (vagy a jelenlegi sor végéig alapértelmezés szerint)."
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4328,22 +4328,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "A(z) „%1” diff parancs nem indítható el."
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "A fájl nem megfelelően lett bezárva."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "Módosítások megjelenítése"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Adat helyreállítása"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "Eldobás"
@@ -8561,8 +8575,8 @@ msgstr "Jelölés beállítva: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "Nincs több karakter a következő könyvjelzőhöz."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "Semmi sincs ebben a regiszterben: %1"
@@ -8572,7 +8586,7 @@ msgstr "Semmi sincs ebben a regiszterben: %1"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "„%1” %2, hexa %3, okta %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Nincs beállítva jelölés: %1"

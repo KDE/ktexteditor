@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2024-09-22 18:40+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -2360,12 +2360,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Προσπαθήστε ξανά"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "&Κλείσιμο"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2616,7 +2616,7 @@ msgstr "Το αρχείο %1 τροποποιήθηκε από κάποιο άλ
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "Το αρχείο %1 διαγράφηκε από κάποιο άλλο πρόγραμμα."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2625,17 +2625,17 @@ msgstr ""
 "Το έγγραφο \"%1\" τροποποιήθηκε.\n"
 "Επιθυμείτε την αποθήκευση των αλλαγών ή την απόρριψή τους;"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "Κλείσιμο εγγράφου"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "Το αρχείο <a href=\"%1\">%2</a> ακόμη φορτώνεται."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "Εγκ&ατάλειψη φόρτωσης"
@@ -3473,27 +3473,27 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "Αφαίρεση κενών γραμμών"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "Ταξινόμηση επιλεγμένου κειμένου του ή ολόκληρου εγγράφου."
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "Μετακίνηση επιλεγμένων σειρών κάτω."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "Μετακίνηση επιλεγμένων σειρών επάνω."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr "Αφαίρεση διπλοεγγραφών από το επιλεγμένο κείμενο ή από όλο το έγγραφο."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3504,23 +3504,23 @@ msgstr ""
 "είναι ένα παράδειγμα που δείχνει τη διαφορά με τη μέθοδο φυσικής ταξινόμησης:"
 "<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr "Περικόπτει καταληκτικά κενά από το επιλεγμένο ή ολόκληρο κείμενο."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr "Περικόπτει αρχικά κενά από το επιλεγμένο ή ολόκληρο κείμενο."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "Περικόπτει καταληκτικά και αρχικά κενά από το επιλεγμένο ή ολόκληρο κείμενο."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3531,12 +3531,12 @@ msgstr ""
 "διαχωριστή μεταξύ κάθε γραμμής:<br><code>join ', '</code> για παράδειγμα, θα "
 "ενώσει γραμμές και θα τις διαχωρίσει με κόμμα."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "Αφαιρεί κενές γραμμές από το επιλεγμένο ή ολόκληρο κείμενο."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3550,7 +3550,7 @@ msgid ""
 "same column."
 msgstr ""
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3566,7 +3566,7 @@ msgstr ""
 "πληκτρολόγηση, μπορείτε επίσης να κάνετε το εξής με το ίδιο αποτέλεσμα:"
 "<br><code>each 'lines.join(\", \")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3582,7 +3582,7 @@ msgstr ""
 "πληκτρολόγηση, μπορείτε επίσης να κάνετε το εξής με το ίδιο αποτέλεσμα:"
 "<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3599,17 +3599,17 @@ msgstr ""
 "πληκτρολόγηση, μπορείτε επίσης να κάνετε το εξής με το ίδιο αποτέλεσμα:"
 "<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "Δημιουργία αντιγράφων γραμμών πάνω από τις επιλεγμένες."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "Δημιουργία αντιγράφων γραμμών κάτω από τις επιλεγμένες."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3618,19 +3618,19 @@ msgstr ""
 "Κωδικοποιήστε τους ειδικούς χαρακτήρες σε επιλογή μίας γραμμής, ώστε το "
 "παραγόμενο κείμενο να χρησιμεύσει ως URI."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "Αντίστροφη ενέργεια URI κωδικοποίησης."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
 "the given argument after it (or the end of the current line by default)."
 msgstr ""
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4460,22 +4460,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr ""
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "Το αρχείο δεν έκλεισε κανονικά."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "Εμφάνιση αλλαγών"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Ανάκτηση δεδομένων"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "Απόρριψη"
@@ -8833,8 +8847,8 @@ msgstr "Καθορισμένος δείκτης: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "Δεν υπάρχουν άλλοι χαρακτήρες για τον επόμενο σελιδοδείκτη."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "Δεν υπάρχει τίποτα στον καταχωρητή %1"
@@ -8844,7 +8858,7 @@ msgstr "Δεν υπάρχει τίποτα στον καταχωρητή %1"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2,  Δεκαεξαδικό %3,  Οκταδικό %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Μη καθορισμένος δείκτης: %1 "

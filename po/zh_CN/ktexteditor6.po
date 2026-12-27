@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -337,10 +337,9 @@ msgstr "显示文本地图"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlighting"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "语法加亮(&H)"
+msgstr "高亮显示批注"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
@@ -397,22 +396,21 @@ msgstr "排序书签菜单："
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: dialogs/bordersappearanceconfigwidget.ui:349
-#, fuzzy, kde-format
-#| msgid "Indentation Actions"
+#, kde-format
 msgid "Annotations activation:"
-msgstr "缩进操作"
+msgstr "批注激活："
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:357
 #, kde-format
 msgid "Single click"
-msgstr ""
+msgstr "单击"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAnnotationsActivationPolicy)
 #: dialogs/bordersappearanceconfigwidget.ui:362
 #, kde-format
 msgid "Double click"
-msgstr ""
+msgstr "双击"
 
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
@@ -643,13 +641,13 @@ msgstr "复制/剪切当前行 (如果触发操作时没有选择任何文本)"
 msgid ""
 "When enabled, selecting whole lines by triple-click or by dragging in the "
 "line number area also selects the trailing newline."
-msgstr ""
+msgstr "启用后，通过三击或拖拽行号区域选择整行时，也会选中末尾换行符。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTripleClickSelectsNewline)
 #: dialogs/editconfigwidget.ui:190
 #, kde-format
 msgid "Line selection includes the trailing newline"
-msgstr ""
+msgstr "行选择包括末尾换行符"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMousePasteAtCursorPosition)
 #: dialogs/editconfigwidget.ui:197
@@ -2154,12 +2152,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "重试"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "关闭(&C)"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2386,7 +2384,7 @@ msgstr "文件“%1”已在存储设备中修改。"
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "文件“%1”已在存储设备中移动或者删除。"
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2395,17 +2393,17 @@ msgstr ""
 "文档“%1”已被修改。\n"
 "您想要保存还是忽略更改？"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "关闭文档"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "文件 <a href=\"%1\">%2</a> 仍在加载。"
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "中止加载(&A)"
@@ -3207,27 +3205,27 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "移除空行"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "排序选中的文本或整个文档。"
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "下移选中的行。"
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "上移选中的行。"
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr "删除选中的文本或整个文档的重复行。"
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3237,22 +3235,22 @@ msgstr ""
 "对选中文本或整个文档按自然序排序。<br>这有一个例子展示它和正常排序的不同："
 "<br>sort(a10, a1, a2) => a1, a10, a2<br>natsort(a10, a1, a2) => a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr "移除选中的文本或者整个文档中的行末空白。"
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr "移除选中的文本或者整个文档中的行首空白。"
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr "移除选中的文本或者整个文档中的行首和行末空白。"
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3262,12 +3260,12 @@ msgstr ""
 "连接选中的文本或整个文档。可额外传递一个表示两行间隔的分隔符：<br><code>join "
 "', '</code> 会将文本以逗号按行连接。"
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "删除选中的文本或整个文档中的空行。"
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3287,7 +3285,7 @@ msgstr ""
 "+(.)</code>’ 将在冒号后出现的第一个非空白字符之前插入空格，以将它们全部对齐到"
 "同一列。"
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3301,7 +3299,7 @@ msgstr ""
 "join(\", \"}'</code><br>为了节省您输入的时间，以下代码也可以达到相同效果："
 "<br><code>each 'lines.join(\", \")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3315,7 +3313,7 @@ msgstr ""
 "'function(l){return l.length > 0;}'</code><br>为了节省您输入的时间，以下代码"
 "也可以达到相同效果：<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3330,36 +3328,36 @@ msgstr ""
 "line.replace(/^\\s+/, \"\");}'</code><br>为了节省您输入的时间，以下代码也可以"
 "达到相同效果：<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "向上复制选中的行。"
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "向下复制选中的行。"
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
 "used as URI."
 msgstr "编码在单行选中文本中的特殊字符，让返回的文本您可以被用作 URI。"
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "URI 编码的逆操作"
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
 "the given argument after it (or the end of the current line by default)."
 msgstr "从当前光标位置向右选择到其后给定参数后的首次出现 (若无则为当前行尾)。"
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4158,22 +4156,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "无法启动 diff 命令“%1”。"
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "文件未正常关闭。"
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "查看更改"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "恢复数据"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "忽略"
@@ -8240,8 +8252,8 @@ msgstr "标记设置：%1"
 msgid "There are no more chars for the next bookmark."
 msgstr "下个书签没有字符。"
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "未能注册于 %1"
@@ -8251,7 +8263,7 @@ msgstr "未能注册于 %1"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "“%1” %2，十六进制 %3，八进制 %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "标记未设置：%1"

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-12-23 14:40+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -2266,12 +2266,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Znova naloži"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "Zapri"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2509,7 +2509,7 @@ msgstr "Datoteka »%1« je bila spremenjena na disku."
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "Datoteka '%1' je bila izbrisana ali premaknjena na disku."
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2518,17 +2518,17 @@ msgstr ""
 "Dokument »%1« je bil spremenjen.\n"
 "Ali želite shraniti spremembe ali jih zavreči?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "Zapri dokument"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "Datoteka <a href=\"%1\">%2</a> se še vedno nalaga."
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "Prekini nalaganje"
@@ -3342,28 +3342,28 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "Odstrani prazne vrstice"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "Razvrsti izbrano besedilo ali celoten dokument."
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "Premakne izbrane vrstice dol."
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "Premakne izbrane vrstice gor."
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr ""
 "Odstrani podvojene vrstice iz izbranega besedila ali celotnega dokumenta."
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3374,24 +3374,24 @@ msgstr ""
 "je primer, ki prikazuje razliko med običajnim in naravnim razvrščanjem:"
 "<br>sort(a10, a1, a2) ⇒ a1, a10, a2<br>natsort(a10, a1, a2) ⇒ a1, a2, a10"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr "Odstrani presledne znake na koncu iz izbora ali celotnega dokumenta."
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr "Odstrani presledne znake na začetku iz izbora ali celotnega dokumenta."
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr ""
 "Odstrani presledne znake na začetku in koncu iz izbora ali celotnega "
 "dokumenta."
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3402,12 +3402,12 @@ msgstr ""
 "ločilnik, ki bo postavljen med vrsticami:<br><code>join ', '</code> bo na "
 "primer združil vrstice in jih ločil z vejico in presledkom."
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "Odstrani prazne vrstice iz izbora ali celotnega dokumenta."
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3429,7 +3429,7 @@ msgstr ""
 "+(.)</code>« bo vstavil presledke pred prvi nepresledni znak, ki se pojavlja "
 "po dvopičju, da vse vrstice poravna na isti stolpec."
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3444,7 +3444,7 @@ msgstr ""
 "join(\", \"}'</code><br>Da si prihranite nekaj tipkanja lahko enak učinek "
 "dosežete s tem:<br><code>each 'lines.join(\", \")'</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3459,7 +3459,7 @@ msgstr ""
 "length > 0;}'</code><br>Da si prihranite nekaj tipkanja lahko enak učinek "
 "dosežete s tem:<br><code>filter 'line.length > 0'</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3475,17 +3475,17 @@ msgstr ""
 "replace(/^\\s+/, \"\");}'</code><br>Da si prihranite nekaj tipkanja lahko "
 "enak učinek dosežete s tem:<br><code>map 'line.replace(/^\\s+/, \"\")'</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "Podvoji izbrane vrstice navzgor."
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "Podvoji izbrane vrstice navzdol."
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3494,12 +3494,12 @@ msgstr ""
 "Kodiraj posebne znake v izboru ene vrstice, da se lahko rezultat uporabi kot "
 "URI."
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "Obratno dejanje kodiranja URI."
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3508,7 +3508,7 @@ msgstr ""
 "Izberi besedilo naprej od trenutne pozicije kazalke do prvega pojava danega "
 "argumenta po njem (ali privzeto do konca trenutne vrstice)."
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4327,22 +4327,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "Ukaza za primerjanje razlik »%1« ni bilo mogoče zagnati."
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "Datoteka ni bila pravilno zaprta."
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "Poglej spremembe"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Obnovi podatke"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "Zavrzi"
@@ -8541,8 +8555,8 @@ msgstr "Oznaka nastavljena: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "Za naslednji zaznamek ni več znakov."
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "V registru %1 ni nič"
@@ -8552,7 +8566,7 @@ msgstr "V registru %1 ni nič"
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "»%1« %2,  Šestn. %3,  Osm. %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Oznaka ni nastavljena: %1"

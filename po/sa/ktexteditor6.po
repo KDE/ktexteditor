@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2024-12-29 22:54+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2223,12 +2223,12 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "पुनः प्रयासं कुर्वन्तु"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6589
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
 #, kde-format
 msgid "&Close"
 msgstr "&पिधानं करोतु"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6590
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
@@ -2458,7 +2458,7 @@ msgstr "'%1' इति सञ्चिका डिस्कमध्ये प�
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "'%1' इति सञ्चिका विलोपिता अथवा डिस्कमध्ये स्थानान्तरिता ।"
 
-#: document/katedocument.cpp:6083
+#: document/katedocument.cpp:6092
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2467,17 +2467,17 @@ msgstr ""
 "\"%1\" इति दस्तावेजं परिवर्तितम् अस्ति ।\n"
 "किं भवन्तः स्वपरिवर्तनानि रक्षितुं इच्छन्ति वा परित्यक्तुं इच्छन्ति वा?"
 
-#: document/katedocument.cpp:6086
+#: document/katedocument.cpp:6095
 #, kde-format
 msgid "Close Document"
 msgstr "दस्तावेजं बन्दं कुर्वन्तु"
 
-#: document/katedocument.cpp:6197
+#: document/katedocument.cpp:6206
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "<a href=\"%1\">%2 इति</a> सञ्चिका अद्यापि लोड् भवति ।"
 
-#: document/katedocument.cpp:6202
+#: document/katedocument.cpp:6211
 #, kde-format
 msgid "&Abort Loading"
 msgstr "&लोडिंग निरस्त करो"
@@ -3288,27 +3288,27 @@ msgctxt "Script command name"
 msgid "Remove Empty Lines"
 msgstr "रिक्तरेखाः निष्कासयन्तु"
 
-#: script/data/commands/utils.js:410
+#: script/data/commands/utils.js:416
 #, kde-format
 msgid "Sort the selected text or whole document."
 msgstr "चयनितं पाठं वा सम्पूर्णं दस्तावेजं क्रमयन्तु ।"
 
-#: script/data/commands/utils.js:412
+#: script/data/commands/utils.js:418
 #, kde-format
 msgid "Move selected lines down."
 msgstr "चयनितपङ्क्तयः अधः स्थापयन्तु।"
 
-#: script/data/commands/utils.js:414
+#: script/data/commands/utils.js:420
 #, kde-format
 msgid "Move selected lines up."
 msgstr "चयनितपङ्क्तयः उपरि चालयन्तु।"
 
-#: script/data/commands/utils.js:416
+#: script/data/commands/utils.js:422
 #, kde-format
 msgid "Remove duplicate lines from the selected text or whole document."
 msgstr "चयनितपाठात् अथवा सम्पूर्णदस्तावेजात् द्वितीयकपङ्क्तयः निष्कासयन्तु ।"
 
-#: script/data/commands/utils.js:418
+#: script/data/commands/utils.js:424
 #, kde-format
 msgid ""
 "Sort the selected text or whole document in natural order.<br>Here is an "
@@ -3319,22 +3319,22 @@ msgstr ""
 "अत्र उदाहरणम् अस्ति ।<br> sort(a10, a1, a2) =&gt; क1, क10, क2<br> नत्सोर्ट(क१०, "
 "अ१, अ२) =&gt; क१, क२, अ१०"
 
-#: script/data/commands/utils.js:420
+#: script/data/commands/utils.js:426
 #, kde-format
 msgid "Trims trailing whitespace from selection or whole document."
 msgstr "चयनात् अथवा सम्पूर्णदस्तावेजात् अनुवर्तमानं श्वेतस्थानं छंटयति ।"
 
-#: script/data/commands/utils.js:422
+#: script/data/commands/utils.js:428
 #, kde-format
 msgid "Trims leading whitespace from selection or whole document."
 msgstr "चयनात् अथवा सम्पूर्णदस्तावेजात् अग्रणीं श्वेतस्थानं छंटयति ।"
 
-#: script/data/commands/utils.js:424
+#: script/data/commands/utils.js:430
 #, kde-format
 msgid "Trims leading and trailing whitespace from selection or whole document."
 msgstr "चयनात् अथवा सम्पूर्णदस्तावेजात् अग्रणीं पश्चात् श्वेतस्थानं च छंटयति ।"
 
-#: script/data/commands/utils.js:426
+#: script/data/commands/utils.js:432
 #, kde-format
 msgid ""
 "Joins selected lines or whole document. Optionally pass a separator to put "
@@ -3345,12 +3345,12 @@ msgstr ""
 "स्थापयितुं विभाजकं पारयन्तु:<br> <code>join &#39;, &#39;</code> इत्येतत् यथा पङ्क्तयः "
 "संयोजयित्वा अल्पविरामेन पृथक् करिष्यति ।"
 
-#: script/data/commands/utils.js:428
+#: script/data/commands/utils.js:434
 #, kde-format
 msgid "Removes empty lines from selection or whole document."
 msgstr "चयनात् अथवा सम्पूर्णदस्तावेजात् रिक्तपङ्क्तयः निष्कासयति ।"
 
-#: script/data/commands/utils.js:430
+#: script/data/commands/utils.js:436
 #, kde-format
 msgid ""
 "This command aligns lines in the selected block or whole document on the "
@@ -3372,7 +3372,7 @@ msgstr ""
 "&#39; प्रथमस्य अ-रिक्तवर्णस्य पूर्वं रिक्तस्थानानि सम्मिलितं करिष्यति यत् कोलनस्य अनन्तरं "
 "भवति यत् तान् सर्वान् एकस्मिन् स्तम्भे संरेखयिष्यति ।"
 
-#: script/data/commands/utils.js:434
+#: script/data/commands/utils.js:440
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3387,7 +3387,7 @@ msgstr ""
 "</code><br> भवतः किञ्चित् टङ्कनं रक्षितुं, भवन्तः अपि तथैव प्राप्तुं एतत् कर्तुं शक्नुवन्ति:<br> "
 "<code>each &#39;lines.join(&quot;, &quot;)&#39;</code>"
 
-#: script/data/commands/utils.js:436
+#: script/data/commands/utils.js:442
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3402,7 +3402,7 @@ msgstr ""
 "&#39;</code><br> भवतः किञ्चित् टङ्कनं रक्षितुं, भवन्तः अपि तथैव प्राप्तुं एतत् कर्तुं शक्नुवन्ति:"
 "<br> <code>filter &#39;line.length &gt; 0&#39;</code>"
 
-#: script/data/commands/utils.js:438
+#: script/data/commands/utils.js:444
 #, kde-format
 msgid ""
 "Given a JavaScript function as argument, call that for the list of "
@@ -3419,17 +3419,17 @@ msgstr ""
 "प्राप्तुं एतत् कर्तुं शक्नुवन्ति:<br> <code>map &#39;line.replace(/^\\s+/, &quot;"
 "&quot;)&#39;</code>"
 
-#: script/data/commands/utils.js:440
+#: script/data/commands/utils.js:446
 #, kde-format
 msgid "Duplicates the selected lines up."
 msgstr "चयनितपङ्क्तयः अपि द्वितीयकं करोति ।"
 
-#: script/data/commands/utils.js:442
+#: script/data/commands/utils.js:448
 #, kde-format
 msgid "Duplicates the selected lines down."
 msgstr "चयनितपङ्क्तयः अधः द्वितीयकं करोति ।"
 
-#: script/data/commands/utils.js:446
+#: script/data/commands/utils.js:452
 #, kde-format
 msgid ""
 "Encode special chars in a single line selection, so the result text can be "
@@ -3438,12 +3438,12 @@ msgstr ""
 "एकस्मिन् पङ्क्तिचयनस्य विशेषवर्णान् एन्कोड् कुर्वन्तु, अतः परिणामपाठस्य उपयोगः URI रूपेण कर्तुं "
 "शक्यते ।"
 
-#: script/data/commands/utils.js:448
+#: script/data/commands/utils.js:454
 #, kde-format
 msgid "Reverse action of URI encode."
 msgstr "URI एन्कोड् इत्यस्य विपर्ययक्रिया ।"
 
-#: script/data/commands/utils.js:450
+#: script/data/commands/utils.js:456
 #, kde-format
 msgid ""
 "Select text forward from current cursor position to the first occurrence of "
@@ -3452,7 +3452,7 @@ msgstr ""
 "वर्तमान कर्सरस्थानात् तदनन्तरं दत्तस्य तर्कस्य प्रथमवारं (अथवा पूर्वनिर्धारितरूपेण "
 "वर्तमानपङ्क्तिसमाप्तिपर्यन्तं) अग्रे पाठं चिनोतु ।"
 
-#: script/data/commands/utils.js:452
+#: script/data/commands/utils.js:458
 #, kde-format
 msgid ""
 "Select text backward from current cursor position to the last occurrence of "
@@ -4247,22 +4247,36 @@ msgstr ""
 msgid "The diff command '%1' could not be started."
 msgstr "'%1' इति diff आदेशः आरभ्यतुं न शक्यते स्म ।"
 
-#: swapfile/kateswapfile.cpp:642
+#: swapfile/kateswapfile.cpp:177
+#, kde-format
+msgid ""
+"The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
+"recording are disabled for this document."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:408
+#, kde-format
+msgid ""
+"Recovery stopped because the swap file is damaged or exceeds recovery "
+"limits. Some changes may be missing."
+msgstr ""
+
+#: swapfile/kateswapfile.cpp:660
 #, kde-format
 msgid "The file was not closed properly."
 msgstr "सञ्चिका सम्यक् निरुद्धा नासीत् ।"
 
-#: swapfile/kateswapfile.cpp:645
+#: swapfile/kateswapfile.cpp:663
 #, kde-format
 msgid "View Changes"
 msgstr "परिवर्तनं पश्यन्तु"
 
-#: swapfile/kateswapfile.cpp:646
+#: swapfile/kateswapfile.cpp:664
 #, kde-format
 msgid "Recover Data"
 msgstr "Data पुनः प्राप्त करें"
 
-#: swapfile/kateswapfile.cpp:647
+#: swapfile/kateswapfile.cpp:665
 #, kde-format
 msgid "Discard"
 msgstr "तनूकृ"
@@ -8413,8 +8427,8 @@ msgstr "चिह्नसमूहः: %1"
 msgid "There are no more chars for the next bookmark."
 msgstr "अग्रिमपुस्तकचिह्नस्य कृते अधिकानि chars नास्ति ।"
 
-#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:794
-#: vimode/modes/normalvimode.cpp:3603
+#: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
+#: vimode/modes/normalvimode.cpp:3597
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "रजिस्टर %1 मध्ये किमपि नास्ति"
@@ -8424,7 +8438,7 @@ msgstr "रजिस्टर %1 मध्ये किमपि नास्त
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2, हेक्स %3, अष्टक %4"
 
-#: vimode/modes/normalvimode.cpp:2570
+#: vimode/modes/normalvimode.cpp:2564
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "न सेट् इति चिह्नं कुर्वन्तु: %1"
