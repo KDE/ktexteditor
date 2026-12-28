@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 19:55+0300\n"
+"PO-Revision-Date: 2026-12-27 17:24+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -4330,6 +4330,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Takas dosyası okunamıyor veya 256 MiB’den daha büyük. Kurtarma ve takas "
+"dosyası kaydı, bu belge için devre dışı bırakıldı."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4337,6 +4339,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Kurtarma durdu; çünkü takas dosyası ya hasar görmüş ya da kurtarma "
+"sınırlarını aşıyor. Bazı değişiklikler kaybolmuş olabilir."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

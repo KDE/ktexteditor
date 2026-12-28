@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 07:49+0100\n"
+"PO-Revision-Date: 2026-12-27 05:44+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -4314,6 +4314,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"სვოპის ფაილის წაკითხვა შეუძლებელია ან ის 256 მიბ-ზე დიდია. ამ დოკუმენტისთვის "
+"აღდგენისა და სვოპის ფაილის ჩაწერა გათიშულია."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4321,6 +4323,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"აღდგენა გაჩერდა, რადგან სვოპის ფაილი დაზიანებულია ან აღდგენის ზღვრებს "
+"სცდება. შეიძლება, ზოგიერთი ცვლილება აკლდეს."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format
@@ -8559,73 +8563,3 @@ msgstr "'%1' %2,  თექვსმ %3,  რვაობითი %4"
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "ნიშანი დასმული არაა: %1"
-
-#~ msgid "Enable camel case cursor movement"
-#~ msgstr "კურსორის camelCase-ით გაადადგილება"
-
-#~ msgid "The file '%1' was created on disk."
-#~ msgstr "ფაილი '%1' დისკზე შეიქმნა."
-
-#~ msgid ""
-#~ "Use this command to copy the currently selected text as HTML to the "
-#~ "system clipboard."
-#~ msgstr ""
-#~ "გამოიყენეთ ეს ბრძანება ამჟამად მონიშნული ტექსტის სისტემის ბუფერში "
-#~ "დასაკოპირებლად HTML-ის სახით."
-
-#~ msgctxt "Wrap words at (value is at 20 or larger)"
-#~ msgid " character"
-#~ msgid_plural " characters"
-#~ msgstr[0] " სიმბოლო"
-#~ msgstr[1] " სიმბოლო"
-
-#~ msgid "Screenshot..."
-#~ msgstr "ეკრანის ანაბეჭდი..."
-
-#~ msgid "Save..."
-#~ msgstr "შენახვა..."
-
-#~ msgid "&Copy..."
-#~ msgstr "&კოპირება..."
-
-#~ msgid "Other..."
-#~ msgstr "სხვა..."
-
-#~ msgid "&Align On..."
-#~ msgstr "&რაზე სწორება..."
-
-#~ msgid "Change Dictionary..."
-#~ msgstr "ლექსიკონის შეცვლა..."
-
-#~ msgid "Show focus frame around editor"
-#~ msgstr "რედაქტორის გარშემო ფოკუსის ჩარჩოს ჩვენება"
-
-#~ msgid "The file %1 does not exist."
-#~ msgstr "ფაილი არ არსებობს: %1."
-
-#~ msgid "Error loading script %1\n"
-#~ msgstr "სკრიპტის (%1) ჩატვირთვის შეცდომა\n"
-
-#~ msgid "Export/Print"
-#~ msgstr "გატანა/ამობეჭდვა"
-
-#~ msgid "Namespaces"
-#~ msgstr "სახელების სივრცეები"
-
-#~ msgid "Classes"
-#~ msgstr "კლასები"
-
-#~ msgid "Structs"
-#~ msgstr "სტრუქტურები"
-
-#~ msgid "Unions"
-#~ msgstr "გაერთიანებები"
-
-#~ msgid "Functions"
-#~ msgstr "ფუნქციები"
-
-#~ msgid "Enumerations"
-#~ msgstr "ჩამონათვალები"
-
-#~ msgid "Preview:"
-#~ msgstr "წინასწარი ნახვა:"

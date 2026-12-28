@@ -12,9 +12,9 @@ msgstr ""
 "Project-Id-Version: ktexteditor5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-25 14:14+0200\n"
+"PO-Revision-Date: 2026-12-27 16:18+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
+"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4360,6 +4360,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Файл резервної пам'яті неможливо прочитати або його розмір перевищує 256 МБ. "
+"Відновлення та запис файлів резервної пам'яті для цього документа вимкнено."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4367,6 +4369,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Відновлення зупинено, оскільки файл резервної пам'яті пошкоджено або "
+"перевищує обмеження на відновлення. Деякі зміни може бути втрачено."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

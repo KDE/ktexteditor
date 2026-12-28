@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 21:46+0100\n"
+"PO-Revision-Date: 2026-12-27 19:09+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -4388,6 +4388,9 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"El archivo de intercambio no se puede leer o supera los 256 MiB. La "
+"recuperación y la grabación del archivo de intercambio se han desactivado "
+"para este documento."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4395,6 +4398,9 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"La recuperación se ha detenido porque el archivo de intercambio está dañado "
+"o excede los límites de la recuperación. Se han podido perder algunos "
+"cambios."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

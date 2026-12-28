@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 14:40+0100\n"
+"PO-Revision-Date: 2026-12-27 08:30+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -4333,6 +4333,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Datoteke za izmenjavo ni mogoče prebrati ali pa ta presega 256 MiB. Za ta "
+"dokument sta obnova in zapisovanje v datoteko za izmenjavo onemogočena."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4340,6 +4342,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Obnova je bila ustavljena, ker je datoteka za izmenjavo poškodovana ali "
+"presega omejitve za obnovo. Nekatere spremembe morda manjkajo."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

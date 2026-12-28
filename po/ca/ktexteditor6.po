@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 08:58+0100\n"
+"PO-Revision-Date: 2026-12-27 09:34+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -4376,6 +4376,9 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"El fitxer d'intercanvi no es pot llegir o supera els 256 MiB. La recuperació "
+"i l'enregistrament de fitxers d'intercanvi estan desactivats per a aquest "
+"document."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4383,6 +4386,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"S'ha aturat la recuperació perquè el fitxer d'intercanvi està danyat o "
+"supera els límits de recuperació. Potser falten alguns canvis."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

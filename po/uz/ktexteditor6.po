@@ -352,10 +352,9 @@ msgstr "Minixaritani körsatiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMiniMapShowAnnotations)
 #: dialogs/bordersappearanceconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "&Highlighting"
+#, kde-format
 msgid "Highlight annotations"
-msgstr "&Yoritiş"
+msgstr "Izohlarni ajratib körsatiş"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMiniMapWidth)
 #: dialogs/bordersappearanceconfigwidget.ui:264
@@ -434,7 +433,7 @@ msgstr "Ikki marta bosiş"
 #: dialogs/clipboardhistorydialog.cpp:264
 #, kde-format
 msgid "Select text to paste."
-msgstr "Qöyiiş uçun matnni tanlang."
+msgstr "Qöyiş uçun matnni tanlang."
 
 #: dialogs/clipboardhistorydialog.cpp:296
 #, kde-format
@@ -2608,7 +2607,7 @@ msgid ""
 "as well."
 msgstr ""
 "Uşbu fayl turi uçun kerakli MIME-turlarni tanlang.\n"
-"E’tibor bering, bu tegişli fayl kengaytmalarini ham avtomatik tahrirlaydi."
+"Eʼtibor bering, bu tegişli fayl kengaytmalarini ham avtomatik tahrirlaydi."
 
 #: mode/katemodeconfigpage.cpp:294
 #, kde-format
@@ -2673,7 +2672,7 @@ msgstr "Satr &raqamlarini çop etiş"
 #: printing/printconfigwidgets.cpp:43
 #, kde-format
 msgid "Print &legend"
-msgstr "&Afsonani çop etiş"
+msgstr "Şartli &belgilarni çop etiş"
 
 #: printing/printconfigwidgets.cpp:46
 #, kde-format
@@ -2882,7 +2881,7 @@ msgstr "&Kengligi:"
 #: printing/printconfigwidgets.cpp:517
 #, kde-format
 msgid "&Margin:"
-msgstr "&Çegara:"
+msgstr "&Hoşiya:"
 
 #: printing/printconfigwidgets.cpp:525
 #, kde-format
@@ -3812,7 +3811,7 @@ msgstr "Raqam bölmagan belgi"
 #: search/katesearchbar.cpp:1219
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
-msgstr "Böş joy belgisi"
+msgstr "Böş joy belgisi (qator uzilişlaridan taşqari)"
 
 #: search/katesearchbar.cpp:1220
 #, kde-format
@@ -3837,7 +3836,7 @@ msgstr "000 dan 377 gaça sakkizlik belgi (2^8-1)"
 #: search/katesearchbar.cpp:1226
 #, kde-format
 msgid "Hex character 0000 to FFFF (2^16-1)"
-msgstr "0000 dan FFFF gaça on oltilik belgi (2^16-1)"
+msgstr "0000 dan FFFF gaça ön oltilik belgi (2^16-1)"
 
 #: search/katesearchbar.cpp:1227
 #, kde-format
@@ -4154,7 +4153,7 @@ msgstr ""
 "<qt>\n"
 "<p>Agar nomaʼlum söz xato yozilgan bölsa, xato sözning töğri şaklini şu "
 "yerga kiriting yoki quyidagi röyxatdan tanlang.</p>\n"
-"<p>Söngra faqat şu öçraşuvni tuzatiş uçun <b>Almaştiriş</b> tugmasini yoki "
+"<p>Söngra faqat şu uçraşuvni tuzatiş uçun <b>Almaştiriş</b> tugmasini yoki "
 "barça uçraşuvlarni tuzatiş uçun <b>Barçasini almaştiriş</b> tugmasini "
 "bosişingiz mumkin.</p>\n"
 "</qt>"
@@ -4326,6 +4325,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Almaşinuv (swap) faylini öqib bölmaydi yoki u 256 MiB dan oşib ketgan. Uşbu "
+"hujjat uçun tiklaş va almaşinuv fayliga yoziş öçirilgan."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4333,6 +4334,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Almaşinuv (swap) fayli şikastlangani yoki tiklaş çegaralaridan oşib ketgani "
+"sababli tiklaş töxtatildi. Ayrim özgarişlar yöqolgan bölişi mumkin."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format
@@ -5344,7 +5347,7 @@ msgid ""
 "whitespace will be visualized by a small dot.</p><p>Possible true values: 1 "
 "on true<br/>possible false values: 0 off false</p>"
 msgstr ""
-"<p>set-şow-tabs <b>yoqiş</b></p><p>Agar yoqilgan bölsa, TAB belgilari va "
+"<p>set-show-tabs <b>yoqiş</b></p><p>Agar yoqilgan bölsa, TAB belgilari va "
 "satr oxiridagi böş joylar kiçik nuqta bilan körsatiladi.</p><p>Mumkin bölgan "
 "rost qiymatlar: 1 on true<br/>mumkin bölgan yolğon qiymatlar: 0 off false</p>"
 
@@ -5486,7 +5489,7 @@ msgid ""
 "visualized by a vertical dotted line.</p><p> possible true values: 1 on "
 "true<br/>possible false values: 0 off false</p>"
 msgstr ""
-"<p>set-şow-indent <b>yoqiş</b></p><p>Yoqilganda, xatboşi tik nuqtali çiziq "
+"<p>set-show-indent <b>yoqiş</b></p><p>Yoqilganda, xatboşi tik nuqtali çiziq "
 "bilan körsatiladi.</p><p> mumkin bölgan rost qiymatlar: 1 on true<br/>mumkin "
 "bölgan yolğon qiymatlar: 0 off false</p>"
 
@@ -5881,7 +5884,7 @@ msgstr "Matthew Woehlke"
 #: utils/kateglobal.cpp:107
 #, kde-format
 msgid "Selection, KColorScheme integration"
-msgstr "Tanlov, KColorSçeme integratsiyasi"
+msgstr "Tanlov, KColorScheme integratsiyasi"
 
 #: utils/kateglobal.cpp:108
 #, kde-format
@@ -6300,7 +6303,7 @@ msgstr "yöq"
 #, kde-format
 msgctxt "value for variable remove-trailing-spaces"
 msgid "modified"
-msgstr "modified"
+msgstr "özgartirilgan"
 
 #: variableeditor/variableeditor.cpp:352
 #, kde-format
@@ -6861,7 +6864,7 @@ msgstr "Xatboşini böş joylarga aylantiriş"
 #: view/kateview.cpp:517
 #, kde-format
 msgid "Convert Indentation to Tabs"
-msgstr "Xatboşini tablariga aylantiriş"
+msgstr "Xatboşini tablarga aylantiriş"
 
 #: view/kateview.cpp:532
 #, kde-format
@@ -7046,7 +7049,7 @@ msgstr "Joriy hujjatni çop etiş."
 #: view/kateview.cpp:657
 #, kde-format
 msgid "Show print preview of current document"
-msgstr "Joriy hujjatni bosib çiqariş."
+msgstr "Joriy hujjatning çop etişdan oldingi körinişini körsatiş"
 
 #: view/kateview.cpp:661
 #, kde-format
@@ -7201,7 +7204,7 @@ msgid ""
 "and the block selection mode."
 msgstr ""
 "Bu buyruq oddiy (satrga asoslangan) tanlaş rejimi va blokli tanlaş rejimi "
-"örtaşida almaşiş imkonini beradi."
+"örtasida almaşiş imkonini beradi."
 
 #: view/kateview.cpp:763
 #, kde-format
@@ -7571,7 +7574,7 @@ msgstr "CamelCase kursor harakatini yoqiş/öçiriş"
 #, kde-format
 msgid "Toggle between normal word movement and camel case cursor movement."
 msgstr ""
-"Oddiy söz böyiça harakat va camelCase kursor harakati örtaşida almaşiş."
+"Oddiy söz böyiça harakat va camelCase kursor harakati örtasida almaşiş."
 
 #: view/kateview.cpp:967
 #, kde-format

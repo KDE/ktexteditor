@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -4315,6 +4315,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Maiņatmiņas datni nevar nolasīt vai tā pārsniedz 256 MiB. Atkopšana un "
+"maiņatmiņas datnes rakstīšana šim dokumentam ir izslēgta."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4322,6 +4324,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Atkopšana apturēta, jo maiņatmiņas datne ir bojāta vai pārsniedz atkopšanas "
+"ierobežojumus. Dažu izmaiņu var trūkt."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format
