@@ -20,6 +20,7 @@
 #include <ktexteditor/message.h>
 #include <ktexteditor/movingcursor.h>
 #include <ktexteditor/movingrange.h>
+#include <ktexteditor/texthintinterface.h>
 
 #include <KLineEdit>
 #include <QInputMethodEvent>
@@ -1116,6 +1117,47 @@ void KateViewTest::testNegativeColumnCursorPosition()
 
     QVERIFY(view->setCursorPosition({1, -1}));
     QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(1, 0));
+}
+
+void KateViewTest::testTextHintOutsideText()
+{
+    class RecordingTextHintProvider : public KTextEditor::TextHintProvider
+    {
+    public:
+        QList<KTextEditor::Cursor> positions;
+        QString textHint(KTextEditor::View *, const KTextEditor::Cursor &position) override
+        {
+            positions.append(position);
+            return QStringLiteral("hint");
+        }
+    };
+
+    KTextEditor::DocumentPrivate doc(false, false);
+    doc.setText(QStringLiteral("o.method\n"));
+    auto *view = new KTextEditor::ViewPrivate(&doc, nullptr);
+    view->resize(400, 300);
+    view->show();
+    QVERIFY(QTest::qWaitForWindowExposed(view));
+
+    RecordingTextHintProvider provider;
+    view->setTextHintDelay(10);
+    view->registerTextHintProvider(&provider);
+
+    auto *viewInternal = view->getViewInternal();
+    const QPoint onToken = viewInternal->mapFromParent(view->cursorToCoordinate({0, 4})) + QPoint(2, 2);
+    QMouseEvent moveOnToken(QEvent::MouseMove, onToken, viewInternal->mapToGlobal(onToken), Qt::NoButton, Qt::NoButton, Qt::NoModifier);
+    QCoreApplication::sendEvent(viewInternal, &moveOnToken);
+    QTRY_COMPARE_WITH_TIMEOUT(provider.positions.size(), 1, 2000);
+    QCOMPARE(provider.positions.first().line(), 0);
+
+    const QPoint farRight = viewInternal->mapFromParent(view->cursorToCoordinate({0, 8})) + QPoint(150, 2);
+    QMouseEvent moveFarRight(QEvent::MouseMove, farRight, viewInternal->mapToGlobal(farRight), Qt::NoButton, Qt::NoButton, Qt::NoModifier);
+    QCoreApplication::sendEvent(viewInternal, &moveFarRight);
+    QTest::qWait(100);
+    QCOMPARE(provider.positions.size(), 1);
+
+    view->unregisterTextHintProvider(&provider);
+    delete view;
 }
 
 // kate: indent-mode cstyle; indent-width 4; replace-tabs on;

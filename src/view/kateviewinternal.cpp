@@ -4000,7 +4000,7 @@ void KateViewInternal::textHintTimeout()
 {
     m_textHintTimer.stop();
 
-    KTextEditor::Cursor c = coordinatesToCursor(m_textHintPos, {}, false);
+    KTextEditor::Cursor c = coordinatesToCursor(m_textHintPos, KTextEditor::View::InvalidCursorOutsideText, false);
     if (!c.isValid()) {
         return;
     }
