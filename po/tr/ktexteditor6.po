@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2026-12-27 17:24+0300\n"
+"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"PO-Revision-Date: 2026-12-29 23:19+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -119,7 +119,7 @@ msgstr "Kenarlıklar"
 #: data/katepart5ui.rc:93
 #, kde-format
 msgid "&Code Folding"
-msgstr "Kod &Gizleme"
+msgstr "Kod &Katlama"
 
 #. i18n: ectx: Menu (go)
 #: data/katepart5ui.rc:110
@@ -517,7 +517,7 @@ msgstr ""
 #: dialogs/completionconfigtab.ui:114
 #, kde-format
 msgid "Remove tail on complete"
-msgstr "Tamamlandığında son boşlukları kaldır"
+msgstr "Tamamlandığında sözcüğün kalanını kaldır"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/completionconfigtab.ui:121
@@ -654,7 +654,7 @@ msgstr ""
 #: dialogs/editconfigwidget.ui:143
 #, kde-format
 msgid "Enclosing characters:"
-msgstr "Kapsanan karakterler:"
+msgstr "Kapsayan karakterler:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/editconfigwidget.ui:166
@@ -1581,7 +1581,7 @@ msgstr "Dışarıdan değişikliklerde dosyaları kendiliğinden yeniden yükle"
 #: dialogs/opensaveconfigadvwidget.ui:48
 #, kde-format
 msgid "Write a backup file on save for:"
-msgstr "Kaydetmek için bir yedek dosyası yaz:"
+msgstr "Kaydederken şunlar için yedek dosyası yaz:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkBackupLocalFiles)
 #: dialogs/opensaveconfigadvwidget.ui:55
@@ -2091,9 +2091,7 @@ msgstr "Bu seçenek etkinleştirilirse eşleşen ayraçlar daha iyi gösterilirl
 #: dialogs/textareaappearanceconfigwidget.ui:238
 #, kde-format
 msgid "Flash matching bracket when cursor moves to other bracket in pair"
-msgstr ""
-"İmleç çift halinde başka bir ayraca hareket ettiğinde eşleşen ayraç yanıp "
-"söner"
+msgstr "İmleç, çiftin diğer ayracına geçtiğinde eşleşen ayracı yakıp söndür"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/textareaappearanceconfigwidget.ui:261
@@ -2219,7 +2217,7 @@ msgstr " (yüzde) genişlik"
 #: dialogs/textareaappearanceconfigwidget.ui:443
 #, kde-format
 msgid "Show i&ndentation lines:"
-msgstr "G&irintileme satırlarını göster:"
+msgstr "G&irintileme çizgilerini göster:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowIndentationLines)
 #: dialogs/textareaappearanceconfigwidget.ui:453
@@ -2262,18 +2260,18 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr "Yeniden Dene"
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6604
 #, kde-format
 msgid "&Close"
 msgstr "&Kapat"
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6605
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
 msgstr "İletiyi Kapat"
 
-#: document/katedocument.cpp:2451
+#: document/katedocument.cpp:2455
 #, kde-format
 msgid ""
 "The file %1 was opened with %2 encoding but contained invalid characters."
@@ -2286,7 +2284,7 @@ msgstr ""
 "<br />Ya dosyayı seçili doğru kodlamayla yeniden açın ya da onu "
 "düzenleyebilmek için Araçlar menüsünden oku-yaz kipini yeniden etkinleştirin."
 
-#: document/katedocument.cpp:2470
+#: document/katedocument.cpp:2474
 #, kde-format
 msgid ""
 "The file %1 was opened and contained lines longer than the configured Line "
@@ -2299,17 +2297,17 @@ msgstr ""
 "uzunluğundaydı.<br/>Bu satırlar kaydırıldı ve belge kaydedildiğinde "
 "içeriğini değiştireceğinden salt okunur kipe ayarlandı."
 
-#: document/katedocument.cpp:2477
+#: document/katedocument.cpp:2481
 #, kde-format
 msgid "Temporarily raise limit and reload file"
 msgstr "Sınırı Geçici Olarak Yükselt ve Dosyayı Yeniden Yükle"
 
-#: document/katedocument.cpp:2480
+#: document/katedocument.cpp:2484
 #, kde-format
 msgid "Close"
 msgstr "Kapat"
 
-#: document/katedocument.cpp:2507
+#: document/katedocument.cpp:2511
 #, kde-format
 msgid ""
 "Do you really want to save this unmodified file? You could overwrite changed "
@@ -2318,18 +2316,18 @@ msgstr ""
 "Bu değiştirilmemiş dosyayı kaydetmeyi gerçekten istiyor musunuz? Yanlışlıkla "
 "diskteki dosyadaki değiştirilen verinin üzerine yazabilirsiniz."
 
-#: document/katedocument.cpp:2508
+#: document/katedocument.cpp:2512
 #, kde-format
 msgid "Trying to Save Unmodified File"
 msgstr "Değiştirilmemiş Dosya Kaydetmeye Çalışılıyor"
 
-#: document/katedocument.cpp:2509 document/katedocument.cpp:2520
-#: document/katedocument.cpp:2536
+#: document/katedocument.cpp:2513 document/katedocument.cpp:2524
+#: document/katedocument.cpp:2540
 #, kde-format
 msgid "Save Nevertheless"
 msgstr "Yine de Kaydet"
 
-#: document/katedocument.cpp:2518
+#: document/katedocument.cpp:2522
 #, kde-format
 msgid ""
 "Do you really want to save this file? Both your open file and the file on "
@@ -2338,14 +2336,14 @@ msgstr ""
 "Bu dosyayı kaydetmeyi gerçekten istiyor musunuz? Hem açık olan dosya hem de "
 "diskinizdeki dosya değiştirilmiş durumda. Veri kaybı olmuş olabilir."
 
-#: document/katedocument.cpp:2519 document/katedocument.cpp:2535
-#: document/katedocument.cpp:2856 syntax/katethemeconfig.cpp:1218
+#: document/katedocument.cpp:2523 document/katedocument.cpp:2539
+#: document/katedocument.cpp:2860 syntax/katethemeconfig.cpp:1218
 #: syntax/katethemeconfig.cpp:1376
 #, kde-format
 msgid "Possible Data Loss"
 msgstr "Olası Veri Kaybı"
 
-#: document/katedocument.cpp:2533
+#: document/katedocument.cpp:2537
 #, kde-format
 msgid ""
 "The selected encoding cannot encode every Unicode character in this "
@@ -2355,7 +2353,7 @@ msgstr ""
 "kodlayamayacak. Kaydetmeyi gerçekten istiyor musunuz? Bazı verileri "
 "kaybedebilirsiniz."
 
-#: document/katedocument.cpp:2603
+#: document/katedocument.cpp:2607
 #, kde-format
 msgid ""
 "The document could not be saved, as it was not possible to write to %1.\n"
@@ -2369,7 +2367,7 @@ msgstr ""
 "Özgün dosya kaybolmuş veya hasar görmüş olabilir. Dosya başarıyla yazılana "
 "dek uygulamadan çıkmayın."
 
-#: document/katedocument.cpp:2725
+#: document/katedocument.cpp:2729
 #, kde-format
 msgid ""
 "For file %1 no backup copy could be created before saving. If an error "
@@ -2382,44 +2380,44 @@ msgstr ""
 "nedeni, yazdığınız ortamın dolu olması veya dosya dizininin sizin için salt "
 "okunur olması olabilir."
 
-#: document/katedocument.cpp:2729
+#: document/katedocument.cpp:2733
 #, kde-format
 msgid "Failed to create backup copy."
 msgstr "Yedek kopya oluşturulamadı."
 
-#: document/katedocument.cpp:2730
+#: document/katedocument.cpp:2734
 #, kde-format
 msgid "Try to Save Nevertheless"
 msgstr "Yine de Kaydetmeyi Dene"
 
-#: document/katedocument.cpp:2855
+#: document/katedocument.cpp:2859
 #, kde-format
 msgid "Do you really want to continue to close this file? Data loss may occur."
 msgstr ""
 "Bu dosyayı kapatmayı sürdürmeyi gerçekten istiyor musunuz? Veri kaybı "
 "olabilir."
 
-#: document/katedocument.cpp:2857
+#: document/katedocument.cpp:2861
 #, kde-format
 msgid "Close Nevertheless"
 msgstr "Yine de Kapat"
 
-#: document/katedocument.cpp:4644
+#: document/katedocument.cpp:4648
 #, kde-format
 msgid "Untitled (%1)"
 msgstr "Başlıksız (%1)"
 
-#: document/katedocument.cpp:4646
+#: document/katedocument.cpp:4650
 #, kde-format
 msgid "Untitled"
 msgstr "Başlıksız"
 
-#: document/katedocument.cpp:4826
+#: document/katedocument.cpp:4830
 #, kde-format
 msgid "Save failed"
 msgstr "Kaydetme işlemi başarısız oldu"
 
-#: document/katedocument.cpp:5068
+#: document/katedocument.cpp:5072
 #, kde-format
 msgid ""
 "The file %1 is already open in another document.\n"
@@ -2436,27 +2434,27 @@ msgstr ""
 "\n"
 "Diğer belge kapatılıp kaydedilsin mi?"
 
-#: document/katedocument.cpp:5073
+#: document/katedocument.cpp:5077
 #, kde-format
 msgid "File Already Open"
 msgstr "Dosya Hâlihazırda Açık"
 
-#: document/katedocument.cpp:5074
+#: document/katedocument.cpp:5078
 #, kde-format
 msgid "Close Other && Save"
 msgstr "Diğerini Kapat ve Kaydet"
 
-#: document/katedocument.cpp:5086
+#: document/katedocument.cpp:5090
 #, kde-format
 msgid "Save File"
 msgstr "Dosyayı Kaydet"
 
-#: document/katedocument.cpp:5116
+#: document/katedocument.cpp:5120
 #, kde-format
 msgid "Save Copy of File"
 msgstr "Dosyanın Kopyasını Kaydet"
 
-#: document/katedocument.cpp:5128
+#: document/katedocument.cpp:5132
 #, kde-format
 msgid ""
 "The document could not be saved, as it was not possible to write to %1.\n"
@@ -2468,7 +2466,7 @@ msgstr ""
 "\n"
 "Bu dosyaya yazma izniniz veya yeterli disk alanı olduğundan emin olun."
 
-#: document/katedocument.cpp:5420
+#: document/katedocument.cpp:5424
 #, kde-format
 msgid ""
 "Using deprecated modeline 'remove-trailing-space'. Please replace with "
@@ -2481,7 +2479,7 @@ msgstr ""
 "https://docs.kde.org/?application=katepart&branch=stable5&path=config-"
 "variables.html#variable-remove-trailing-spaces"
 
-#: document/katedocument.cpp:5426
+#: document/katedocument.cpp:5430
 #, kde-format
 msgid ""
 "Using deprecated modeline 'replace-trailing-space-save'. Please replace with "
@@ -2494,17 +2492,17 @@ msgstr ""
 "org/?application=katepart&branch=stable5&path=config-variables.html#variable-"
 "remove-trailing-spaces"
 
-#: document/katedocument.cpp:5745
+#: document/katedocument.cpp:5751
 #, kde-format
 msgid "The file '%1' was modified on disk."
 msgstr "“%1” dosyası diskte değiştirildi."
 
-#: document/katedocument.cpp:5747
+#: document/katedocument.cpp:5753
 #, kde-format
 msgid "The file '%1' was deleted or moved on disk."
 msgstr "“%1” dosyası diskte taşınmış veya silinmiş."
 
-#: document/katedocument.cpp:6092
+#: document/katedocument.cpp:6098
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -2513,17 +2511,17 @@ msgstr ""
 "“%1” belgesinde değişiklikler yapıldı.\n"
 "Değişiklikleri kaydetmek mi yoksa atmak mı istiyorsunuz?"
 
-#: document/katedocument.cpp:6095
+#: document/katedocument.cpp:6101
 #, kde-format
 msgid "Close Document"
 msgstr "Belgeyi Kapat"
 
-#: document/katedocument.cpp:6206
+#: document/katedocument.cpp:6212
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr "<a href=\"%1\">%2</a> dosyası hâlâ yükleniyor."
 
-#: document/katedocument.cpp:6211
+#: document/katedocument.cpp:6217
 #, kde-format
 msgid "&Abort Loading"
 msgstr "&Yüklemeyi İptal Et"
@@ -4536,7 +4534,7 @@ msgstr "Operatör"
 #, kde-format
 msgctxt "@item:intable Text context"
 msgid "Built-in"
-msgstr "Dahili"
+msgstr "Yerleşik"
 
 #: syntax/katethemeconfig.cpp:61
 #, kde-format
@@ -4868,7 +4866,7 @@ msgstr "Metin Süslemeleri"
 #: syntax/katethemeconfig.cpp:290
 #, kde-format
 msgid "Spelling Mistake Line"
-msgstr "Yazım Hatası Satırı"
+msgstr "Yazım Hatası Çizgisi"
 
 #: syntax/katethemeconfig.cpp:292
 #, kde-format
@@ -4890,7 +4888,7 @@ msgstr "<p>Sekme imlerinin rengini ayarlar.</p>"
 #: syntax/katethemeconfig.cpp:304
 #, kde-format
 msgid "Indentation Line"
-msgstr "Girintileme Satırı"
+msgstr "Girintileme Çizgisi"
 
 #: syntax/katethemeconfig.cpp:306
 #, kde-format
@@ -5033,7 +5031,7 @@ msgstr "Çeşitli"
 #: syntax/katethemeconfig.cpp:704
 #, kde-format
 msgid "H&ighlight:"
-msgstr "&Vurgula:"
+msgstr "&Vurgu:"
 
 #: syntax/katethemeconfig.cpp:746
 #, kde-format
@@ -5110,7 +5108,7 @@ msgstr "Varsayılan Metin Stilleri"
 #: syntax/katethemeconfig.cpp:1168
 #, kde-format
 msgid "Highlighting Text Styles"
-msgstr "Vurgulanan Metin Stilleri"
+msgstr "Vurgulama Metin Stilleri"
 
 #: syntax/katethemeconfig.cpp:1180
 #, kde-format
@@ -6140,7 +6138,7 @@ msgstr "Geçerli belgenin yol olmadan dosya adı."
 #: utils/katevariableexpansionmanager.cpp:110
 #, kde-format
 msgid "Full path of the current document including the file name."
-msgstr "Geçerli belgenin dosya adı dahil tam yolu."
+msgstr "Geçerli belgenin dosya adı dâhil tam yolu."
 
 #: utils/katevariableexpansionmanager.cpp:118
 #, kde-format
@@ -6261,7 +6259,7 @@ msgstr "Şu anki zaman (QTime biçimli dizge)."
 #: utils/katevariableexpansionmanager.cpp:271
 #, kde-format
 msgid "Access to environment variables."
-msgstr "Çevre değişkenlerine erişim."
+msgstr "Ortam değişkenlerine erişim."
 
 #: utils/katevariableexpansionmanager.cpp:279
 #, kde-format

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:01+0000\n"
 "PO-Revision-Date: 2004-09-28 14:05+0200\n"
 "Last-Translator: Thierry Vignaud <tvignaud.com>\n"
 "Language-Team: Brezhoneg <Suav.Icb.fr>\n"
@@ -2174,18 +2174,18 @@ msgctxt "translators: you can also translate 'Try Again' with 'Reload'"
 msgid "Try Again"
 msgstr ""
 
-#: document/katedocument.cpp:2318 document/katedocument.cpp:6598
+#: document/katedocument.cpp:2318 document/katedocument.cpp:6604
 #, kde-format
 msgid "&Close"
 msgstr ""
 
-#: document/katedocument.cpp:2319 document/katedocument.cpp:6599
+#: document/katedocument.cpp:2319 document/katedocument.cpp:6605
 #, kde-format
 msgctxt "Close the message being displayed"
 msgid "Close message"
 msgstr ""
 
-#: document/katedocument.cpp:2451
+#: document/katedocument.cpp:2455
 #, kde-format
 msgid ""
 "The file %1 was opened with %2 encoding but contained invalid characters."
@@ -2194,7 +2194,7 @@ msgid ""
 "write mode again in the tools menu to be able to edit it."
 msgstr ""
 
-#: document/katedocument.cpp:2470
+#: document/katedocument.cpp:2474
 #, kde-format
 msgid ""
 "The file %1 was opened and contained lines longer than the configured Line "
@@ -2203,56 +2203,56 @@ msgid ""
 "only mode, as saving will modify its content."
 msgstr ""
 
-#: document/katedocument.cpp:2477
+#: document/katedocument.cpp:2481
 #, kde-format
 msgid "Temporarily raise limit and reload file"
 msgstr ""
 
-#: document/katedocument.cpp:2480
+#: document/katedocument.cpp:2484
 #, kde-format
 msgid "Close"
 msgstr ""
 
-#: document/katedocument.cpp:2507
+#: document/katedocument.cpp:2511
 #, kde-format
 msgid ""
 "Do you really want to save this unmodified file? You could overwrite changed "
 "data in the file on disk."
 msgstr ""
 
-#: document/katedocument.cpp:2508
+#: document/katedocument.cpp:2512
 #, kde-format
 msgid "Trying to Save Unmodified File"
 msgstr ""
 
-#: document/katedocument.cpp:2509 document/katedocument.cpp:2520
-#: document/katedocument.cpp:2536
+#: document/katedocument.cpp:2513 document/katedocument.cpp:2524
+#: document/katedocument.cpp:2540
 #, kde-format
 msgid "Save Nevertheless"
 msgstr ""
 
-#: document/katedocument.cpp:2518
+#: document/katedocument.cpp:2522
 #, kde-format
 msgid ""
 "Do you really want to save this file? Both your open file and the file on "
 "disk were changed. There could be some data lost."
 msgstr ""
 
-#: document/katedocument.cpp:2519 document/katedocument.cpp:2535
-#: document/katedocument.cpp:2856 syntax/katethemeconfig.cpp:1218
+#: document/katedocument.cpp:2523 document/katedocument.cpp:2539
+#: document/katedocument.cpp:2860 syntax/katethemeconfig.cpp:1218
 #: syntax/katethemeconfig.cpp:1376
 #, kde-format
 msgid "Possible Data Loss"
 msgstr ""
 
-#: document/katedocument.cpp:2533
+#: document/katedocument.cpp:2537
 #, kde-format
 msgid ""
 "The selected encoding cannot encode every Unicode character in this "
 "document. Do you really want to save it? There could be some data lost."
 msgstr ""
 
-#: document/katedocument.cpp:2603
+#: document/katedocument.cpp:2607
 #, kde-format
 msgid ""
 "The document could not be saved, as it was not possible to write to %1.\n"
@@ -2262,7 +2262,7 @@ msgid ""
 "the file is successfully written."
 msgstr ""
 
-#: document/katedocument.cpp:2725
+#: document/katedocument.cpp:2729
 #, kde-format
 msgid ""
 "For file %1 no backup copy could be created before saving. If an error "
@@ -2271,43 +2271,43 @@ msgid ""
 "only for you."
 msgstr ""
 
-#: document/katedocument.cpp:2729
+#: document/katedocument.cpp:2733
 #, kde-format
 msgid "Failed to create backup copy."
 msgstr ""
 
-#: document/katedocument.cpp:2730
+#: document/katedocument.cpp:2734
 #, kde-format
 msgid "Try to Save Nevertheless"
 msgstr ""
 
-#: document/katedocument.cpp:2855
+#: document/katedocument.cpp:2859
 #, kde-format
 msgid "Do you really want to continue to close this file? Data loss may occur."
 msgstr ""
 
-#: document/katedocument.cpp:2857
+#: document/katedocument.cpp:2861
 #, kde-format
 msgid "Close Nevertheless"
 msgstr ""
 
-#: document/katedocument.cpp:4644
+#: document/katedocument.cpp:4648
 #, fuzzy, kde-format
 #| msgid "Untitled"
 msgid "Untitled (%1)"
 msgstr "Diditl"
 
-#: document/katedocument.cpp:4646
+#: document/katedocument.cpp:4650
 #, kde-format
 msgid "Untitled"
 msgstr "Diditl"
 
-#: document/katedocument.cpp:4826
+#: document/katedocument.cpp:4830
 #, kde-format
 msgid "Save failed"
 msgstr "Enrollañ sac'het"
 
-#: document/katedocument.cpp:5068
+#: document/katedocument.cpp:5072
 #, kde-format
 msgid ""
 "The file %1 is already open in another document.\n"
@@ -2318,28 +2318,28 @@ msgid ""
 "Close the other document and save?"
 msgstr ""
 
-#: document/katedocument.cpp:5073
+#: document/katedocument.cpp:5077
 #, kde-format
 msgid "File Already Open"
 msgstr ""
 
-#: document/katedocument.cpp:5074
+#: document/katedocument.cpp:5078
 #, kde-format
 msgid "Close Other && Save"
 msgstr ""
 
-#: document/katedocument.cpp:5086
+#: document/katedocument.cpp:5090
 #, kde-format
 msgid "Save File"
 msgstr "Enrollañ ar restr"
 
-#: document/katedocument.cpp:5116
+#: document/katedocument.cpp:5120
 #, fuzzy, kde-format
 #| msgid "Save File"
 msgid "Save Copy of File"
 msgstr "Enrollañ ar restr"
 
-#: document/katedocument.cpp:5128
+#: document/katedocument.cpp:5132
 #, kde-format
 msgid ""
 "The document could not be saved, as it was not possible to write to %1.\n"
@@ -2348,7 +2348,7 @@ msgid ""
 "available."
 msgstr ""
 
-#: document/katedocument.cpp:5420
+#: document/katedocument.cpp:5424
 #, kde-format
 msgid ""
 "Using deprecated modeline 'remove-trailing-space'. Please replace with "
@@ -2357,7 +2357,7 @@ msgid ""
 "remove-trailing-spaces"
 msgstr ""
 
-#: document/katedocument.cpp:5426
+#: document/katedocument.cpp:5430
 #, kde-format
 msgid ""
 "Using deprecated modeline 'replace-trailing-space-save'. Please replace with "
@@ -2366,7 +2366,7 @@ msgid ""
 "remove-trailing-spaces"
 msgstr ""
 
-#: document/katedocument.cpp:5745
+#: document/katedocument.cpp:5751
 #, fuzzy, kde-format
 #| msgid "The file '%1' was deleted by another program."
 msgid "The file '%1' was modified on disk."
@@ -2374,7 +2374,7 @@ msgstr ""
 "Bez' ez eus un restr gant an anv « %1 » endeo\n"
 "Ha fellout a ra deoc'h e rasklañ ?"
 
-#: document/katedocument.cpp:5747
+#: document/katedocument.cpp:5753
 #, fuzzy, kde-format
 #| msgid "The file '%1' was deleted by another program."
 msgid "The file '%1' was deleted or moved on disk."
@@ -2382,25 +2382,25 @@ msgstr ""
 "Bez' ez eus un restr gant an anv « %1 » endeo\n"
 "Ha fellout a ra deoc'h e rasklañ ?"
 
-#: document/katedocument.cpp:6092
+#: document/katedocument.cpp:6098
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
 "Do you want to save your changes or discard them?"
 msgstr ""
 
-#: document/katedocument.cpp:6095
+#: document/katedocument.cpp:6101
 #, fuzzy, kde-format
 #| msgid "&Word Wrap Document"
 msgid "Close Document"
 msgstr "Plegañ an teul"
 
-#: document/katedocument.cpp:6206
+#: document/katedocument.cpp:6212
 #, kde-format
 msgid "The file <a href=\"%1\">%2</a> is still loading."
 msgstr ""
 
-#: document/katedocument.cpp:6211
+#: document/katedocument.cpp:6217
 #, kde-format
 msgid "&Abort Loading"
 msgstr ""
