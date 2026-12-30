@@ -1068,11 +1068,14 @@ bool NormalViMode::commandChange()
 
     doc()->setUndoMergeAllEdits(true);
 
+    const int lastLineBeforeDelete = doc()->lastLine();
     commandDelete();
 
     if (m == LineWise) {
-        // if we deleted several lines, insert an empty line and put the cursor there.
-        doc()->insertLine(m_commandRange.startLine, QString());
+        // Deleting the entire document already leaves one empty line.
+        if (m_commandRange.startLine != 0 || m_commandRange.endLine != lastLineBeforeDelete) {
+            doc()->insertLine(m_commandRange.startLine, QString());
+        }
         c.setLine(m_commandRange.startLine);
         c.setColumn(0);
     } else if (m == Block) {

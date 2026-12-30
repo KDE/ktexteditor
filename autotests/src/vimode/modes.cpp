@@ -738,6 +738,10 @@ void ModesTest::NormalMotionsTests()
 
 void ModesTest::NormalCommandsTests()
 {
+    // Reuse the remaining empty line only when changing the entire document.
+    DoTest("foo\nbar", "GckX", "X");
+    DoTest("foo\nbar\n", "cjX", "X\n");
+
     // Testing "J"
     DoTest("foo\nbar", "J", "foo bar");
     DoTest("foo\nbar", "JrX", "fooXbar");
@@ -1423,6 +1427,9 @@ void ModesTest::VisualCommandsTests()
     DoTest("foo\nbar\nxyz\nbaz\n123\n456", "jjjjVkkkJ", "foo\nbar xyz baz 123\n456");
     DoTest("foo\nbar\nxyz\nbaz\n123456\n789", "jjjjVkkkJrX", "foo\nbar xyz bazX123456\n789");
     DoTest("foo\nbar\nxyz\n", "VGJ", "foo bar xyz ");
+
+    // Testing "c" on a linewise selection covering the entire document.
+    DoTest("foo\nbar", "VjcX", "X");
 
     // Testing undo behaviour with c and cc
     DoTest("foo", "ciwbar\\escu", "foo");
