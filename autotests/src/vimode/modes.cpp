@@ -134,6 +134,34 @@ void ModesTest::NormalMotionsTests()
     // Testing "^"
     DoTest(" foo bar", "$^x", " oo bar");
 
+    // Testing "_"
+    DoTest("  foo", "$_x", "  oo");
+    DoTest(" foo\nabcd", "$1_jx", " foo\nacd"); // Reset the sticky column set by "$".
+    DoTest("foo\n\tbar\nbaz", "2_x", "foo\n\tar\nbaz");
+    DoTest("foo\nbar\n   ", "3_rX", "foo\nbar\n  X");
+    DoTest("foo\n\nbar", "2_iX", "foo\nX\nbar");
+    DoTest("foo\n  bar", "99_x", "foo\n  ar");
+    DoTest("  foo", "$2_x", "  fo"); // Cannot move down from the last line.
+    DoTest("foo", "d2_", "foo");
+    DoTest("foo", "c2_", "foo");
+
+    // "_" is linewise even when the motion stays on the current line.
+    DoTest("foo\nbar", "d_dl", "ar"); // The following "dl" must be characterwise.
+    DoTest("foo\nbar", "$y_p", "foo\nfoo\nbar");
+    DoTest("foo\nbar", "y_gUU", "FOO\nbar");
+    DoTest("foo\nbar", "$c_X", "X\nbar");
+    DoTest("foo", "$c_X", "X");
+    DoTest("foo\nbar\nbaz", "d2_", "baz");
+    DoTest("a\nb\nc\nd\ne", "2d2_", "e");
+
+    // Count a closed fold once, but include all its lines in the deletion.
+    BeginTest(u"one\ntwo\nthree\n  four\nfive"_s);
+    kate_view->textFolding().newFoldingRange(Range(1, 0, 2, 5), Kate::TextFolding::Folded);
+    TestPressKey(u"3_"_s);
+    QCOMPARE(kate_view->cursorPosition(), Cursor(3, 2));
+    TestPressKey(u"ggd2_"_s);
+    FinishTest("  four\nfive");
+
     // Testing "gg"
     DoTest("1\n2\n3\n4\n5", "4jggx", "\n2\n3\n4\n5");
 
@@ -1226,6 +1254,11 @@ void ModesTest::InsertKeysTests()
 
 void ModesTest::VisualMotionsTests()
 {
+    // "_" preserves the selection type.
+    DoTest("  foo", "$v_d", "  ");
+    DoTest("foo\nbar\nbaz", "V2_d", "baz");
+    DoTest("abcd\n  xy", "\\ctrl-v2_d", "d\ny");
+
     // Basic motions.
     DoTest("\n", "vjcX", "X");
     DoTest("foobar", "vlllx", "ar");

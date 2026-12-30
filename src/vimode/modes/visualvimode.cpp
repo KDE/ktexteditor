@@ -326,6 +326,7 @@ const std::vector<Motion> &VisualViMode::motions()
         ADDMOTION("0", motionToColumn0, 0),
         ADDMOTION("<home>", motionToColumn0, 0),
         ADDMOTION("^", motionToFirstCharacterOfLine, 0),
+        ADDMOTION("_", motionToFirstNonBlankWithCount, CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("f.", motionFindChar, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("F.", motionFindCharBackward, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("t.", motionToChar, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),

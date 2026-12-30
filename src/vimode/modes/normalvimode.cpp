@@ -63,7 +63,7 @@ NormalViMode::NormalViMode(InputModeManager *viInputModeManager, KTextEditor::Vi
 
     m_pendingResetIsDueToExit = false;
     m_isRepeatedTFcommand = false;
-    m_lastMotionWasLinewiseInnerBlock = false;
+    m_forceLinewiseOperation = false;
     m_motionCanChangeWholeVisualModeSelection = false;
     resetParser(); // initialise with start configuration
 
@@ -253,7 +253,7 @@ bool NormalViMode::handleKeypress(const QKeyEvent *e)
         for (size_t i = 0; i < motions().size(); i++) {
             const QString motion = m_keys.mid(checkFrom);
             if (motions().at(i).matches(motion)) {
-                m_lastMotionWasLinewiseInnerBlock = false;
+                m_forceLinewiseOperation = false;
                 m_matchingMotions.push_back(static_cast<int>(i));
 
                 // if it matches exact, we have found the motion command to execute
@@ -2326,6 +2326,32 @@ Range NormalViMode::motionToFirstCharacterOfLine()
     return r;
 }
 
+Range NormalViMode::motionToFirstNonBlankWithCount()
+{
+    // Resolve folds here so we look up the indentation on the actual target line.
+    const auto &folding = m_view->textFolding();
+    const int current = folding.lineToVisibleLine(m_view->cursorPosition().line());
+    const int last = folding.visibleLines() - 1;
+    const int offset = getCount() - 1;
+    if (offset > 0 && current == last) {
+        return Range::invalid();
+    }
+
+    const int target = current + qMin(offset, last - current);
+    if (motionWillBeUsedWithCommand()) {
+        // Include all lines of a closed fold at the end of the range.
+        m_forceLinewiseOperation = true;
+        const int endLine = target == last ? doc()->lastLine() : folding.visibleLineToLine(target + 1) - 1;
+        return Range(endLine, 0, InclusiveMotion);
+    }
+
+    m_stickyColumn = -1;
+    const int line = folding.visibleLineToLine(target);
+    const auto text = doc()->plainKateTextLine(line);
+    const int first = text.firstChar();
+    return Range(line, first < 0 ? qMax(0, text.length() - 1) : first, ExclusiveMotion);
+}
+
 Range NormalViMode::motionFindChar()
 {
     m_lastTFcommand = m_keys;
@@ -3493,7 +3519,7 @@ Range NormalViMode::textObjectInnerCurlyBracket()
             if (openingBraceIsLastCharOnLine && !closingBracketHasLeadingNonWhitespace) {
                 innerCurlyBracket.startLine++;
                 innerCurlyBracket.startColumn = 0;
-                m_lastMotionWasLinewiseInnerBlock = true;
+                m_forceLinewiseOperation = true;
             }
             {
                 // The line containing the end bracket is left alone if the end bracket is preceded by just whitespace,
@@ -3576,7 +3602,7 @@ OperationMode NormalViMode::getOperationMode() const
         m = CharWise;
     }
 
-    if (m_lastMotionWasLinewiseInnerBlock) {
+    if (m_forceLinewiseOperation) {
         m = LineWise;
     }
 
@@ -4122,6 +4148,7 @@ const std::vector<Motion> &NormalViMode::motions()
         ADDMOTION("0", motionToColumn0, 0),
         ADDMOTION("<home>", motionToColumn0, 0),
         ADDMOTION("^", motionToFirstCharacterOfLine, 0),
+        ADDMOTION("_", motionToFirstNonBlankWithCount, CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("f.", motionFindChar, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("F.", motionFindCharBackward, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),
         ADDMOTION("t.", motionToChar, REGEX_PATTERN | CAN_LAND_INSIDE_FOLDING_RANGE),

@@ -216,6 +216,7 @@ public:
     Range motionToLastNonBlank();
     Range motionToColumn0();
     Range motionToFirstCharacterOfLine();
+    Range motionToFirstNonBlankWithCount();
 
     Range motionToLineFirst();
     Range motionToLineLast();
@@ -367,7 +368,7 @@ protected:
     bool m_isRepeatedTFcommand;
     bool m_linewiseCommand;
     bool m_commandWithMotion;
-    bool m_lastMotionWasLinewiseInnerBlock;
+    bool m_forceLinewiseOperation;
     bool m_motionCanChangeWholeVisualModeSelection;
     bool m_commandShouldKeepSelection;
     bool m_deleteCommand;
