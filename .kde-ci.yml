@@ -29,3 +29,4 @@ Options:
 
  # tests with ASAN on FreeBSD are very slow
  per-test-timeout: 120
+ enable-ubsan: True
