@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:01+0000\n"
-"PO-Revision-Date: 2026-12-29 23:19+0300\n"
+"PO-Revision-Date: 2026-12-30 16:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1277,13 +1277,13 @@ msgstr "Gelişmiş"
 msgid ""
 "You did not provide a backup suffix or prefix. Using default suffix: '~'"
 msgstr ""
-"Dosya yedekleme için bir sonek belirlemediniz. Varsayılan sonek "
+"Dosya yedekleme için bir son ek belirlemediniz. Varsayılan son ek "
 "kullanılıyor: “~”"
 
 #: dialogs/katedialogs.cpp:1104
 #, kde-format
 msgid "No Backup Suffix or Prefix"
-msgstr "Sonek veya Önek Yedeklemesi Yapma"
+msgstr "Ön/Son Ek Yedeklemesi Yapma"
 
 #: dialogs/katedialogs.cpp:1239
 #, kde-format
@@ -1617,25 +1617,25 @@ msgstr "&Uzak dosyalar"
 #: dialogs/opensaveconfigadvwidget.ui:75
 #, kde-format
 msgid "Prefix for backup files:"
-msgstr "Yedek dosyaları için önek:"
+msgstr "Yedek dosyaları için ön ek:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, edtBackupPrefix)
 #: dialogs/opensaveconfigadvwidget.ui:85
 #, kde-format
 msgid "Enter the prefix to prepend to the backup file names."
-msgstr "Yedek dosyası adlarına iliştirilecek öneki girin."
+msgstr "Yedek dosyası adlarına iliştirilecek ön eki girin."
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/opensaveconfigadvwidget.ui:92
 #, kde-format
 msgid "Suffix for backup files:"
-msgstr "Yedek dosyaları için sonek:"
+msgstr "Yedek dosyaları için son ek:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, edtBackupSuffix)
 #: dialogs/opensaveconfigadvwidget.ui:102
 #, kde-format
 msgid "Enter the suffix to append to the backup file names."
-msgstr "Yedek dosyası adlarına iliştirilecek soneki girin."
+msgstr "Yedek dosyası adlarına iliştirilecek son eki girin."
 
 #. i18n: ectx: property (text), widget (QLabel, lblSwapFileMode)
 #: dialogs/opensaveconfigadvwidget.ui:109
@@ -6123,7 +6123,7 @@ msgstr "Geçerli satır: %1"
 #: utils/katevariableexpansionmanager.cpp:86
 #, kde-format
 msgid "File base name without path and suffix of the current document."
-msgstr "Geçerli belgenin yolu ve soneki olmadan dosya taban adı."
+msgstr "Geçerli belgenin yolu ve son eki olmadan dosya taban adı."
 
 #: utils/katevariableexpansionmanager.cpp:94
 #, kde-format
