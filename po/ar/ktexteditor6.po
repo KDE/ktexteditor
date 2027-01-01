@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:01+0000\n"
-"PO-Revision-Date: 2026-12-24 09:52+0400\n"
+"PO-Revision-Date: 2026-12-31 10:27+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -4266,6 +4266,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"تعذّرت قراءة ملف المبادلة أو تجاوز حجمه 256 مِبي. الاستعادة وتسجيل ملف "
+"المبادلة معطّلان لهذا المستند."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4273,6 +4275,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"توقفت الاستعادة لأن ملف المبادلة تالف أو تجاوز حدود الاستعادة. قد تكون بعض "
+"التغييرات مفقودة."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

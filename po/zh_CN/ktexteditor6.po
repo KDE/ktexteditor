@@ -4161,14 +4161,14 @@ msgstr "无法启动 diff 命令“%1”。"
 msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
-msgstr ""
+msgstr "交换文件无法读取或超过 256 MiB。此文档的恢复和交换文件记录功能已禁用。"
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
 msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
-msgstr ""
+msgstr "恢复已停止，因为交换文件已损坏或超出恢复限制。部分更改可能缺失。"
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format

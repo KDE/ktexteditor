@@ -4252,6 +4252,8 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"קובץ ההחלפה לא יכול לחרוג מ־256 MiB. תיעוד השחזור וקובץ ההחלפה מושבתים למסמך "
+"הזה."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4259,6 +4261,8 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"השחזור הופסק כי קובץ ההחלפה פגום או שהוא חורג מגבולות השחזור. חלק מהשינויים "
+"עלולים להיות חסרים."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format
