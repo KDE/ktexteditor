@@ -453,7 +453,11 @@ QStringList KateHighlighting::keywordsForLocation(KTextEditor::DocumentPrivate *
 
 bool KateHighlighting::spellCheckingRequiredForLocation(KTextEditor::DocumentPrivate *doc, const KTextEditor::Cursor cursor)
 {
-    return m_formats.at(attributeForLocation(doc, cursor)).spellCheck();
+    int attr = attributeForLocation(doc, cursor);
+    if (attr == 0 && !noHl && m_formats.size() > 1) {
+        attr = 1;
+    }
+    return m_formats.at(attr).spellCheck();
 }
 
 QString KateHighlighting::higlightingModeForLocation(KTextEditor::DocumentPrivate *doc, const KTextEditor::Cursor cursor)

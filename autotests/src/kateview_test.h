@@ -52,6 +52,7 @@ private Q_SLOTS:
     void testInputMethodCommitWithPreedit();
     void testNegativeColumnCursorPosition();
     void testTextHintOutsideText();
+    void testFirstItemDataBold();
 };
 
 #endif // KATE_VIEW_TEST_H

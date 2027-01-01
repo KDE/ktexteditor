@@ -13,6 +13,8 @@
 #include <katebuffer.h>
 #include <kateconfig.h>
 #include <katedocument.h>
+#include <katerenderer.h>
+#include <katesyntaxmanager.h>
 #include <kateview.h>
 #include <kateviewhelpers.h>
 #include <kateviewinternal.h>
@@ -23,6 +25,7 @@
 #include <ktexteditor/texthintinterface.h>
 
 #include <KLineEdit>
+#include <QDir>
 #include <QInputMethodEvent>
 #include <QScrollBar>
 #include <QSignalSpy>
@@ -1158,6 +1161,43 @@ void KateViewTest::testTextHintOutsideText()
 
     view->unregisterTextHintProvider(&provider);
     delete view;
+}
+
+void KateViewTest::testFirstItemDataBold()
+{
+    const QString syntaxDir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/org.kde.syntax-highlighting/syntax");
+    QDir().mkpath(syntaxDir);
+    const QString xmlPath = syntaxDir + QStringLiteral("/boldfirsttest.xml");
+    QFile xmlFile(xmlPath);
+    QVERIFY(xmlFile.open(QIODevice::WriteOnly | QIODevice::Truncate));
+    xmlFile.write(
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+        "<language name=\"BoldFirstTest\" section=\"Other\" version=\"1\" kateversion=\"5.0\" extensions=\"*.bft\">\n"
+        "  <highlighting>\n"
+        "    <contexts>\n"
+        "      <context name=\"Normal\" attribute=\"FirstBold\" lineEndContext=\"#stay\"/>\n"
+        "    </contexts>\n"
+        "    <itemDatas>\n"
+        "      <itemData name=\"FirstBold\" defStyleNum=\"dsNormal\" bold=\"1\"/>\n"
+        "    </itemDatas>\n"
+        "  </highlighting>\n"
+        "</language>\n");
+    xmlFile.close();
+
+    KateHlManager::self()->reload();
+
+    KTextEditor::DocumentPrivate doc(false, false);
+    doc.setText(QStringLiteral("ab"));
+    QVERIFY(doc.setHighlightingMode(QStringLiteral("BoldFirstTest")));
+
+    auto *view = new KTextEditor::ViewPrivate(&doc, nullptr);
+    const QList<QTextLayout::FormatRange> decos = view->renderer()->decorationsForLine(doc.kateTextLine(0), 0);
+    QVERIFY(!decos.isEmpty());
+    QCOMPARE(decos.first().format.fontWeight(), QFont::Bold);
+
+    delete view;
+    QFile::remove(xmlPath);
+    KateHlManager::self()->reload();
 }
 
 // kate: indent-mode cstyle; indent-width 4; replace-tabs on;

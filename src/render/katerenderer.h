@@ -14,6 +14,7 @@
 
 #include "kateconfig.h"
 #include "ktexteditor/range.h"
+#include "ktexteditor_export.h"
 
 #include <QFlags>
 #include <QFont>
@@ -295,7 +296,7 @@ public:
      *
      * \param selectionsOnly return decorations for selections and/or dynamic highlighting.
      */
-    QList<QTextLayout::FormatRange> decorationsForLine(const Kate::TextLine &textLine, int line, bool skipSelections = false) const;
+    KTEXTEDITOR_EXPORT QList<QTextLayout::FormatRange> decorationsForLine(const Kate::TextLine &textLine, int line, bool skipSelections = false) const; // exported for testing
 
     // Width calculators
     qreal spaceWidth() const;

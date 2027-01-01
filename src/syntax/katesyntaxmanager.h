@@ -9,6 +9,8 @@
 #ifndef KATE_SYNTAX_MANAGER_H
 #define KATE_SYNTAX_MANAGER_H
 
+#include "ktexteditor_export.h"
+
 #include <KSyntaxHighlighting/Definition>
 #include <KSyntaxHighlighting/Repository>
 #include <KSyntaxHighlighting/Theme>
@@ -27,12 +29,12 @@ class KateHlManager : public QObject
 public:
     KateHlManager() = default;
 
-    static KateHlManager *self();
+    KTEXTEDITOR_EXPORT static KateHlManager *self(); // exported for testing
 
     KateHighlighting *getHl(int n);
     int nameFind(const QString &name) const;
 
-    void reload();
+    KTEXTEDITOR_EXPORT void reload(); // exported for testing
 
 Q_SIGNALS:
     void changed();
