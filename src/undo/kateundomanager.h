@@ -7,6 +7,8 @@
 #ifndef KATEUNDOMANAGER_H
 #define KATEUNDOMANAGER_H
 
+#include <ktexteditor_export.h>
+
 #include "kateundo.h"
 #include <QObject>
 
@@ -37,7 +39,7 @@ class Cursor;
  *
  * The state of the KateUndomanager can be switched using editStart() and editEnd().
  */
-class KateUndoManager : public QObject
+class KTEXTEDITOR_EXPORT KateUndoManager : public QObject
 {
     Q_OBJECT
 

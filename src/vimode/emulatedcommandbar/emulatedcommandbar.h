@@ -7,6 +7,8 @@
 #ifndef KATEVI_EMULATED_COMMAND_BAR_H
 #define KATEVI_EMULATED_COMMAND_BAR_H
 
+#include <ktexteditor_export.h>
+
 #include "kateviewhelpers.h"
 #include <vimode/cmds.h>
 
@@ -34,7 +36,7 @@ class Completer;
  * ctrl-c and ctrl-[; bi-directional incremental searching, with SmartCase; interactive sed-replace;
  * plus a few extensions such as completion from document and navigable sed search and sed replace history.
  */
-class EmulatedCommandBar : public KateViewBarWidget
+class KTEXTEDITOR_EXPORT EmulatedCommandBar : public KateViewBarWidget
 {
 public:
     enum Mode {

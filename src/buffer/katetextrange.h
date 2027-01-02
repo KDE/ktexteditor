@@ -10,6 +10,8 @@
 #ifndef KATE_TEXTRANGE_H
 #define KATE_TEXTRANGE_H
 
+#include <ktexteditor_export.h>
+
 #include <ktexteditor/movingrange.h>
 
 #include "katetextcursor.h"
@@ -33,7 +35,7 @@ class TextBuffer;
  * a TextRange will become automatically invalid as soon as start() == end()
  * position holds.
  */
-class TextRange final : public KTextEditor::MovingRange
+class KTEXTEDITOR_EXPORT TextRange final : public KTextEditor::MovingRange
 {
     // this is a friend, block changes might invalidate ranges...
     friend class TextBlock;

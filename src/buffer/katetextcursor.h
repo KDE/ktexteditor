@@ -10,6 +10,8 @@
 #ifndef KATE_TEXTCURSOR_H
 #define KATE_TEXTCURSOR_H
 
+#include <ktexteditor_export.h>
+
 #include <ktexteditor/movingcursor.h>
 
 #include "katetextblock.h"
@@ -25,7 +27,7 @@ class TextRange;
  * It will automagically move if the text inside the buffer it belongs to is modified.
  * By intention no subclass of KTextEditor::Cursor, must be converted manually.
  */
-class TextCursor final : public KTextEditor::MovingCursor
+class KTEXTEDITOR_EXPORT TextCursor final : public KTextEditor::MovingCursor
 {
     // range wants direct access to some internals
     friend class TextRange;
