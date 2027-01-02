@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2025-02-23 13:36+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -8538,17 +8538,17 @@ msgid "There are no more chars for the next bookmark."
 msgstr "Ne estas plu signoj por la sekva legosigno."
 
 #: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
-#: vimode/modes/normalvimode.cpp:3597
+#: vimode/modes/normalvimode.cpp:3626
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "Nenio en registro %1"
 
-#: vimode/modes/normalvimode.cpp:1688
+#: vimode/modes/normalvimode.cpp:1691
 #, kde-format
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2, Hex %3, Octal %4"
 
-#: vimode/modes/normalvimode.cpp:2564
+#: vimode/modes/normalvimode.cpp:2593
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Marko ne agordita: %1"

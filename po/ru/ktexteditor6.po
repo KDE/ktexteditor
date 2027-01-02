@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
-"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
+"PO-Revision-Date: 2026-12-30 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -4348,6 +4348,9 @@ msgid ""
 "The swap file cannot be read or exceeds 256 MiB. Recovery and swap file "
 "recording are disabled for this document."
 msgstr ""
+"Временный файл не удаётся прочитать, или его размер превышает 256 МиБ. "
+"Восстановление данных и запись временного файла для этого документа "
+"отключены."
 
 #: swapfile/kateswapfile.cpp:408
 #, kde-format
@@ -4355,6 +4358,9 @@ msgid ""
 "Recovery stopped because the swap file is damaged or exceeds recovery "
 "limits. Some changes may be missing."
 msgstr ""
+"Восстановление остановлено: временный файл повреждён или превышает "
+"допустимые для восстановления пределы. Некоторые изменения могут "
+"отсутствовать."
 
 #: swapfile/kateswapfile.cpp:660
 #, kde-format
@@ -8582,18 +8588,18 @@ msgid "There are no more chars for the next bookmark."
 msgstr "Нет свободной буквы для следующей закладки."
 
 #: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
-#: vimode/modes/normalvimode.cpp:3597
+#: vimode/modes/normalvimode.cpp:3626
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "В регистре %1 ничего нет"
 
 # well-spelled: шестн, восм
-#: vimode/modes/normalvimode.cpp:1688
+#: vimode/modes/normalvimode.cpp:1691
 #, kde-format
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "«%1» %2,  шестн. %3,  восьм. %4"
 
-#: vimode/modes/normalvimode.cpp:2564
+#: vimode/modes/normalvimode.cpp:2593
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Отметка не установлена: %1"

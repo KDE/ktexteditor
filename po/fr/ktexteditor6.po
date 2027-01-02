@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2026-12-16 20:27+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -8995,17 +8995,17 @@ msgid "There are no more chars for the next bookmark."
 msgstr "Il n'existe aucun caractère pour le signet suivant."
 
 #: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
-#: vimode/modes/normalvimode.cpp:3597
+#: vimode/modes/normalvimode.cpp:3626
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "Il n'y a rien dans le registre %1"
 
-#: vimode/modes/normalvimode.cpp:1688
+#: vimode/modes/normalvimode.cpp:1691
 #, kde-format
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "« %1 » %2, Hex %3, Octal %4"
 
-#: vimode/modes/normalvimode.cpp:2564
+#: vimode/modes/normalvimode.cpp:2593
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "Marqueur non défini : %1"

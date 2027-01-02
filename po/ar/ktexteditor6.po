@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2026-12-31 10:27+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -8436,17 +8436,17 @@ msgid "There are no more chars for the next bookmark."
 msgstr "لا يوجد المزيد من الأحرف للإشارة المرجعية التالية."
 
 #: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
-#: vimode/modes/normalvimode.cpp:3597
+#: vimode/modes/normalvimode.cpp:3626
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "لا شيء في السجل %1"
 
-#: vimode/modes/normalvimode.cpp:1688
+#: vimode/modes/normalvimode.cpp:1691
 #, kde-format
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2،  السّت عشري %3،  الثّمانيّ %4"
 
-#: vimode/modes/normalvimode.cpp:2564
+#: vimode/modes/normalvimode.cpp:2593
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "لم تعين العلامة: %1"

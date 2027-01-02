@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katepart4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:01+0000\n"
+"POT-Creation-Date: 2027-01-02 00:55+0000\n"
 "PO-Revision-Date: 2026-10-03 20:41+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -8374,17 +8374,17 @@ msgid "There are no more chars for the next bookmark."
 msgstr "다음 책갈피에 더 이상 글자가 없습니다."
 
 #: vimode/modes/insertvimode.cpp:261 vimode/modes/modebase.cpp:791
-#: vimode/modes/normalvimode.cpp:3597
+#: vimode/modes/normalvimode.cpp:3626
 #, kde-format
 msgid "Nothing in register %1"
 msgstr "레지스터 %1이(가) 비어 있음"
 
-#: vimode/modes/normalvimode.cpp:1688
+#: vimode/modes/normalvimode.cpp:1691
 #, kde-format
 msgid "'%1' %2,  Hex %3,  Octal %4"
 msgstr "'%1' %2,  16진수 %3,  8진수 %4"
 
-#: vimode/modes/normalvimode.cpp:2564
+#: vimode/modes/normalvimode.cpp:2593
 #, kde-format
 msgid "Mark not set: %1"
 msgstr "표시가 설정되지 않음: %1"
